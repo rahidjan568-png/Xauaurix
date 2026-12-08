@@ -1,0 +1,1173 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gold Analysis Desk</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Libre+Franklin:wght@400;600&display=swap">
+<style>
+#aeFeedBadge::after{content:attr(data-s);margin-right:6px}
+/* Layout: one scrolling desk. Dated market read first, then the user's own scorecard, levels and risk tools. */
+:root{--bg:#eef1f4;--card:#fff;--ink:#14202b;--mute:#566574;--line:#d5dce3;--gold:#9a6b00;--gold2:#e2b44a;--up:#17703f;--down:#b3321f;--teal:#0f4c5c;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1a22;--card:#152632;--ink:#e6edf2;--mute:#9fb0bd;--line:#26404f;--gold:#e2b44a;--gold2:#e2b44a;--up:#4cc58a;--down:#ff8a76;--teal:#7cc4d6;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1a22;--card:#152632;--ink:#e6edf2;--mute:#9fb0bd;--line:#26404f;--gold:#e2b44a;--gold2:#e2b44a;--up:#4cc58a;--down:#ff8a76;--teal:#7cc4d6;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Libre Franklin",system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding-block:20px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,3.2rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:1.5rem;margin:44px 0 6px}
+p{margin:6px 0 14px;max-width:68ch}.mute{color:var(--mute)}
+.hero{padding:28px 0 8px}
+.gauge{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 20px;margin-top:20px}
+.bar{position:relative;height:14px;border-radius:7px;background:linear-gradient(90deg,var(--down),var(--line) 50%,var(--up));margin:26px 0 10px}
+.needle{position:absolute;top:-9px;width:4px;height:32px;margin-left:-2px;background:var(--ink);border-radius:2px;transition:left .35s}
+.ends{display:flex;justify-content:space-between;font-size:.85rem;color:var(--mute)}
+.verdict{font-family:Fraunces,Georgia,serif;font-size:1.7rem;font-weight:800}
+.split{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px;font-size:.95rem}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin:22px 0 0}
+nav a{padding:7px 14px;border:1px solid var(--line);border-radius:20px;color:var(--ink);text-decoration:none;background:var(--card);font-size:.92rem}
+nav a:hover,nav a:focus-visible{border-color:var(--gold);outline:2px solid var(--gold);outline-offset:1px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 18px;margin-top:12px}
+.row{display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row b{display:block}.row small{color:var(--mute);display:block;line-height:1.4}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.seg input{position:absolute;opacity:0}
+.seg label{padding:7px 11px;cursor:pointer;font-size:.88rem;user-select:none}
+.seg input:focus-visible+label{outline:2px solid var(--gold);outline-offset:-2px}
+.seg input:checked+label.b{background:var(--up);color:#fff}.seg input:checked+label.n{background:var(--mute);color:#fff}.seg input:checked+label.s{background:var(--down);color:#fff}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;padding:16px 0}
+.fields label{font-size:.85rem;color:var(--mute);display:block}
+input[type=number]{width:100%;padding:9px 10px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px}
+input[type=number]:focus-visible{outline:2px solid var(--gold)}
+table{width:100%;border-collapse:collapse;margin:4px 0 14px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);font-size:.95rem;vertical-align:top}
+.tw{overflow-x:auto}.r{color:var(--down);font-weight:600}.g{color:var(--up);font-weight:600}.p{color:var(--gold);font-weight:600}
+.out{padding:4px 0 14px}.big{font-family:Fraunces,Georgia,serif;font-size:1.6rem;font-weight:800;color:var(--teal)}
+.note{border-left:4px solid var(--gold2);padding:4px 14px;margin:14px 0;color:var(--mute);font-size:.92rem}
+.theme{float:right;font:inherit;font-size:.85rem;padding:6px 12px;border-radius:18px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+@media (prefers-reduced-motion:reduce){.needle{transition:none}html{scroll-behavior:auto}}
+/* Glam layer */
+body{background:radial-gradient(800px 420px at 90% -6%,rgba(226,180,74,.30),transparent 62%),radial-gradient(700px 420px at -8% 8%,rgba(15,76,92,.20),transparent 60%),var(--bg);background-repeat:no-repeat}
+.hero{position:relative}
+.hero::before{content:"🪙";display:block;font-size:2.6rem;margin-bottom:6px;filter:drop-shadow(0 6px 10px rgba(154,107,0,.45))}
+h1{background:linear-gradient(100deg,var(--ink) 10%,var(--gold) 62%,var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:4px}
+.theme{border-radius:999px;box-shadow:0 4px 14px -6px rgba(0,0,0,.3);transition:transform .2s}
+.theme:hover{transform:translateY(-2px)}
+.gauge{border:1.5px solid transparent;border-radius:24px;padding:26px 24px;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,var(--gold2),var(--teal)) border-box;box-shadow:0 22px 50px -24px rgba(154,107,0,.55);animation:rise .7s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.verdict{font-size:2.1rem;background:linear-gradient(90deg,var(--gold),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.bar{height:16px;border-radius:999px;box-shadow:inset 0 2px 5px rgba(0,0,0,.25)}
+.needle{width:24px;height:24px;top:-4px;margin-left:-12px;border-radius:50%;background:var(--card);border:4px solid var(--gold2);box-shadow:0 0 0 4px rgba(226,180,74,.25),0 6px 14px rgba(0,0,0,.35)}
+.split span{padding:6px 14px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+nav a{border-radius:999px;padding:8px 16px;box-shadow:0 4px 12px -8px rgba(0,0,0,.35);transition:transform .2s,background .2s,color .2s}
+nav a:hover{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1200;transform:translateY(-2px)}
+h2{font-size:1.7rem}
+h2::after{content:"";display:block;width:56px;height:5px;border-radius:3px;margin-top:10px;background:linear-gradient(90deg,var(--gold2),var(--teal))}
+.panel{border-radius:22px;padding:8px 22px;box-shadow:0 18px 40px -26px rgba(20,32,43,.55);transition:box-shadow .25s,transform .25s}
+.panel:hover{box-shadow:0 24px 46px -24px rgba(154,107,0,.5)}
+.row{transition:background .2s}
+.row:hover{background:rgba(226,180,74,.08)}
+.seg{border:0;border-radius:999px;padding:3px;gap:2px;background:var(--bg);box-shadow:inset 0 0 0 1px var(--line)}
+.seg label{border-radius:999px;padding:7px 13px;transition:background .2s,color .2s,transform .15s}
+.seg label:hover{background:rgba(226,180,74,.18)}
+.seg input:checked+label.b{background:linear-gradient(135deg,#27a862,var(--up));box-shadow:0 4px 10px -4px var(--up)}
+.seg input:checked+label.n{background:linear-gradient(135deg,#7d8d9a,var(--mute))}
+.seg input:checked+label.s{background:linear-gradient(135deg,#e5604a,var(--down));box-shadow:0 4px 10px -4px var(--down)}
+.seg input:checked+label{transform:scale(1.04)}
+input[type=number]{border-radius:12px;padding:11px 12px;transition:box-shadow .2s,border-color .2s}
+input[type=number]:focus{outline:0;border-color:var(--gold2);box-shadow:0 0 0 4px rgba(226,180,74,.28)}
+th{color:var(--mute);font-weight:600;font-size:.82rem}
+tbody tr:nth-child(even){background:rgba(128,128,128,.07)}
+tbody tr:hover{background:rgba(226,180,74,.14)}
+td:first-child,th:first-child{padding-left:10px}
+.big{font-size:2.2rem;background:linear-gradient(90deg,var(--gold),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.out{background:var(--bg);border-radius:16px;padding:14px 18px;margin-bottom:14px}
+.note{border-left:0;border-radius:16px;padding:14px 18px;background:rgba(226,180,74,.14);box-shadow:inset 0 0 0 1px rgba(226,180,74,.45);color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.gauge{animation:none}.theme,nav a,.seg label{transition:none}}
+.hero{display:flex;flex-direction:column}.hero>*:not(.top){order:2}.hero::before{order:1;align-self:flex-start}.hero h1{align-self:flex-start}
+.top{order:0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}.theme{float:none}
+.langs{display:inline-flex;padding:3px;gap:2px;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.langs button{font:inherit;font-size:.85rem;border:0;background:none;color:var(--ink);padding:6px 13px;border-radius:999px;cursor:pointer}
+.langs button[aria-pressed=true]{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1200;font-weight:600}
+.langs button:focus-visible{outline:2px solid var(--gold)}
+.bar,.ends{direction:ltr}
+html[dir=rtl] th,html[dir=rtl] td{text-align:right}
+html[lang=ar] body,html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] .verdict,html[lang=ar] .big{font-family:'Segoe UI',Tahoma,'Noto Naskh Arabic',system-ui,sans-serif}
+/* Desk additions: dated market read, calendar, links */
+.asof{display:inline-block;align-self:flex-start;margin:4px 0 0;padding:6px 14px;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font-size:.85rem;color:var(--mute)}
+.lead{font-family:Fraunces,Georgia,serif;font-size:1.3rem;line-height:1.35;margin:16px 0 4px;max-width:36ch;font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:14px}
+.tile{display:flex;flex-direction:column;gap:2px;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.tile small{color:var(--mute);font-size:.8rem}
+.tile b{font-family:Fraunces,Georgia,serif;font-size:1.4rem;line-height:1.2;color:var(--teal)}
+.tile span{color:var(--mute);font-size:.85rem;line-height:1.35}
+ul.pts{margin:0;padding:6px 0 6px 18px}ul.pts li{margin:9px 0;max-width:68ch}
+h3{font-size:1.15rem;margin:22px 0 4px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:12px}
+.sc{min-width:0;border-radius:18px;padding:14px 16px;background:var(--card);border:1px solid var(--line)}
+.sc h3{margin:0 0 6px}.sc p{margin:0;font-size:.95rem}
+.sc.up{box-shadow:inset 0 3px 0 var(--up)}.sc.dn{box-shadow:inset 0 3px 0 var(--down)}
+.srcs{font-size:.85rem;color:var(--mute);margin-top:14px}.srcs a{color:var(--teal);margin-right:10px;display:inline-block}
+.linkgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:12px}
+.lk{display:flex;flex-direction:column;gap:2px;min-width:0;padding:14px 16px;border-radius:18px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:transform .2s,border-color .2s}
+.lk:hover,.lk:focus-visible{border-color:var(--gold);transform:translateY(-2px);outline:2px solid var(--gold);outline-offset:1px}
+.lk b{font-family:Fraunces,Georgia,serif}.lk span{color:var(--mute);font-size:.85rem}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 4px}
+.btn{font:inherit;font-size:.9rem;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.btn.pri{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1200;border-color:transparent;font-weight:600}
+.btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.tw table{min-width:520px}
+@media (prefers-reduced-motion:reduce){.lk{transition:none}}
+/* ===== 3D layer: depth tokens, coin, tilt cards, floor grid, market clock ===== */
+:root{--glow:rgba(226,180,74,.38);--sheen:rgba(255,255,255,.65);--depth:rgba(20,32,43,.32);--grid:rgba(154,107,0,.22);--rim:rgba(255,255,255,.9)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--glow:rgba(226,180,74,.30);--sheen:rgba(255,255,255,.06);--depth:rgba(0,0,0,.6);--grid:rgba(226,180,74,.20);--rim:rgba(255,255,255,.14)}}
+:root[data-theme="dark"]{--glow:rgba(226,180,74,.30);--sheen:rgba(255,255,255,.06);--depth:rgba(0,0,0,.6);--grid:rgba(226,180,74,.20);--rim:rgba(255,255,255,.14)}
+main{position:relative;z-index:1}
+[data-t]::after{content:attr(data-t)}
+
+/* background: drifting orbs and a perspective floor grid */
+.bg3d{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.orb{position:absolute;display:block;border-radius:50%;filter:blur(64px);opacity:.5;transition:transform .5s ease-out}
+.o1{width:380px;height:380px;right:-90px;top:-70px;background:radial-gradient(circle,#e2b44a,transparent 68%);transform:translate(calc(var(--px,0)*-28px),calc(var(--py,0)*-20px));animation:drift 14s ease-in-out infinite alternate}
+.o2{width:420px;height:420px;left:-140px;top:34vh;background:radial-gradient(circle,#0f4c5c,transparent 70%);transform:translate(calc(var(--px,0)*24px),calc(var(--py,0)*16px));animation:drift 18s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{margin-top:34px;margin-left:-26px}}
+.floor{position:absolute;left:-60%;right:-60%;bottom:-12%;height:62%;transform:perspective(520px) rotateX(64deg);transform-origin:50% 100%;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:58px 58px;-webkit-mask-image:linear-gradient(to top,#000,transparent 88%);mask-image:linear-gradient(to top,#000,transparent 88%);animation:flow 7s linear infinite}
+@keyframes flow{to{background-position:0 58px,0 0}}
+
+/* hero coin: pure CSS 3D */
+.hero::before{content:none!important;display:none!important}
+.coinwrap{display:block;position:relative;width:116px;height:128px;perspective:700px;margin:0 0 4px}
+.hero>.coinwrap{order:1;align-self:flex-start}
+.coinwrap::after{content:"";position:absolute;left:16px;bottom:4px;width:84px;height:14px;border-radius:50%;background:radial-gradient(closest-side,var(--depth),transparent);animation:shade 8s linear infinite}
+@keyframes shade{0%,50%,100%{transform:scaleX(1)}25%,75%{transform:scaleX(.35)}}
+.coin{position:absolute;left:10px;top:6px;width:96px;height:96px;transform-style:preserve-3d;transform:rotateX(-14deg);animation:spin 8s linear infinite}
+@keyframes spin{from{transform:rotateX(-14deg) rotateY(0)}to{transform:rotateX(-14deg) rotateY(360deg)}}
+.coin>*{position:absolute;inset:0;border-radius:50%}
+.coin .ly{background:linear-gradient(90deg,#7a5200,#d9a82b 50%,#7a5200)}
+.coin .fc{display:grid;place-content:center;justify-items:center;gap:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:conic-gradient(from 20deg,#fbe9a0,#d6a021,#f7d56a,#a8760a,#fbe9a0);box-shadow:inset 0 0 0 5px rgba(255,238,170,.95),inset 0 0 0 7px rgba(122,82,0,.55),inset 0 0 20px rgba(0,0,0,.28)}
+.coin .fc b{font:800 2.1rem/1 Fraunces,Georgia,serif;color:#74500a;text-shadow:0 1px 0 rgba(255,246,200,.95),0 -1px 0 rgba(80,52,0,.35)}
+.coin .fc small{font:600 .62rem/1.2 "Libre Franklin",system-ui,sans-serif;letter-spacing:.18em;color:#74500a;text-shadow:0 1px 0 rgba(255,246,200,.9)}
+.coin .fc.f{transform:translateZ(9px)}
+.coin .fc.k{transform:rotateY(180deg) translateZ(9px)}
+
+/* 3D headline, bar ticks, needle glow */
+h1{filter:drop-shadow(0 2px 0 rgba(122,82,0,.35)) drop-shadow(0 10px 18px var(--glow))}
+.bar::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:repeating-linear-gradient(90deg,transparent 0 calc(10% - 1px),rgba(255,255,255,.5) calc(10% - 1px) 10%);opacity:.55}
+.needle{z-index:2;filter:drop-shadow(0 0 10px var(--glow))}
+
+/* glass panels with depth */
+.panel,.tile,.sc,.lk,.ses{background-image:linear-gradient(180deg,var(--sheen),transparent 46%);box-shadow:inset 0 1px 0 var(--rim),0 2px 0 rgba(0,0,0,.04),0 26px 42px -28px var(--depth),0 46px 80px -60px var(--glow)}
+.panel:hover{box-shadow:inset 0 1px 0 var(--rim),0 2px 0 rgba(0,0,0,.04),0 30px 50px -26px var(--depth),0 50px 90px -56px var(--glow)}
+.gauge{animation:rise .7s ease backwards}
+.sc.up{box-shadow:inset 0 3px 0 var(--up),0 26px 42px -28px var(--depth)}
+.sc.dn{box-shadow:inset 0 3px 0 var(--down),0 26px 42px -28px var(--depth)}
+
+/* tilt cards (set by script, mouse only) */
+.tilt{position:relative;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .18s ease-out,box-shadow .25s,border-color .2s;will-change:transform}
+.tilt::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),var(--glow),transparent 62%)}
+.tilt.hot::after{opacity:.8}
+.lk.tilt:hover,.lk.tilt:focus-visible{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+
+/* pressable 3D buttons */
+nav a,.btn,.theme{box-shadow:0 3px 0 var(--line),0 14px 20px -14px var(--depth);transition:transform .12s,box-shadow .12s,background .2s,color .2s}
+nav a:hover,.btn:hover,.theme:hover{transform:translateY(-1px)}
+nav a:active,.btn:active,.theme:active{transform:translateY(2px);box-shadow:0 1px 0 var(--line)}
+.btn.pri{box-shadow:0 3px 0 #7a5200,0 16px 24px -14px var(--glow)}
+.btn.pri:active{box-shadow:0 1px 0 #7a5200}
+.seg input:checked+label{box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 3px 0 rgba(0,0,0,.18)}
+input[type=number]{box-shadow:inset 0 2px 4px -2px var(--depth)}
+
+/* scroll reveal: elements are visible at rest, the pop only plays when they enter */
+.rv.in{animation:pop .8s cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes pop{from{transform:perspective(900px) translateY(28px) rotateX(10deg)}to{transform:perspective(900px) translateY(0) rotateX(0)}}
+
+/* scroll progress and back to top */
+.prog{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;height:4px;z-index:30;pointer-events:none}
+.prog i{display:block;height:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--gold2),var(--teal));box-shadow:0 0 12px var(--glow)}
+.totop{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;width:46px;height:46px;border:0;border-radius:50%;font:inherit;font-size:1.3rem;line-height:1;cursor:pointer;color:#1a1200;background:linear-gradient(135deg,var(--gold2),var(--gold));box-shadow:0 4px 0 #7a5200,0 16px 24px -10px var(--glow);opacity:0;transform:translateY(12px) scale(.9);pointer-events:none;transition:opacity .25s,transform .25s,box-shadow .12s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+.totop.show:active{transform:translateY(3px);box-shadow:0 1px 0 #7a5200}
+.totop:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+/* market clock */
+.deck{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:12px}
+.ses{display:flex;flex-direction:column;gap:3px;min-width:0;padding:14px 16px;border-radius:18px;background-color:var(--card);border:1px solid var(--line)}
+.ses small{color:var(--mute);font-size:.8rem}
+.ses b{font-family:Fraunces,Georgia,serif;font-size:1.5rem;line-height:1.1;color:var(--teal);font-variant-numeric:tabular-nums}
+.ses.me b{font-size:1.7rem}
+.ses .sub{color:var(--mute);font-size:.82rem}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;color:var(--mute)}
+.pill::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--mute)}
+.ses.on .pill{color:var(--up);font-weight:600}
+.ses.on .pill::before{background:var(--up);animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(39,168,98,.65)}70%,100%{box-shadow:0 0 0 8px rgba(39,168,98,0)}}
+.ses.on .off,.ses:not(.on) .onl{display:none}
+.deck.cds .tile b{font-variant-numeric:tabular-nums}
+.gone{display:none!important}
+@media (max-width:520px){.ses.me{grid-column:1/-1}}
+
+@media (prefers-reduced-motion:reduce){
+.orb,.floor,.coin,.coinwrap::after,.ses.on .pill::before{animation:none}
+.coin{transform:rotateX(-14deg) rotateY(-24deg)}
+.rv.in{animation:none}
+.tilt{transition:none}
+.prog i,.totop{transition:none}
+}
+/* ===== Merged tools: planner, checklist, journal ===== */
+select,input[type=text],input[type=date]{width:100%;padding:11px 12px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:inset 0 2px 4px -2px var(--depth,rgba(0,0,0,.2))}
+select:focus,input[type=text]:focus,input[type=date]:focus{outline:0;border-color:var(--gold2);box-shadow:0 0 0 4px rgba(226,180,74,.28)}
+textarea{width:100%;font:inherit;font-size:.85rem;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:10px}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.chk:last-of-type{border-bottom:0}
+.chk input{flex:none;width:20px;height:20px;margin-top:3px;accent-color:var(--gold)}
+.chk span{min-width:0}.chk b{display:block}.chk small{display:block;color:var(--mute);line-height:1.4}
+.out .tiles{margin-top:10px}
+.out .tile b{font-size:1.15rem}
+.btn.arm{border-color:var(--down);color:var(--down)}
+#jmsg{min-height:1.5em;margin:8px 0}
+td .btn{padding:5px 12px;font-size:.8rem}
+
+@media (max-width:560px){.row{grid-template-columns:1fr;gap:10px}.seg{display:flex;width:100%}.seg label{flex:1;text-align:center;padding:9px 4px;font-size:.82rem;line-height:1.25}}
+
+.out .tiles{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}.out .tile{padding:10px 12px}
+/* ===== Cute 3D badge for the Trump section and the Made by Khizer footer ===== */
+.spk{display:inline-block;position:relative;width:58px;height:46px;margin-right:14px;vertical-align:middle;perspective:260px}
+.spk i{position:absolute;inset:0 0 6px 0;border-radius:16px;background:radial-gradient(circle at 24% 52%,#74500a 3.5px,transparent 4.5px),radial-gradient(circle at 50% 52%,#74500a 3.5px,transparent 4.5px),radial-gradient(circle at 76% 52%,#74500a 3.5px,transparent 4.5px),linear-gradient(145deg,#fbe9a0,#e2b44a 55%,#c18f14);box-shadow:inset 0 2px 0 rgba(255,255,255,.7),1px 1px 0 #b27d10,2px 2px 0 #a8760a,3px 3px 0 #9a6b00,4px 4px 0 #8a5f00,5px 8px 12px rgba(0,0,0,.35);transform:rotateY(-16deg) rotateX(6deg);animation:bob 4.5s ease-in-out infinite alternate}
+.spk i::after{content:"";position:absolute;left:12px;bottom:-9px;width:16px;height:16px;background:#c18f14;border-radius:0 0 14px 0;transform:skewX(-28deg);box-shadow:2px 2px 0 #8a5f00}
+@keyframes bob{to{transform:rotateY(16deg) rotateX(-4deg) translateY(-3px)}}
+.sbadge{display:inline-flex;align-items:center;gap:6px;margin:0 0 8px;padding:5px 12px;border-radius:999px;font-size:.8rem;color:var(--mute);background:var(--card);box-shadow:inset 0 0 0 1px var(--line),0 3px 0 var(--line)}
+#trump+.panel{border-radius:26px}
+.made{margin:48px 0 4px;text-align:center;perspective:700px}
+.made .mb{display:block;font-size:.85rem;letter-spacing:.24em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.made .nm{display:inline-block;font-family:Fraunces,Georgia,serif;font-weight:800;font-size:clamp(2.6rem,12vw,4.4rem);line-height:1.1;color:#fbe08a;text-shadow:1px 1px 0 #e2b44a,2px 2px 0 #d6a021,3px 3px 0 #c18f14,4px 4px 0 #a8760a,5px 5px 0 #8f6208,6px 6px 0 #7a5200,8px 12px 18px rgba(0,0,0,.35);transform:rotateX(12deg) rotateY(-10deg);animation:sway 5.5s ease-in-out infinite alternate;transform-style:preserve-3d}
+@keyframes sway{to{transform:rotateX(8deg) rotateY(10deg)}}
+.made .hrt{display:inline-block;margin:0 8px;color:var(--down);font-size:1.6rem;text-shadow:0 2px 0 rgba(0,0,0,.25),0 6px 12px var(--glow,rgba(0,0,0,.2));animation:beat 1.6s ease-in-out infinite;vertical-align:middle}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.22)}}
+@media (prefers-reduced-motion:reduce){.spk i,.made .nm,.made .hrt{animation:none}.made .nm{transform:rotateX(10deg) rotateY(-6deg)}}
+/* ===== Automatic signal + fundamental intelligence module ===== */
+.auto-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.auto-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:0 16px 32px -26px var(--depth)}
+.auto-card h3{font-size:1.15rem;margin:0 0 8px}
+.auto-kpi{font:800 1.8rem/1.2 Fraunces,Georgia,serif;color:var(--teal)}
+.auto-status{display:inline-flex;padding:5px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:.8rem}
+.auto-status.good{color:var(--up)}.auto-status.warn{color:var(--gold)}.auto-status.bad{color:var(--down)}
+.auto-list{padding-left:18px;margin:8px 0}.auto-list li{margin:5px 0}
+.auto-field{display:flex;flex-direction:column;gap:5px;min-width:0}
+.auto-field label{font-size:.82rem;color:var(--mute)}
+.auto-field input,.auto-field select{width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit}
+.auto-feed{max-height:360px;overflow:auto}
+.auto-news{padding:10px 0;border-bottom:1px solid var(--line)}
+.auto-news:last-child{border:0}
+.auto-news a{color:var(--teal);font-weight:600;text-decoration:none}
+.auto-news small{display:block;color:var(--mute);margin-top:3px}
+.auto-actions{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.auto-muted{font-size:.84rem;color:var(--mute)}
+.auto-signal{font:800 2rem/1.2 Fraunces,Georgia,serif}
+.auto-signal.buy{color:var(--up)}.auto-signal.sell{color:var(--down)}.auto-signal.wait{color:var(--gold)}
+.auto-meter{height:10px;background:var(--bg);border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.auto-meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--down),var(--gold2),var(--up));transition:width .3s}
+@media(max-width:520px){.auto-card{padding:13px}}
+.vh{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.auto-actions label.btn:focus-within{outline:2px solid var(--gold);outline-offset:2px}
+[hidden]{display:none!important}
+.auto-news a:focus-visible{outline:2px solid var(--gold)}
+</style>
+</head><body>
+
+<main>
+<header class="hero">
+<div class="top"><div class="langs" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="ur" aria-pressed="false">Roman Urdu</button><button type="button" data-l="ar" aria-pressed="false">العربية</button></div><button class="theme" id="th" type="button">Switch theme</button></div>
+<h1>Gold Analysis Desk</h1>
+<p class="mute">Fundamental and technical analysis for XAU/USD in one place. Pick a reading for each factor below and the meter will show your combined bias.</p>
+<div class="asof" id="asof"></div>
+<div class="gauge" aria-live="polite">
+<div class="verdict" id="verdict">Neutral</div>
+<div class="bar"><div class="needle" id="needle" style="left:50%"></div></div>
+<div class="ends"><span>Bearish</span><span>Neutral</span><span>Bullish</span></div>
+<div class="split"><span>Fundamental: <b id="fs">0</b></span><span>Technical: <b id="ts">0</b></span><span>Combined: <b id="cs">0%</b></span></div>
+</div>
+<nav id="nav"></nav>
+</header>
+
+<div id="new"></div>
+
+<section id="autoEngine">
+  <h2 id="signal">Automatic signal & fundamental engine</h2>
+  <p class="mute">Signal analysis uses candle data supplied by an MT5 bridge or an uploaded OHLC CSV. Fundamental headlines are fetched from GDELT and scored with transparent keyword rules. This is decision support, not an execution bot. Headline fetching and the MT5 bridge need the downloadable or hosted copy of this page. CSV upload works everywhere.</p>
+  <div class="auto-grid">
+    <div class="auto-card">
+      <h3>Technical signal</h3>
+      <div id="aeSignal" class="auto-signal wait">WAIT</div>
+      <div id="aeSignalMeta" class="auto-muted">Waiting for XAUUSD candle data</div>
+      <div class="auto-meter" style="margin:12px 0"><i id="aeConfidence"></i></div>
+      <div id="aeSignalWhy" class="auto-muted">No signal until valid candle data is connected.</div>
+    </div>
+    <div class="auto-card">
+      <h3>Trade plan (candidate)</h3>
+      <div id="aePlan" class="auto-muted">Entry, SL and TP will appear after candle analysis.</div>
+      <div class="auto-actions"><button class="btn" id="aeUse" type="button" hidden>Use in trade planner</button></div>
+    </div>
+    <div class="auto-card">
+      <h3>Fundamental bias</h3>
+      <div id="aeFundBias" class="auto-signal wait">NEUTRAL</div>
+      <div id="aeFundScore" class="auto-kpi">0 / 100</div>
+      <div id="aeFundMeta" class="auto-muted">News feed not loaded yet.</div>
+    </div>
+  </div>
+  <h3 style="margin-top:24px">Connect market data</h3>
+  <div class="panel">
+    <p class="auto-muted"><b>Free live data, no server needed.</b> The default source is Binance PAXG/USDT (a gold-backed token, no key). It tracks gold closely but is not identical to your broker's XAUUSD price, so use signals for direction and confirm entries on your own broker chart.</p>
+    <div class="fields">
+      <div class="auto-field"><label for="aeSrc">Data source</label><select id="aeSrc"><option value="binance" selected>Free: Binance PAXG/USDT (no key)</option><option value="twelve">Free key: Twelve Data XAU/USD</option><option value="custom">Custom URL / MT5 bridge</option></select></div>
+      <div class="auto-field" id="aeKeyWrap" hidden><label for="aeKey">Twelve Data free API key</label><input id="aeKey" type="text" autocomplete="off" placeholder="paste your FREE key only"></div>
+      <div class="auto-field" id="aeUrlWrap" hidden><label for="aeUrl">MT5 bridge URL</label><input id="aeUrl" type="text" placeholder="http://127.0.0.1:8000/candles?symbol=XAUUSD&tf=M5"></div>
+      <div class="auto-field"><label for="aeTf">Signal timeframe</label><select id="aeTf"><option>M1</option><option selected>M5</option><option>M15</option><option>H1</option><option>H4</option></select></div>
+      <div class="auto-field"><label for="aeRefresh">Refresh interval</label><select id="aeRefresh"><option value="15">15 seconds</option><option value="30">30 seconds</option><option value="60" selected>1 minute</option><option value="120">2 minutes</option><option value="300">5 minutes</option></select></div>
+    </div>
+    <div class="auto-actions">
+      <button class="btn pri" id="aeConnect" type="button">Start / refresh candles</button>
+      <button class="btn" id="aeTest" type="button">Test connection</button>
+      <button class="btn" id="aeStop" type="button">Stop auto refresh</button>
+      <label class="btn" for="aeCsv" style="cursor:pointer">Upload MT5 OHLC CSV</label><input id="aeCsv" type="file" accept=".csv,.txt,text/csv" class="vh">
+    </div>
+    <div id="aeFeed" class="auto-muted" role="status"><b id="aeFeedBadge" data-s="NO DATA"></b> <span id="aeDataStatus">Starting free feed…</span></div>
+    <h4 style="margin:16px 0 6px">All timeframes (M1 · M5 · M15 · H1 · H4)</h4>
+    <div style="overflow-x:auto"><table id="aeMtf" style="width:100%;border-collapse:collapse;font-size:.88rem"><thead><tr><th align="left">TF</th><th align="left">Feed</th><th align="left">Signal</th><th align="left">Trend EMA20/50</th><th align="left">RSI14</th><th align="left">Last candle</th></tr></thead><tbody><tr><td colspan="6" class="auto-muted">Loading…</td></tr></tbody></table></div>
+    <div id="aeMtfSum" class="auto-muted" style="margin-top:6px"></div>
+    <div class="auto-actions"><button class="btn" id="aeMtfBtn" type="button">Analyse all timeframes now</button></div>
+    <details style="margin:10px 0"><summary>Accepted JSON formats</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);padding:10px;border-radius:10px">{"symbol":"XAUUSD","timeframe":"M5","candles":[{"time":"2026-12-06T10:00:00Z","open":4200,"high":4204,"low":4198,"close":4202,"volume":120}]}</pre><pre style="white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);padding:10px;border-radius:10px">{"symbol":"XAUUSD","interval":"1m","bars":[{"openTime":"2026-12-04T21:56:00Z","open":3796.294,"high":3796.294,"low":3793.966,"close":3793.966,"tickVolume":128,"isOpen":false}]}</pre><p class="auto-muted">Both formats work. Newest bar first is fine. A bar with "isOpen": true (still forming) is skipped. Ask your API for at least 100 bars, because the engine needs 60 or more.</p></details>
+  </div>
+  <h3 style="margin-top:24px">Automatic fundamental headlines</h3>
+  <div class="panel">
+    <p class="auto-muted">Automatically checks five public GDELT news searches every 5 minutes: gold, Federal Reserve and rates, US inflation and jobs, dollar and yields, and geopolitics. Headlines are deduplicated. The score is a transparent keyword estimate, not AI or verified causal analysis.</p>
+    <div class="auto-actions">
+      <button class="btn pri" id="aeNewsRefresh" type="button">Fetch latest headlines</button>
+      <span class="auto-status warn" id="aeNewsStatus">Not fetched</span>
+    </div>
+    <div class="auto-feed" id="aeNews"><p class="auto-muted">News will be fetched automatically every 5 minutes while this page is open. You can also refresh manually.</p></div>
+  </div>
+  <h3 style="margin-top:24px">Macro data input (optional)</h3>
+  <div class="panel">
+    <p class="auto-muted">TradingView charts already show DXY and US10Y. Enter the latest direction from your source to include these in the bias. No value is assumed when fields are blank.</p>
+    <div class="fields">
+      <div class="auto-field"><label for="aeDxy">DXY direction</label><select id="aeDxy"><option value="0">Not supplied</option><option value="1">Falling (gold positive)</option><option value="-1">Rising (gold negative)</option></select></div>
+      <div class="auto-field"><label for="aeYield">US 10Y yield direction</label><select id="aeYield"><option value="0">Not supplied</option><option value="1">Falling (gold positive)</option><option value="-1">Rising (gold negative)</option></select></div>
+      <div class="auto-field"><label for="aeFed">Fed tone</label><select id="aeFed"><option value="0">Not supplied</option><option value="1">Dovish</option><option value="-1">Hawkish</option></select></div>
+    </div>
+    <button class="btn" id="aeMacroApply" type="button">Update fundamental bias</button>
+  </div>
+  <p class="note">Important: GDELT headlines are not a complete economic calendar and keyword scoring can misread context or duplicate stories. This page does not yet have a direct Exness/MT5 execution connection. Never place a trade from a signal alone; verify spread, news timing, broker contract size and risk first.</p>
+</section>
+<script>
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id)};
+var hasBackend=false,lastPlan=null,candles=[],timer=null,lastNews=[],fundNewsScore=0,macroScore=0;
+function status(msg){$("aeDataStatus").textContent=msg}
+function num(x){var n=Number(x);return Number.isFinite(n)?n:null}
+function average(a){return a.reduce(function(s,v){return s+v},0)/a.length}
+function ema(values,period){var k=2/(period+1),e=values[0];for(var i=1;i<values.length;i++)e=values[i]*k+e*(1-k);return e}
+function rsi(values,p){if(values.length<=p)return 50;var gain=0,loss=0;for(var i=values.length-p;i<values.length;i++){var d=values[i]-values[i-1];if(d>0)gain+=d;else loss-=d}if(loss===0)return 100;return 100-100/(1+(gain/p)/(loss/p))}
+function atr(cs,p){if(cs.length<=p)return null;var tr=[];for(var i=1;i<cs.length;i++){var c=cs[i],prev=cs[i-1];tr.push(Math.max(c.high-c.low,Math.abs(c.high-prev.close),Math.abs(c.low-prev.close)))}return average(tr.slice(-p))}
+function compute(candles){
+ var closes=candles.map(function(c){return c.close}),last=candles[candles.length-1],prev=candles[candles.length-2];
+ var e20=ema(closes.slice(-80),20),e50=ema(closes.slice(-120),50),e200=closes.length>=200?ema(closes.slice(-250),200):null;
+ var rr=rsi(closes,14),aa=atr(candles,14),recent=candles.slice(-21,-1),priorHigh=Math.max.apply(null,recent.map(function(c){return c.high})),priorLow=Math.min.apply(null,recent.map(function(c){return c.low}));
+ var sweepLow=last.low<priorLow&&last.close>priorLow,sweepHigh=last.high>priorHigh&&last.close<priorHigh;
+ var bullish=e20>e50&&last.close>e20&&(e200===null||last.close>e200)&&rr>50&&rr<75;
+ var bearish=e20<e50&&last.close<e20&&(e200===null||last.close<e200)&&rr<50&&rr>25;
+ var bosUp=last.close>priorHigh,bosDown=last.close<priorLow;
+ var fvgUp=candles.length>=3&&last.low>candles[candles.length-3].high;
+ var fvgDn=candles.length>=3&&last.high<candles[candles.length-3].low;
+ var buyPts=(bullish?1:0)+(sweepLow?1:0)+(bosUp?1:0)+(fvgUp?1:0)+(rr>50&&rr<70?1:0);
+ var sellPts=(bearish?1:0)+(sweepHigh?1:0)+(bosDown?1:0)+(fvgDn?1:0)+(rr<50&&rr>30?1:0);
+ var side=buyPts>=4&&buyPts>sellPts?"BUY":sellPts>=4&&sellPts>buyPts?"SELL":"WAIT",score=Math.max(buyPts,sellPts)*20;
+ return {last:last,e20:e20,e50:e50,rr:rr,aa:aa,sweepLow:sweepLow,sweepHigh:sweepHigh,bosUp:bosUp,bosDown:bosDown,fvgUp:fvgUp,fvgDn:fvgDn,side:side,score:score,buyPts:buyPts,sellPts:sellPts}}
+function analyse(){
+ if(candles.length<60){lastPlan=null;$("aeUse").hidden=true;$("aeSignal").textContent="WAIT";$("aeSignal").className="auto-signal wait";$("aeSignalMeta").textContent="Need at least 60 valid candles; received "+candles.length+".";return}
+ var R=compute(candles),last=R.last,e20=R.e20,e50=R.e50,rr=R.rr,aa=R.aa,sweepLow=R.sweepLow,sweepHigh=R.sweepHigh,bosUp=R.bosUp,bosDown=R.bosDown,fvgUp=R.fvgUp,fvgDn=R.fvgDn,side=R.side,score=R.score;
+ $("aeSignal").textContent=side;$("aeSignal").className="auto-signal "+(side==="BUY"?"buy":side==="SELL"?"sell":"wait");
+ $("aeSignalMeta").textContent="Timeframe "+$("aeTf").value+" · "+candles.length+" candles · close "+last.close.toFixed(2);
+ $("aeConfidence").style.width=score+"%";
+ $("aeSignalWhy").textContent="EMA20/50: "+(e20>e50?"bullish":e20<e50?"bearish":"flat")+" · RSI14: "+rr.toFixed(1)+" · ATR14: "+(aa?aa.toFixed(2):"n/a")+" · liquidity sweep: "+(sweepLow?"sell-side":sweepHigh?"buy-side":"none")+" · BOS: "+(bosUp?"up":bosDown?"down":"none")+" · FVG: "+(fvgUp?"bullish":fvgDn?"bearish":"none");
+ if(side==="WAIT"||!aa){$("aePlan").textContent="No qualified setup. Wait for clearer conditions.";lastPlan=null;$("aeUse").hidden=true;return}
+ var entry=last.close,sl=side==="BUY"?entry-1.5*aa:entry+1.5*aa,tp=side==="BUY"?entry+3*aa:entry-3*aa;
+ $("aePlan").innerHTML="<b>Candidate "+side+"</b><br>Entry: "+entry.toFixed(2)+"<br>Stop loss: "+sl.toFixed(2)+"<br>Take profit: "+tp.toFixed(2)+"<br>Planned R:R: 1:2<br><small>ATR-based illustrative levels. Confirm structure, spread and broker specifications.</small>";
+ lastPlan={side:side,entry:entry,sl:sl,tp:tp};$("aeUse").hidden=false;
+}
+function parseTs(t){if(typeof t==='number')return t>1e12?t:t*1000;t=String(t||'');if(/(Z|[+-]\d\d:?\d\d)$/.test(t)){var v=Date.parse(t);return isNaN(v)?null:v}return null}
+function normalizeRows(rows){
+ return rows.filter(function(r){return r.isOpen!==true&&r.isOpen!=="true"}).map(function(r){return {time:(r.date&&r.time)?r.date+" "+r.time:(r.time||r.openTime||r.datetime||r.date||""),open:num(r.open||r.Open),high:num(r.high||r.High),low:num(r.low||r.Low),close:num(r.close||r.Close),volume:num(r.volume||r.tickVolume||r.tick_volume||r.Volume)||0,ts:parseTs(r.time||r.openTime||r.datetime||r.date)}})
+ .filter(function(c){return c.open!==null&&c.high!==null&&c.low!==null&&c.close!==null&&c.high>=c.low})
+ .sort(function(a,b){return String(a.time).localeCompare(String(b.time))});
+}
+
+var TF={M1:{ms:60000,bn:"1m",td:"1min"},M5:{ms:300000,bn:"5m",td:"5min"},M15:{ms:900000,bn:"15m",td:"15min"},H1:{ms:3600000,bn:"1h",td:"1h"},H4:{ms:14400000,bn:"4h",td:"4h"}};
+var BN_HOSTS=["https://api.binance.com","https://data-api.binance.vision"];
+function fetchJson(url){var c=new AbortController(),t=setTimeout(function(){c.abort()},12000);return fetch(url,{cache:"no-store",signal:c.signal}).then(function(r){clearTimeout(t);if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})}
+async function loadBinance(tf){
+ var err;for(var i=0;i<BN_HOSTS.length;i++){try{
+  var d=await fetchJson(BN_HOSTS[i]+"/api/v3/klines?symbol=PAXGUSDT&interval="+TF[tf].bn+"&limit=300");
+  if(!Array.isArray(d))throw new Error("unexpected reply");var now=Date.now();
+  return d.filter(function(k){return k[6]<now}).map(function(k){return {time:new Date(k[0]).toISOString(),ts:k[0],open:+k[1],high:+k[2],low:+k[3],close:+k[4],volume:+k[5]}});
+ }catch(e){err=e}}
+ throw new Error("Binance unreachable ("+(err&&err.message)+")");
+}
+async function loadTwelve(tf){
+ var key=$("aeKey").value.trim();if(!key)throw new Error("paste your free Twelve Data key first");
+ var d=await fetchJson("https://api.twelvedata.com/time_series?symbol=XAU/USD&interval="+TF[tf].td+"&outputsize=300&timezone=UTC&apikey="+encodeURIComponent(key));
+ if(d.status==="error"||!Array.isArray(d.values))throw new Error(d.message||"Twelve Data returned no candles");
+ var now=Date.now(),ms=TF[tf].ms;
+ return d.values.map(function(v){var ts=Date.parse(v.datetime.replace(" ","T")+(v.datetime.length<=10?"T00:00:00":"")+"Z");return {time:new Date(ts).toISOString(),ts:ts,open:+v.open,high:+v.high,low:+v.low,close:+v.close,volume:+(v.volume||0)}}).filter(function(c){return !isNaN(c.ts)&&c.ts+ms<=now&&c.high>=c.low}).sort(function(a,b){return a.ts-b.ts});
+}
+async function loadCustom(){
+ var url=$("aeUrl").value.trim();if(!url)throw new Error("enter your bridge URL");
+ url=url.replace(/([?&]tf=)[^&]*/i,"$1"+encodeURIComponent($("aeTf").value));
+ var data=await fetchJson(url),rows=Array.isArray(data)?data:data.candles||data.bars||data.data||[];
+ var iv=String(data.interval||data.timeframe||"").toLowerCase(),ivm={"1m":"M1","m1":"M1","5m":"M5","m5":"M5","15m":"M15","m15":"M15","1h":"H1","h1":"H1","4h":"H4","h4":"H4"};if(ivm[iv])$("aeTf").value=ivm[iv];
+ return normalizeRows(rows);
+}
+function loadTf(tf){var s=$("aeSrc").value;return s==="binance"?loadBinance(tf):s==="twelve"?loadTwelve(tf):loadCustom()}
+// A candle feed is LIVE only if the newest CLOSED candle closed no more than one interval + 90 s ago.
+function freshness(cs,tf){
+ var last=cs[cs.length-1];if(!last||last.ts==null)return {state:"UNKNOWN",age:null};
+ var age=Math.round((Date.now()-(last.ts+TF[tf].ms))/1000),limit=TF[tf].ms/1000+90;
+ return {state:(age<=limit&&age>-120)?"LIVE":"STALE",age:age,limit:limit};
+}
+function badge(state,txt){var b=$("aeFeedBadge");b.setAttribute("data-s",state);b.style.color=state==="LIVE"?"#1a9e5c":state==="STALE"||state==="ERROR"?"#d24545":"inherit";if(txt!==undefined)status(txt)}
+function blockSignal(reason){
+ lastPlan=null;$("aeUse").hidden=true;$("aeSignal").textContent="NO SIGNAL";$("aeSignal").className="auto-signal wait";
+ $("aeSignalMeta").textContent=reason;$("aeConfidence").style.width="0%";$("aeSignalWhy").textContent="Signals are paused while market data is stale or unavailable.";$("aePlan").textContent="No trade levels while the feed is not LIVE.";
+}
+function fmtAge(s){if(s==null)return"unknown";s=Math.abs(s);return s<120?s+"s":s<7200?Math.round(s/60)+"m":Math.round(s/3600)+"h"}
+function renderMtf(res){
+ var rows=Object.keys(TF).map(function(tf){var r=res[tf];
+  if(!r)return"<tr><td>"+tf+"</td><td colspan='5' class='auto-muted'>not loaded</td></tr>";
+  if(r.err)return"<tr><td>"+tf+"</td><td style='color:#d24545'>ERROR</td><td colspan='4' class='auto-muted'>"+esc(r.err)+"</td></tr>";
+  if(r.fr.state!=="LIVE")return"<tr><td>"+tf+"</td><td style='color:#d24545'>"+r.fr.state+"</td><td>NO SIGNAL</td><td>—</td><td>—</td><td>"+fmtAge(r.fr.age)+" ago</td></tr>";
+  var c=r.c,col=c.side==="BUY"?"#1a9e5c":c.side==="SELL"?"#d24545":"inherit";
+  return"<tr><td><b>"+tf+"</b></td><td style='color:#1a9e5c'>LIVE</td><td style='color:"+col+"'><b>"+(c.side==="WAIT"?"NEUTRAL":c.side)+"</b></td><td>"+(c.e20>c.e50?"Bullish":c.e20<c.e50?"Bearish":"Flat")+"</td><td>"+c.rr.toFixed(1)+"</td><td>"+fmtAge(r.fr.age)+" ago</td></tr>"}).join("");
+ document.querySelector("#aeMtf tbody").innerHTML=rows;
+ var live=Object.keys(res).filter(function(k){return res[k]&&res[k].c&&res[k].fr.state==="LIVE"}),b=live.filter(function(k){return res[k].c.side==="BUY"}).length,s=live.filter(function(k){return res[k].c.side==="SELL"}).length;
+ $("aeMtfSum").textContent=live.length?("Alignment: "+b+" BUY · "+s+" SELL · "+(live.length-b-s)+" NEUTRAL across "+live.length+" live timeframes."+(b>=3&&s===0?" Higher agreement = stronger bias, but still not a guarantee.":s>=3&&b===0?" Higher agreement = stronger bias, but still not a guarantee.":" Timeframes disagree, so be careful.")):"No live timeframe, so no multi-timeframe signal.";
+}
+async function analyseTf(tf,cache){
+ try{var cs=cache||await loadTf(tf);if(cs.length<60)throw new Error("only "+cs.length+" candles");var fr=freshness(cs,tf);
+  return {cs:cs,fr:fr,c:fr.state==="LIVE"?compute(cs):null}}catch(e){return {err:e.message}}
+}
+var busy=false;
+async function connect(){
+ if(busy)return;busy=true;var src=$("aeSrc").value,tf=$("aeTf").value;
+ try{
+  badge("…","Loading candles…");
+  var res={},main;
+  if(src==="binance"){
+   var tfs=Object.keys(TF),all=await Promise.all(tfs.map(function(t){return analyseTf(t)}));
+   tfs.forEach(function(t,i){res[t]=all[i]});renderMtf(res);main=res[tf];
+  }else{
+   main=await analyseTf(tf);res[tf]=main;
+  }
+  if(main.err)throw new Error(main.err);
+  candles=main.cs;var fr=main.fr;
+  if(fr.state==="STALE"){badge("STALE","Newest "+tf+" candle closed "+fmtAge(fr.age)+" ago (limit "+fmtAge(fr.limit)+"). Market closed or feed delayed. Signals paused. · checked "+new Date().toLocaleTimeString());blockSignal("Feed is STALE: newest "+tf+" candle is "+fmtAge(fr.age)+" old.");return}
+  analyse();
+  if(fr.state==="UNKNOWN"){badge("UNKNOWN","Candles have no timezone in their timestamps, so freshness can't be verified. Use ISO times with Z. · "+candles.length+" candles")}
+  else badge("LIVE",candles.length+" candles · last "+tf+" candle closed "+fmtAge(fr.age)+" ago · price "+candles[candles.length-1].close.toFixed(2)+" · updated "+new Date().toLocaleTimeString()+(src==="binance"?" · source: Binance PAXG/USDT":src==="twelve"?" · source: Twelve Data XAU/USD":""));
+ }catch(e){candles=[];badge("ERROR","Connection failed: "+e.message+". Signals paused.");blockSignal("Data unavailable: "+e.message)}
+ finally{busy=false}
+}
+async function testConn(){
+ var src=$("aeSrc").value,tf=$("aeTf").value;badge("…","Testing "+src+"…");
+ try{var cs=await loadTf(tf);var fr=freshness(cs,tf);var l=cs[cs.length-1];
+  badge(fr.state,"TEST OK · "+cs.length+" candles · price "+l.close.toFixed(2)+" · newest closed candle "+(l.time||"")+" ("+fmtAge(fr.age)+" ago) → "+fr.state+(fr.state==="STALE"?" (market may simply be closed)":""))}
+ catch(e){badge("ERROR","TEST FAILED: "+e.message+". Check internet, key, or try another source.")}
+}
+function minRefresh(){return $("aeSrc").value==="twelve"?120:15}
+function start(){stop();connect();var s=Math.max(Number($("aeRefresh").value),minRefresh());timer=setInterval(connect,s*1000)}
+function stop(){if(timer)clearInterval(timer);timer=null}
+$("aeConnect").addEventListener("click",start);$("aeStop").addEventListener("click",stop);$("aeTest").addEventListener("click",testConn);
+$("aeMtfBtn").addEventListener("click",async function(){
+ var tfs=Object.keys(TF),res={};renderMtf({});
+ for(var i=0;i<tfs.length;i++){res[tfs[i]]=await analyseTf(tfs[i]);renderMtf(res)}
+});
+function syncSrc(){var s=$("aeSrc").value;$("aeKeyWrap").hidden=s!=="twelve";$("aeUrlWrap").hidden=s!=="custom";try{localStorage.setItem("gold-src",s)}catch(e){}}
+$("aeSrc").addEventListener("change",function(){syncSrc();document.querySelector("#aeMtf tbody").innerHTML='<tr><td colspan="6" class="auto-muted">Loading…</td></tr>';start()});
+$("aeTf").addEventListener("change",function(){if(candles.length||timer)connect()});
+try{var sv=localStorage.getItem("gold-src");if(sv&&["binance","twelve","custom"].indexOf(sv)>=0)$("aeSrc").value=sv;$("aeKey").value=localStorage.getItem("gold-td-key")||"";$("aeKey").addEventListener("change",function(){try{localStorage.setItem("gold-td-key",$("aeKey").value.trim())}catch(e){}})}catch(e){}
+syncSrc();
+$("aeCsv").addEventListener("change",function(ev){
+ var f=ev.target.files&&ev.target.files[0];if(!f)return;var reader=new FileReader();
+ reader.onload=function(){try{
+ var lines=String(reader.result).trim().split(/\r?\n/).filter(Boolean),head=lines.shift().split(/[;,\t]/).map(function(x){return x.trim().toLowerCase().replace(/[<>]/g,"")});
+ var rows=lines.map(function(line){var v=line.split(/[;,\t]/),o={};head.forEach(function(k,i){o[k]=v[i]});return o});
+ candles=normalizeRows(rows);analyse();status("CSV loaded · "+candles.length+" valid candles. Upload a fresh export to update.");if(candles.length<60)status("CSV parsed, but at least 60 valid candles are required.");
+ }catch(e){status("Could not parse CSV. Required columns: time (or date and time), open, high, low, close.");}};
+ reader.readAsText(f);
+});
+function scoreHeadline(s){
+ s=s.toLowerCase();var positive=["rate cut","dovish","lower yields","yields fall","dollar falls","dollar weak","gold rises","safe haven","war","attack","sanction","tariff","geopolitical","central bank buying","gold demand","inflation rises"];
+ var negative=["rate hike","hawkish","higher yields","yields rise","dollar rises","dollar strong","gold falls","ceasefire","de-escalation","inflation cools","strong jobs","strong economy"];
+ var p=positive.filter(function(k){return s.indexOf(k)>=0}).length,n=negative.filter(function(k){return s.indexOf(k)>=0}).length;
+ return Math.max(-2,Math.min(2,p-n));
+}
+var newsBusy=false,lastNewsAt=0;
+function esc(s){return String(s).replace(/[<>&"']/g,function(c){return {"<":"&lt;",">":"&gt;","&":"&amp;",'"':"&quot;","'":"&#39;"}[c]})}
+function safeUrl(u){return /^https?:\/\//i.test(u||"")?u:"#"}
+function showNews(arts){
+ $("aeNews").innerHTML=arts.map(function(a){return '<div class="auto-news"><a href="'+esc(safeUrl(a.url))+'" target="_blank" rel="noopener noreferrer">'+esc(a.title||"Untitled")+'</a><small>'+esc(a.domain||"Unknown source")+' · '+esc(a.seendate||"Recent")+'</small></div>'}).join("");
+}
+var NEWS_QUERIES=[
+ 'gold OR XAUUSD OR bullion',
+ 'Federal Reserve OR Fed OR interest rates OR FOMC',
+ 'US CPI OR PCE OR NFP OR payrolls OR inflation',
+ 'US dollar OR DXY OR Treasury yields',
+ 'Trump tariffs OR sanctions OR war OR geopolitical risk'
+];
+var NEWS_BASE="https://api.gdeltproject.org/api/v2/doc/doc?mode=ArtList&format=json&sort=DateDesc&maxrecords=25&timespan=24h&query=";
+function wait(ms){return new Promise(function(r){setTimeout(r,ms)})}
+async function fetchNews(){
+ if(newsBusy)return;newsBusy=true;
+ $("aeNewsStatus").textContent="Checking public news sources…";
+ var seen={},arts=[],ok=0,lastErr="";
+ if(hasBackend){
+  try{var br=await fetch("/api/news",{cache:"no-store"});if(!br.ok)throw new Error("HTTP "+br.status);
+   var bd=await br.json();ok=bd.searches_ok||0;if(!ok)throw new Error(bd.error||"the backend has no headlines yet");
+   (bd.articles||[]).forEach(function(a){arts.push(a)});
+  }catch(e){lastErr=e.message}
+ }else for(var i=0;i<NEWS_QUERIES.length;i++){
+  if(i>0)await wait(5300); // GDELT asks for about one request every 5 seconds
+  try{
+   var res=await fetch(NEWS_BASE+encodeURIComponent("("+NEWS_QUERIES[i]+")"),{cache:"no-store"});
+   if(!res.ok)throw new Error("HTTP "+res.status);
+   var data=await res.json();ok++;
+   (data.articles||[]).forEach(function(a){var key=String(a.url||a.title||"").toLowerCase();if(key&&!seen[key]){seen[key]=1;arts.push(a)}});
+  }catch(e){lastErr=e.message}
+ }
+ newsBusy=false;
+ if(!ok){
+  $("aeNewsStatus").textContent="News refresh failed: "+lastErr+". Will retry in 5 minutes.";
+  if(!lastNews.length)$("aeNews").innerHTML="<p class='auto-muted'>Live source unavailable or blocked by the browser, the network or this view. No news score has been assumed.</p>";
+  return;
+ }
+ arts.sort(function(a,b){return String(b.seendate||"").localeCompare(String(a.seendate||""))});
+ arts=arts.slice(0,60);lastNews=arts;lastNewsAt=Date.now();
+ var total=0;arts.forEach(function(a){total+=scoreHeadline((a.title||"")+" "+(a.domain||""))});
+ fundNewsScore=arts.length?Math.max(-2,Math.min(2,total/Math.max(3,arts.length/2))):0;
+ renderFund();
+ if(arts.length)showNews(arts);else $("aeNews").innerHTML="<p class='auto-muted'>No headlines returned for this period.</p>";
+ $("aeNewsStatus").textContent="Auto-updated "+new Date().toLocaleTimeString()+" · "+arts.length+" unique headlines · "+ok+" of "+NEWS_QUERIES.length+" searches answered · next check in 5 min";
+ try{localStorage.setItem("gold-auto-news-cache",JSON.stringify({at:Date.now(),articles:arts,score:fundNewsScore}))}catch(e){}
+}
+function renderFund(){
+ var total=fundNewsScore+macroScore,bias=total>=1?"BULLISH":total<=-1?"BEARISH":"NEUTRAL";
+ $("aeFundBias").textContent=bias;$("aeFundBias").className="auto-signal "+(bias==="BULLISH"?"buy":bias==="BEARISH"?"sell":"wait");
+ $("aeFundScore").textContent=(total>0?"+":"")+total.toFixed(1)+" / 5";
+ $("aeFundMeta").textContent="Headline heuristic: "+fundNewsScore.toFixed(1)+" · supplied macro inputs: "+macroScore.toFixed(1)+" · not a complete fundamental model.";
+}
+$("aeUse").addEventListener("click",function(){
+ if(!lastPlan)return;var g=function(i){return document.getElementById(i)};
+ g("dir").value=lastPlan.side==="BUY"?"buy":"sell";
+ ["en","sl","tp"].forEach(function(id,i){g(id).value=[lastPlan.entry,lastPlan.sl,lastPlan.tp][i].toFixed(2)});
+ ["dir","en","sl","tp"].forEach(function(id){g(id).dispatchEvent(new Event("input",{bubbles:true}));g(id).dispatchEvent(new Event("change",{bubbles:true}))});
+ g("risk").scrollIntoView({behavior:"smooth"});
+});
+$("aeNewsRefresh").addEventListener("click",fetchNews);
+$("aeMacroApply").addEventListener("click",function(){macroScore=Number($("aeDxy").value)+Number($("aeYield").value)+Number($("aeFed").value);renderFund()});
+["aeDxy","aeYield","aeFed"].forEach(function(id){$(id).addEventListener("change",function(){macroScore=Number($("aeDxy").value)+Number($("aeYield").value)+Number($("aeFed").value);renderFund()})});
+try{
+ $("aeUrl").value=localStorage.getItem("gold-mt5-url")||"";
+ $("aeUrl").addEventListener("change",function(){try{localStorage.setItem("gold-mt5-url",$("aeUrl").value)}catch(e){}});
+}catch(e){}
+try{var cached=JSON.parse(localStorage.getItem("gold-auto-news-cache")||"null");
+ if(cached&&Array.isArray(cached.articles)&&cached.articles.length){lastNews=cached.articles;fundNewsScore=Number(cached.score)||0;showNews(lastNews.slice(0,60));$("aeNewsStatus").textContent="Showing headlines saved "+new Date(cached.at).toLocaleString()+" · checking for updates…"}}catch(e){}
+renderFund();
+(async function(){
+ try{var hr=await fetch("/api/health",{cache:"no-store"});
+  if(hr.ok){var hj=await hr.json();
+   if(hj&&hj.ok){hasBackend=true;
+    if(hj.candles_configured){
+     if(!$("aeUrl").value||$("aeUrl").value.indexOf("/api/candles")===0){$("aeUrl").value="/api/candles?tf="+$("aeTf").value+"&count=300";start()}
+    }else status("Backend found, but CANDLE_API_URL is not set in backend/.env yet.");
+   }}
+ }catch(e){}
+ fetchNews();
+})();
+setInterval(fetchNews,5*60*1000);
+document.addEventListener("visibilitychange",function(){if(!document.hidden&&Date.now()-lastNewsAt>5*60*1000)fetchNews()});
+if($("aeSrc").value!=="custom"&&($("aeSrc").value!=="twelve"||$("aeKey").value))start();else status("Choose a source and press Start.");
+})();
+</script>
+
+<h2 id="fund">Fundamental scorecard</h2>
+<p class="mute">The major forces that move gold. Check the latest data (DXY, yields, Fed, news) from a trusted source, then choose your reading.</p>
+<div class="btns" id="presetbar"></div>
+<div class="panel" id="fl"></div>
+
+<h2 id="tech">Technical checklist</h2>
+<p class="mute">Look at these items on your chart (MT5 or TradingView) and select them here. H4 or Daily timeframes work best.</p>
+<div class="panel" id="tl"></div>
+
+<h2 id="levels">Support and resistance levels</h2>
+<p class="mute">Enter the previous day’s (or week’s) High, Low and Close. Pivot points and Fibonacci levels are calculated automatically.</p>
+<div class="panel">
+<div class="fields">
+<div><label for="h">High</label><input type="number" id="h" step="0.01" value="3800"></div>
+<div><label for="l">Low</label><input type="number" id="l" step="0.01" value="3630"></div>
+<div><label for="c">Close</label><input type="number" id="c" step="0.01" value="3793"></div>
+</div>
+<div class="tw"><table><thead><tr><th>Pivot levels</th><th>Price</th><th>Fibonacci (High to Low)</th><th>Price</th></tr></thead><tbody id="lv"></tbody></table></div>
+<p class="mute" id="lvnote">The numbers shown are only examples. Enter the real prices from your chart.</p>
+</div>
+
+<h2 id="risk">Risk calculator (XAU/USD)</h2>
+<p class="mute">Risk only a small part of your balance on each trade. This calculator works out the lot size.</p>
+<div class="panel">
+<div class="fields">
+<div><label for="bal">Balance ($)</label><input type="number" id="bal" value="1000"></div>
+<div><label for="rp">Risk (%)</label><input type="number" id="rp" step="0.1" value="1"></div>
+<div><label for="dir">Direction</label><select id="dir"><option value="buy">BUY / LONG</option><option value="sell">SELL / SHORT</option></select></div>
+<div><label for="en">Entry</label><input type="number" id="en" step="0.01" value="3790"></div>
+<div><label for="sl">Stop loss</label><input type="number" id="sl" step="0.01" value="3780"></div>
+<div><label for="tp">Take profit</label><input type="number" id="tp" step="0.01" value="3810"></div>
+<div><label for="ct">Contract size (oz per lot)</label><input type="number" id="ct" step="1" value="100"></div>
+<div><label for="mnl">Minimum lot</label><input type="number" id="mnl" step="0.001" value="0.01"></div>
+<div><label for="lst">Lot step</label><input type="number" id="lst" step="0.001" value="0.01"></div>
+<div><label for="mxl">Max lot cap (0 = none)</label><input type="number" id="mxl" step="0.01" value="0"></div>
+</div>
+<div class="out" id="ro"></div>
+<p class="mute">Math: 1 standard lot = 100 oz, so a $1 move equals $100. Check your broker’s contract size in case it differs.</p>
+<p class="mute">The result excludes spread, commission, swaps and slippage. Confirm the contract size and lot rules in your broker’s symbol specification.</p>
+<div class="btns"><button class="btn" id="rst" type="button">Reset planner</button></div>
+</div>
+<div id="tools2"></div>
+
+<h2 id="guide">Quick guide</h2>
+<p><b>Fundamental:</b> Gold often rises when the US dollar weakens, real yields (yields minus inflation) fall, the Fed leans toward rate cuts, or global tension increases. Central bank buying adds support too.</p>
+<p><b>Technical:</b> Trading in the direction of the trend is usually better. Price above the 200 MA suggests a bullish trend. RSI above 70 can mean overbought and below 30 oversold, but in a strong trend it can stay there for a long time.</p>
+<p><b>Most important:</b> Use a stop loss on every trade and keep your risk to 1-2% or less.</p>
+<div class="note">This page is for education only, not financial advice. Automatic headline retrieval and connected candle analysis require an available data source; the original manual scores still depend on your selections. Trading can result in losses.</div>
+</main>
+<script>
+var F=[["US Dollar (DXY)","A weaker dollar supports gold","Dollar falling","Dollar flat","Dollar rising"],
+["Real yields","US 10Y yield minus inflation","Yields falling","Flat","Yields rising"],
+["Fed policy","Expectations of rate cuts or hikes","Cuts expected","On hold","Hikes or hawkish"],
+["Inflation","CPI and PCE trend","Rising (hedge demand)","Stable","Falling"],
+["Geopolitics","War, tension, safe-haven demand","Tension rising","Normal","Calm"],
+["Central bank and ETF demand","Central bank buying, ETF flows","Buying","Mixed","Selling"]];
+var T=[["Price vs 200 MA","Direction of the long-term trend","Above 200 MA","Near","Below"],
+["50 MA vs 200 MA","Golden or death cross","50 above","Equal","50 below"],
+["RSI (14)","Momentum","Above 50, below 70","Between 40 and 60","Below 50"],
+["MACD","Momentum direction","Above signal","Crossing","Below signal"],
+["Price structure","Pattern of highs and lows","Higher highs, higher lows","Range","Lower highs, lower lows"]];
+function build(id,a,g){var h="";a.forEach(function(x,i){var n=g+i;
+h+='<div class="row"><div><b>'+x[0]+'</b><small>'+x[1]+'</small></div><div class="seg" role="radiogroup" aria-label="'+x[0]+'">'+
+[["b",1,x[2]],["n",0,x[3]],["s",-1,x[4]]].map(function(o){var d=n+"-"+o[0];return '<input type="radio" name="'+n+'" id="'+d+'" value="'+o[1]+'"'+(o[1]===0?" checked":"")+'><label class="'+o[0]+'" for="'+d+'">'+o[2]+'</label>'}).join("")+'</div></div>'});
+document.getElementById(id).innerHTML=h}
+build("fl",F,"f");build("tl",T,"t");
+function sum(p,n){var s=0;for(var i=0;i<n;i++){var e=document.querySelector('input[name="'+p+i+'"]:checked');s+=e?+e.value:0}return s}
+function gauge(){var f=sum("f",F.length),t=sum("t",T.length),x=(f+t)/(F.length+T.length);
+var v=x>=.6?"Strong bullish":x>=.2?"Bullish":x<=-.6?"Strong bearish":x<=-.2?"Bearish":"Neutral";
+if(f*t<0&&Math.abs(x)<.4)v="Mixed: fundamental and technical disagree";
+document.getElementById("verdict").textContent=v;
+document.getElementById("needle").style.left=((x+1)/2*100)+"%";
+document.getElementById("fs").textContent=f+" / "+F.length;document.getElementById("ts").textContent=t+" / "+T.length;
+document.getElementById("cs").textContent=Math.round(x*100)+"%"}
+document.addEventListener("change",gauge);gauge();
+function n(id){return parseFloat(document.getElementById(id).value)}
+function f2(v){return isFinite(v)?v.toFixed(2):"-"}
+function levels(){var H=n("h"),L=n("l"),C=n("c"),P=(H+L+C)/3,R=H-L;
+var pv=[["R3",H+2*(P-L),"r"],["R2",P+R,"r"],["R1",2*P-L,"r"],["Pivot",P,"p"],["S1",2*P-H,"g"],["S2",P-R,"g"],["S3",L-2*(H-P),"g"]];
+var fb=[["0% (High)",H],["23.6%",H-.236*R],["38.2%",H-.382*R],["50%",H-.5*R],["61.8%",H-.618*R],["78.6%",H-.786*R],["100% (Low)",L]];
+var o="";for(var i=0;i<7;i++){o+='<tr><td class="'+pv[i][2]+'">'+pv[i][0]+'</td><td>'+f2(pv[i][1])+'</td><td>'+fb[i][0]+'</td><td>'+f2(fb[i][1])+'</td></tr>'}
+document.getElementById("lv").innerHTML=o}
+function risk(){if(window.risk2)window.risk2()}
+["h","l","c"].forEach(function(i){document.getElementById(i).addEventListener("input",levels)});
+["bal","rp","en","sl"].forEach(function(i){document.getElementById(i).addEventListener("input",risk)});
+levels();risk();
+document.getElementById("th").addEventListener("click",function(){var r=document.documentElement,d=r.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");r.setAttribute("data-theme",d==="dark"?"light":"dark")});
+</script>
+<script>
+/* Dated market read (research as of Fri 4 Dec 2026). P() registers a Roman Urdu / Arabic row for the language toggle. */
+var XR=[];
+function P(e,u,a){if(u||a)XR.push([e,u||0,a]);return e}
+function $(i){return document.getElementById(i)}
+function li(e,u){return '<li>'+P(e,u)+'</li>'}
+function th(e,u){return '<th>'+P(e,u)+'</th>'}
+function td(e,u,c){return '<td'+(c?' class="'+c+'"':'')+'>'+P(e,u)+'</td>'}
+function lk(href,t,tu,d,du){return '<a class="lk" href="'+href+'" target="_blank" rel="noopener"><b>'+P(t,tu)+'</b><span>'+P(d,du)+'</span></a>'}
+function tile(l,lu,v,vu,nt,nu){return '<div class="tile"><small>'+P(l,lu)+'</small><b>'+P(v,vu)+'</b><span>'+P(nt,nu)+'</span></div>'}
+(function(){
+$("asof").textContent=P("Data as of the Friday 4 December 2026 close. Prices keep moving, so check the live chart before acting.","Data Friday 4 December 2026 ke close tak ka hai. Prices badalte rehte hain, amal se pehle live chart dekhein.");
+$("nav").innerHTML='<a href="#today">'+P("Today","Aaj",'اليوم')+'</a><a href="#trump">'+P("Trump","Trump",'ترامب')+'</a><a href="#calendar">'+P("Calendar","Calendar",'التقويم')+'</a><a href="#live">'+P("Live","Live",'مباشر')+'</a><a href="#fund">Fundamental</a><a href="#tech">Technical</a><a href="#levels">Levels</a><a href="#risk">Risk calculator</a><a href="#guide">Guide</a>';
+var h="";
+/* TODAY */
+h+='<div id="staticread">';h+='<h2 id="today">'+P("Today’s analysis","Aaj ka tajziya",'تحليل اليوم')+'</h2>';
+h+='<div class="lead">'+P("Gold bounced hard on Friday, but the Fed and US CPI decide whether it holds.","Gold Friday ko tez uchhla, lekin yeh qaim rehta hai ya nahi, ye Fed aur US CPI tay karenge.")+'</div>';
+h+='<div class="tiles">'
++tile("Gold (XAU/USD)",0,"~3,793",0,"Friday close area, up about 1.6% on the day","Friday ke close ke qareeb, din mein takreeban 1.6% upar")
++tile("US 10-year yield",0,"~5.0%",0,"5.07% on Dec 2, then fell toward 5.00% after the jobs data","2 Dec ko 5.07%, jobs data ke baad 5.00% ki taraf gira")
++tile("Dollar (DXY)",0,"Near highs","Highs ke qareeb","Gave back gains after payrolls. I could not confirm an exact level.","Payrolls ke baad kuch gains wapas diye. Exact level confirm nahi ho saka.")
++tile("Fed, 9 December",0,"25 bp hike",0,"About 92% priced on Dec 3. Fed funds range is now 3.75 to 4.00%.","3 Dec ko takreeban 92% priced. Fed funds range ab 3.75 se 4.00% hai.")
++'</div>';
+h+='<h3>'+P("What moved gold","Gold ko kis ne hilaya")+'</h3><ul class="pts">'
++li("Gold dipped under 3,650 early Friday, then reversed to near 3,793 after November payrolls fell by 6,000 against a forecast gain of about 90,000. Unemployment dipped to 4.0%, and September and October were revised down by 78,000 combined.","Gold Friday subah 3,650 se neeche gaya, phir November payrolls 6,000 gir jaane par (umeed takreeban 90,000 izafe ki thi) 3,793 ke qareeb wapas aa gaya. Unemployment 4.0% rahi, aur September aur October milakar 78,000 neeche revise hue.")
++li("Treasury yields fell. The 10-year moved toward 5.00% and the 2-year slipped below 4.80%. The dollar gave back part of its gains.","Treasury yields gireen. 10-year 5.00% ki taraf aaya aur 2-year 4.80% se neeche gaya. Dollar ne apne kuch gains wapas diye.")
++li("The Fed is still expected to raise rates by 25 bp on December 9. Odds of a bigger 50 bp move fell after the jobs report. Core PCE inflation was 3.3% in September.","Fed se ab bhi 9 December ko 25 bp hike ki umeed hai. Jobs report ke baad 50 bp ke chances kam hue. September mein core PCE inflation 3.3% thi.")
++li("US stocks sold off on an AI-related tech drop (Nasdaq down about 2.4%). US-Iran and Strait of Hormuz tension adds some safe-haven demand, though Friday’s move was mostly about jobs, yields and the dollar.","US stocks AI-related tech giravat par gire (Nasdaq takreeban 2.4% neeche). US-Iran aur Strait of Hormuz ki tension se kuch safe-haven demand hai, lekin Friday ki move zyada tar jobs, yields aur dollar ki wajah se thi.")
++li("Oil eased (WTI 83.15, Brent 91.63), which takes a little pressure off inflation worries.","Oil naram hua (WTI 83.15, Brent 91.63), is se inflation ki fikr thori kam hui.")
++li("Context: gold sold off hard in November to a low of 3,427 on rate-hike bets. Analysts describe this as a recovery, not yet a confirmed trend change.","Pas-manzar: November mein rate-hike ki umeedon par gold 3,427 tak gira. Analysts ise recovery kehte hain, abhi trend badalne ki tasdeeq nahi hui.")
++'</ul>';
+h+='<h3>'+P("Levels the analysts are watching","Jin levels par analysts nazar rakhte hain")+'</h3><div class="tw"><table><thead><tr>'+th("Zone","Zone")+th("Role","Kirdar")+th("Source check","Source ka hawala")+'</tr></thead><tbody>'
++'<tr>'+td("3,870 to 3,930","3,870 se 3,930","r")+td("Resistance. Next target if 3,800 breaks.","Resistance. 3,800 toot jaye to agla target.")+td("Kitco 3,910 to 3,930, FXStreet 3,900, RoboForex 3,870","Kitco 3,910 se 3,930, FXStreet 3,900, RoboForex 3,870")+'</tr>'
++'<tr>'+td("3,775 to 3,800","3,775 se 3,800","r")+td("Resistance. The breakout line.","Resistance. Breakout ki line.")+td("All three sources","Teeno sources")+'</tr>'
++'<tr>'+td("3,626 to 3,657","3,626 se 3,657","g")+td("Support, first line of defense.","Support, pehli hifazati line.")+td("Kitco 3,650, FXStreet hourly 100 and 200 SMA","Kitco 3,650, FXStreet hourly 100 aur 200 SMA")+'</tr>'
++'<tr>'+td("3,589 to 3,613","3,589 se 3,613","g")+td("Support if 3,650 fails.","3,650 fail ho to support.")+td("Kitco 3,589, RoboForex 3,612.80","Kitco 3,589, RoboForex 3,612.80")+'</tr>'
++'<tr>'+td("3,500 to 3,507","3,500 se 3,507","g")+td("Support. The bullish view is void below.","Support. Isse neeche bullish view khatam.")+td("FXStreet 3,500, RoboForex 3,506.80","FXStreet 3,500, RoboForex 3,506.80")+'</tr>'
++'<tr>'+td("3,427","3,427","g")+td("The November low.","November ka low.")+td("FXStreet, Dec 4","FXStreet, 4 Dec")+'</tr>'
++'</tbody></table></div>';
+h+='<p class="mute">'+P("Levels differ a little by source, so treat each one as a zone, not a single price.","Levels source ke hisab se thora alag hain, is liye har level ko ek zone samjhein, ek price nahi.")+'</p>';
+h+='<h3>'+P("Two ways the week can go","Hafte ke do mumkin rastay")+'</h3><div class="cols">'
++'<div class="sc up"><h3>'+P("Gold holds above 3,650","Gold 3,650 ke upar tikta hai")+'</h3><p>'+P("A hike with a calm tone, or a soft CPI on Thursday, keeps yields under pressure. A close above 3,800 points toward 3,900 to 3,930.","Hike ke saath narm lehja, ya Jumeraat ko naram CPI, yields par dabao rakhta hai. 3,800 ke upar close 3,900 se 3,930 ki taraf ishara karta hai.")+'</p></div>'
++'<div class="sc dn"><h3>'+P("Gold loses 3,650","Gold 3,650 kho deta hai")+'</h3><p>'+P("Hawkish projections, talk of more hikes, or a hot CPI lift yields and the dollar. Below 3,650 opens 3,589, then 3,500.","Sakht projections, mazeed hikes ki baat, ya garam CPI yields aur dollar ko oopar le jaate hain. 3,650 ke neeche 3,589, phir 3,500 khulte hain.")+'</p></div>'
++'</div>';
+h+='<p class="note">'+P("The Fed decides on Wednesday and CPI arrives the day after. A Wednesday move can reverse on Thursday, so expect whipsaws.","Fed Budh ko faisla karta hai aur CPI agle din aata hai. Budh ki move Jumeraat ko ulat sakti hai, is liye tezi mandi ke jhatkon ke liye tayyar rahein.")+'</p>';
+h+='<div class="srcs">'+P("Sources:","Sources:")+' <a href="https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco" target="_blank" rel="noopener">Kitco</a><a href="https://fxstreet.com/analysis/gold-bulls-get-the-weak-nonfarm-payrolls-report-they-wanted-as-jobs-fall-6-000-202612041653" target="_blank" rel="noopener">FXStreet</a><a href="https://roboforex.com/beginners/analytics/forex-forecast/gold/xau-usd-gold-weekly-forecast-2026-12-04/" target="_blank" rel="noopener">RoboForex</a><a href="https://247wallst.com/investing/2026/12/04/trump-says-fed-chair-kevin-warsh-called-him-days-before-an-expected-rate-hike/" target="_blank" rel="noopener">24/7 Wall St</a></div>';
+/* TRUMP */
+h+='<h2 id="trump">'+P("Trump and the Fed","Trump aur Fed",'ترامب والفيدرالي')+'</h2>';
+h+='<div class="panel"><ul class="pts">'
++li("Thursday, December 3 (speech, not a post): at an Interior Department signing event, Trump said Fed Chair Kevin Warsh phoned him that morning and praised the economy. He joked that Warsh would now have to raise rates, then said rates should come down. Warsh has not confirmed the call, and the Fed declined comment during its quiet period. Markets barely reacted.","Jumeraat 3 December (speech, post nahi): Interior Department ki taqreeb mein Trump ne kaha ke Fed chair Kevin Warsh ne subah unhein phone kiya aur maeeshat ki tareef ki. Unhon ne mazaq mein kaha ke ab Warsh ko rates barhane parenge, phir kaha ke rates neeche aane chahiyen. Warsh ne call ki tasdeeq nahi ki, aur Fed ne quiet period ki wajah se tabsira nahi kiya. Markets par asar bohat kam raha.")
++li("Saturday, December 5 (headline only): Seoul Economic Daily reports Trump warned that a hike would hurt the economy and mentioned the Warsh call. I only saw the headline, not the full article.","Hafta 5 December (sirf headline): Seoul Economic Daily ke mutabiq Trump ne khabardar kiya ke hike maeeshat ko nuqsan dega aur Warsh ki call ka zikr kiya. Maine sirf headline dekhi, poora article nahi.")
++li("Background: the Fed raised rates in September despite Trump’s calls to cut, and Trump said he told Warsh to vote with the board.","Pas-manzar: Trump ke rate cut ke mutalbe ke bawajood Fed ne September mein rates barhaye, aur Trump ne kaha ke unhon ne Warsh ko board ke saath vote karne ko kaha.")
++li("I did not find any verified Truth Social posts from the last few days that moved gold. Open his feed below to read the newest ones yourself. Past episodes, such as the April 2025 tariff posts, show a single post can swing markets within minutes.","Pichle chand dinon ki aisi koi tasdeeq-shuda Truth Social post nahi mili jis ne gold ko hilaya ho. Taza posts khud parhne ke liye neeche unka feed kholein. Pehle ke waqiat, jaise April 2025 ki tariff posts, dikhate hain ke aik post minuton mein markets hila sakti hai.")
++'</ul><div class="srcs">'+P("Sources:","Sources:")+' <a href="https://247wallst.com/investing/2026/12/04/trump-says-fed-chair-kevin-warsh-called-him-days-before-an-expected-rate-hike/" target="_blank" rel="noopener">24/7 Wall St</a><a href="https://en.sedaily.com/society/2026/12/05/trump-warns-rate-hike-would-kill-the-economy-reveals-warsh" target="_blank" rel="noopener">Seoul Economic Daily</a><a href="https://www.cnbc.com/2026/09/16/trump-fed-interest-rate-warsh.html" target="_blank" rel="noopener">CNBC</a></div></div>';
+/* CALENDAR */
+h+='</div>';h+='<h2 id="calendar">'+P("Economic calendar, 7 to 11 December","Economic calendar, 7 se 11 December",'التقويم الاقتصادي')+'</h2>';
+h+='<p class="mute">'+P("Dates come from week-ahead previews. Times are the usual release times converted to Pakistan time, so confirm them on the live calendar.","Dates week-ahead previews se hain. Waqt aam release times hain jo Pakistan time mein badle gaye hain, live calendar par tasdeeq kar lein.")+'</p>';
+h+='<div class="panel"><div class="tw"><table><thead><tr>'+th("Day","Din")+th("Event","Event")+th("Why it matters for gold","Gold ke liye kyon ahem")+th("Time (PKT)","Waqt (PKT)")+'</tr></thead><tbody>'
++'<tr>'+td("Mon 7 Dec","Peer 7 Dec")+td("US consumer credit","US consumer credit")+td("Minor data before the central bank week.","Central bank hafte se pehle halka data.")+td("-","-")+'</tr>'
++'<tr>'+td("Tue 8 Dec","Mangal 8 Dec")+td("US 10-year Treasury auction; RBA and Bank of Canada decisions (8 to 9 Dec)","US 10-year Treasury auction; RBA aur Bank of Canada ke faislay (8 se 9 Dec)")+td("Auction demand shows bond sentiment. Rising yields would cap gold.","Auction ki demand bond sentiment dikhati hai. Yields barhein to gold rukega.")+td("Evening, usual","Sham, aam taur par")+'</tr>'
++'<tr>'+td("Wed 9 Dec","Budh 9 Dec","p")+td("Fed rate decision, economic projections and press conference","Fed rate faisla, economic projections aur press conference","p")+td("A 25 bp hike is expected. The dots and tone for 2027 matter most.","25 bp hike ki umeed hai. 2027 ke dots aur lehja sab se ahem.","p")+td("About 12:00 am Thu","Takreeban Jumeraat 12:00 am","p")+'</tr>'
++'<tr>'+td("Thu 10 Dec","Jumeraat 10 Dec","p")+td("US CPI and core CPI (November), jobless claims; SNB and CBRT decisions","US CPI aur core CPI (November), jobless claims; SNB aur CBRT ke faislay","p")+td("Lands a day after the Fed. Hot CPI supports more hikes, soft CPI helps gold.","Fed ke aik din baad aata hai. Garam CPI mazeed hikes ko support deta hai, naram CPI gold ko.","p")+td("About 6:30 pm","Takreeban 6:30 pm","p")+'</tr>'
++'<tr>'+td("Fri 11 Dec","Jumma 11 Dec")+td("US government funding deadline; UK GDP; no major US data","US government funding deadline; UK GDP; koi bara US data nahi")+td("A funding standoff can add risk-off flows.","Funding ka masla risk-off flows la sakta hai.")+td("-","-")+'</tr>'
++'</tbody></table></div><div class="srcs">'+P("Sources:","Sources:")+' <a href="https://tradingeconomics.com/articles/12042026175734.htm" target="_blank" rel="noopener">Trading Economics</a><a href="https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp" target="_blank" rel="noopener">Newsquawk</a><a href="https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings" target="_blank" rel="noopener">Finviz</a><a href="https://roboforex.com/beginners/analytics/forex-forecast/gold/xau-usd-gold-weekly-forecast-2026-12-04/" target="_blank" rel="noopener">RoboForex</a></div></div>';
+/* LIVE */
+h+='<h2 id="live">'+P("Live charts and feeds","Live charts aur feeds",'رسوم ومصادر مباشرة')+'</h2>';
+h+='<p class="mute">'+P("This view cannot embed outside charts, so each card opens the live source in a new tab. The downloadable copy of this page shows the charts inline.","Is view mein bahar ke charts embed nahi ho sakte, is liye har card live source nayi tab mein kholta hai. Is page ki download-shuda copy mein charts andar hi nazar aate hain.")+'</p>';
+h+='<!--LIVE--><div class="linkgrid" id="links">'
++lk("https://www.tradingview.com/chart/?symbol=OANDA%3AXAUUSD","Gold chart (XAU/USD)",0,"Live price, any timeframe","Live price, har timeframe")
++lk("https://www.tradingview.com/chart/?symbol=TVC%3ADXY","Dollar index (DXY)",0,"Live chart","Live chart")
++lk("https://www.tradingview.com/chart/?symbol=TVC%3AUS10Y","US 10-year yield",0,"Live chart","Live chart")
++lk("https://www.tradingview.com/economic-calendar/","Economic calendar",0,"Full week with forecasts","Poora hafta forecasts ke saath")
++lk("https://truthsocial.com/@realDonaldTrump","Trump on Truth Social",0,"His own posts, newest first","Unki apni posts, nayi pehle")
++lk("https://www.kitco.com/news/","Gold news",0,"Kitco news feed","Kitco ki news feed")
++'</div><!--/LIVE-->';
+$("new").innerHTML='<div id="bot"></div>'+h;
+/* Scorecard preset */
+var PF={f0:0,f1:0,f2:-1,f3:1,f4:1,f5:0,t0:0,t1:0,t2:1,t3:0,t4:0};
+function setAll(m){Object.keys(m).forEach(function(k){var e=document.querySelector('input[name="'+k+'"][value="'+m[k]+'"]');if(e)e.checked=true});document.dispatchEvent(new Event("change"))}
+var z={};Object.keys(PF).forEach(function(k){z[k]=0});
+$("presetbar").innerHTML='<button class="btn pri" id="pl" type="button">'+P("Load today’s reading","Aaj ki reading load karein")+'</button><button class="btn" id="pr" type="button">'+P("Reset to neutral","Neutral par wapas")+'</button>';
+$("pl").addEventListener("click",function(){setAll(PF)});
+$("pr").addEventListener("click",function(){setAll(z)});
+var pn=document.createElement("p");pn.className="mute";pn.textContent=P("Today’s reading fills only what the sources covered: hawkish Fed, rising inflation, Hormuz tension and RSI near 63. The rest stays neutral until you check your chart.","Aaj ki reading sirf wahi bharti hai jo sources mein tha: sakht Fed, barhti inflation, Hormuz ki tension aur RSI 63 ke qareeb. Baqi neutral rehta hai jab tak aap chart na dekhein.");
+$("presetbar").insertAdjacentElement("afterend",pn);
+$("lvnote").textContent=P("Pre-filled with approximate Dec 4 session figures (high near 3,800, early dip near 3,630, close near 3,793). Replace them with the exact prices from your broker.","Dec 4 session ke andazan figures pehle se bhare hain (high 3,800 ke qareeb, subah ka dip 3,630 ke qareeb, close 3,793 ke qareeb). Apne broker ki asli qeematein daalein.");
+})();
+</script>
+<style>.wbox{height:460px;border-radius:18px;overflow:hidden;border:1px solid var(--line);margin:12px 0;background:var(--card)}.wbox>.tradingview-widget-container,.wbox>.tradingview-widget-container>.tradingview-widget-container__widget{height:100%;width:100%}</style>
+<script>
+(function(){
+var host=document.getElementById("links");if(!host)return;
+var defs=[["advanced-chart",{autosize:true,symbol:"OANDA:XAUUSD",interval:"60",timezone:"Asia/Karachi",theme:"light",style:"1",locale:"en",allow_symbol_change:true,support_host:"https://www.tradingview.com"}],
+["advanced-chart",{autosize:true,symbol:"TVC:DXY",interval:"60",timezone:"Asia/Karachi",theme:"light",style:"1",locale:"en",allow_symbol_change:true,support_host:"https://www.tradingview.com"}],
+["advanced-chart",{autosize:true,symbol:"TVC:US10Y",interval:"60",timezone:"Asia/Karachi",theme:"light",style:"1",locale:"en",allow_symbol_change:true,support_host:"https://www.tradingview.com"}],
+["events",{colorTheme:"light",isTransparent:false,width:"100%",height:"100%",locale:"en",importanceFilter:"-1,0,1",countryFilter:"us"}],
+["timeline",{feedMode:"symbol",symbol:"OANDA:XAUUSD",isTransparent:false,displayMode:"regular",width:"100%",height:"100%",colorTheme:"light",locale:"en"}]];
+var keep=host.querySelector('a[href*="truthsocial"]');
+host.innerHTML="";
+defs.forEach(function(d){var box=document.createElement("div");box.className="wbox";
+var c=document.createElement("div");c.className="tradingview-widget-container";
+var w=document.createElement("div");w.className="tradingview-widget-container__widget";c.appendChild(w);
+var sc=document.createElement("script");sc.async=true;sc.src="https://s3.tradingview.com/external-embedding/embed-widget-"+d[0]+".js";sc.text=JSON.stringify(d[1]);
+c.appendChild(sc);box.appendChild(c);host.parentNode.insertBefore(box,host)});
+host.innerHTML="";if(keep)host.appendChild(keep);
+})();
+</script>
+<script>
+/* Bot analysis loader: reads analysis.json written by bot/analyze.py */
+(function(){
+var host=document.getElementById("bot");if(!host)return;
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function add(p,c){p.appendChild(c);return c}
+function render(d){
+var a=d.analysis||{};
+var sr=document.getElementById("staticread");if(sr)sr.style.display="none";
+document.querySelectorAll('nav a[href="#today"],nav a[href="#trump"]').forEach(function(x){x.setAttribute("href","#botread")});
+var h=add(host,el("h2",null,"Daily analysis (bot)"));h.id="botread";
+var when=new Date(d.generated_at),age=(Date.now()-when.getTime())/36e5;
+var meta="Updated "+(isNaN(when)?d.generated_at:when.toLocaleString())+". Bias: "+(a.bias||"n/a")+".";
+add(host,el("div","asof",meta));
+if(d.sample)add(host,el("p","note","This is sample data from 4 Dec 2026. It is replaced after the bot runs for the first time."));
+else if(age>40)add(host,el("p","note","This analysis is more than 40 hours old. The bot may have failed, or markets are closed. Check the Actions tab on GitHub."));
+add(host,el("div","lead",a.headline||""));
+var tiles=add(host,el("div","tiles"));
+(d.market||[]).forEach(function(m){var t=add(tiles,el("div","tile"));add(t,el("small",null,m.label));add(t,el("b",null,m.value));add(t,el("span",null,m.note))});
+if(a.summary)add(host,el("p",null,a.summary));
+if(a.drivers&&a.drivers.length){add(host,el("h3",null,"What is moving gold"));var ul=add(host,el("ul","pts"));a.drivers.forEach(function(x){add(ul,el("li",null,x))})}
+var lv=a.levels||{},rows=[];
+(lv.resistance||[]).forEach(function(x){rows.push(["Resistance",x,"r"])});
+(lv.support||[]).forEach(function(x){rows.push(["Support",x,"g"])});
+rows.sort(function(p,q){return q[1].price-p[1].price});
+if(rows.length){add(host,el("h3",null,"Levels"));var w=add(host,el("div","tw"));var tb=add(w,el("table"));
+var hr=add(add(tb,el("thead")),el("tr"));["Type","Price","Why"].forEach(function(x){add(hr,el("th",null,x))});
+var bd=add(tb,el("tbody"));rows.forEach(function(r){var tr=add(bd,el("tr"));add(tr,el("td",r[2],r[0]));add(tr,el("td",null,Number(r[1].price).toLocaleString()));add(tr,el("td",null,r[1].note))})}
+var sc=a.scenarios;
+if(sc){add(host,el("h3",null,"Two ways it can go"));var cols=add(host,el("div","cols"));
+var u=add(cols,el("div","sc up"));add(u,el("h3",null,"Bull case"));add(u,el("p",null,sc.bull));
+var dn=add(cols,el("div","sc dn"));add(dn,el("h3",null,"Bear case"));add(dn,el("p",null,sc.bear))}
+if(a.trump){add(host,el("h3",null,"Trump and the Fed"));add(host,el("p",null,a.trump))}
+if(a.risk_note)add(host,el("p","note",a.risk_note));
+if(d.news&&d.news.length){add(host,el("h3",null,"Headlines used"));var nl=add(host,el("ul","pts"));
+d.news.forEach(function(n){var li=add(nl,el("li"));var l=add(li,el("a",null,n.title));l.href=n.link;l.target="_blank";l.rel="noopener"})}
+add(host,el("p","srcs","Written automatically by Claude from Yahoo Finance data and Google News headlines. It can be wrong. Not financial advice."))}
+fetch("analysis.json?"+Date.now()).then(function(r){if(!r.ok)throw new Error("no file");return r.json()}).then(render).catch(function(){});
+})();
+</script>
+<script>
+/* 3D layer: coin, background, tilt, reveal, market clock, countdowns, saved inputs, copy levels */
+(function(){
+var P=window.P||function(e){return e};
+var reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+var fine=matchMedia("(hover:hover) and (pointer:fine)").matches;
+var root=document.documentElement;
+function $(i){return document.getElementById(i)}
+function mk(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
+
+/* background layer */
+var bg=mk("div","bg3d",'<i class="orb o1"></i><i class="orb o2"></i><div class="floor"></div>');
+bg.setAttribute("aria-hidden","true");document.body.insertBefore(bg,document.body.firstChild);
+
+/* coin */
+var hero=document.querySelector(".hero"),topRow=hero&&hero.querySelector(".top");
+if(topRow){
+var ly="";for(var z=-8;z<=8;z+=2){ly+='<span class="ly" style="transform:translateZ('+z+'px)"></span>'}
+var cw=mk("div","coinwrap",'<div class="coin">'+ly+'<span class="fc f"><b>Au</b><small>XAU</small></span><span class="fc k"><b>79</b><small>999.9</small></span></div>');
+cw.setAttribute("aria-hidden","true");topRow.insertAdjacentElement("afterend",cw);
+}
+
+/* progress bar and back to top */
+var pr=mk("div","prog","<i></i>");pr.setAttribute("aria-hidden","true");document.body.appendChild(pr);
+var tt=mk("button","totop","↑");tt.type="button";tt.setAttribute("aria-label",P("Back to top","Oopar jayein"));
+tt.addEventListener("click",function(){window.scrollTo({top:0,behavior:reduce?"auto":"smooth"})});document.body.appendChild(tt);
+var sraf=0;
+function onScroll(){if(sraf)return;sraf=requestAnimationFrame(function(){sraf=0;
+var max=Math.max(1,root.scrollHeight-innerHeight),p=Math.min(1,Math.max(0,scrollY/max));
+pr.firstChild.style.transform="scaleX("+p.toFixed(4)+")";tt.classList.toggle("show",scrollY>700)})}
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+
+/* market clock and countdowns */
+var zones=[["Sydney","Australia/Sydney",7,16],["Tokyo","Asia/Tokyo",9,18],["London","Europe/London",8,17],["New York","America/New_York",8,17]];
+var wrap=mk("section","deckwrap");
+var html='<h2 id="clock">'+P("Market clock","Market ghari")+'</h2>'
++'<p class="mute">'+P("Approximate forex session hours in each city. Gold trades almost around the clock on weekdays, and the busiest hours are usually when London and New York are both open.","Har shehar ke andazan forex session ke auqat. Gold hafte ke dino mein takreeban 24 ghante chalta hai, aur sab se masroof waqt aam taur par wo hota hai jab London aur New York dono khule hon.")+'</p>'
++'<div class="deck"><div class="ses me" id="s-me"><small>Karachi (PKT)</small><b class="clk" data-t="--:--:--"></b><span class="sub" data-t=""></span></div>';
+zones.forEach(function(zn,i){html+='<div class="ses" id="s'+i+'"><small>'+zn[0]+'</small><b class="clk" data-t="--:--"></b><span class="pill"><span class="onl">'+P("Open","Khula")+'</span><span class="off">'+P("Closed","Band")+'</span></span></div>'});
+html+='</div><p class="mute" id="ov1">'+P("London and New York are both open now, usually the most active hours for gold.","London aur New York dono abhi khule hain, jo gold ke liye aam taur par sab se masroof ghantay hote hain.")+'</p>'
++'<p class="mute" id="ov0">'+P("London and New York are not open together right now, so liquidity can be thinner.","London aur New York abhi aik saath khule nahi hain, is liye liquidity kam ho sakti hai.")+'</p>'
++'<div class="deck cds" id="cds">'
++'<div class="tile" id="c0"><small>'+P("Fed rate decision","Fed rate faisla")+'</small><b class="cd" data-t="--"></b><span>'+P("Wed 9 Dec, usually 2:00 pm New York time","Budh 9 Dec, aam taur par 2:00 pm New York time")+'</span></div>'
++'<div class="tile" id="c1"><small>'+P("US CPI (November)","US CPI (November)")+'</small><b class="cd" data-t="--"></b><span>'+P("Thu 10 Dec, usually 8:30 am New York time","Jumeraat 10 Dec, aam taur par 8:30 am New York time")+'</span></div>'
++'</div>';
+wrap.innerHTML=html;
+if(hero)hero.insertAdjacentElement("afterend",wrap);
+var targets=[Date.UTC(2026,11,9,19,0),Date.UTC(2026,11,10,13,30)];
+var fmts={};
+function lt(zn){var f=fmts[zn]||(fmts[zn]=new Intl.DateTimeFormat("en-GB",{timeZone:zn,weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}));
+var o={};f.formatToParts(new Date()).forEach(function(p){o[p.type]=p.value});
+return {wd:o.weekday,h:(+o.hour)%24,m:+o.minute,s:+o.second,date:o.weekday+" "+o.day+" "+o.month}}
+function two(n){return n<10?"0"+n:""+n}
+function tick(){
+var me=lt("Asia/Karachi"),sm=$("s-me");
+if(sm){sm.querySelector(".clk").setAttribute("data-t",two(me.h)+":"+two(me.m)+":"+two(me.s));sm.querySelector(".sub").setAttribute("data-t",me.date)}
+var open=[];
+zones.forEach(function(zn,i){var t=lt(zn[1]),el=$("s"+i);if(!el)return;
+var wk=t.wd!=="Sat"&&t.wd!=="Sun",hr=t.h+t.m/60,on=wk&&hr>=zn[2]&&hr<zn[3];open[i]=on;
+el.classList.toggle("on",on);el.querySelector(".clk").setAttribute("data-t",two(t.h)+":"+two(t.m))});
+var both=open[2]&&open[3];
+var a=$("ov1"),b=$("ov0");if(a)a.classList.toggle("gone",!both);if(b)b.classList.toggle("gone",!!both);
+var now=Date.now(),left=0;
+targets.forEach(function(tg,i){var el=$("c"+i);if(!el)return;var d=tg-now;
+if(d<=0){el.classList.add("gone");return}left++;
+var dd=Math.floor(d/864e5),hh=Math.floor(d%864e5/36e5),mm=Math.floor(d%36e5/6e4),ss=Math.floor(d%6e4/1e3);
+el.querySelector(".cd").setAttribute("data-t",(dd?dd+"d ":"")+two(hh)+"h "+two(mm)+"m "+two(ss)+"s")});
+var c=$("cds");if(c)c.classList.toggle("gone",left===0)}
+var timer=0;
+function start(){if(!timer){tick();timer=setInterval(tick,1000)}}
+function stop(){clearInterval(timer);timer=0}
+document.addEventListener("visibilitychange",function(){document.hidden?stop():start()});
+start();
+
+/* tilt, parallax and scroll reveal */
+var TILT=".tile,.sc,.lk,.gauge,.ses",RV="h2,.panel,.tile,.sc,.lk,.gauge,.note,.lead,.tw,.cols,.ses";
+var io=null;
+if(!reduce&&"IntersectionObserver" in window){io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1})}
+function scan(){
+if(fine&&!reduce)document.querySelectorAll(TILT).forEach(function(x){x.classList.add("tilt")});
+if(io)document.querySelectorAll(RV).forEach(function(x){if(x.__rv)return;x.__rv=1;x.classList.add("rv");io.observe(x)})}
+scan();
+var sdeb=0;
+new MutationObserver(function(){clearTimeout(sdeb);sdeb=setTimeout(scan,120)}).observe(document.querySelector("main"),{childList:true,subtree:true});
+if(fine&&!reduce){
+var cur=null,pev=null,praf=0;
+function reset(t){t.style.removeProperty("--rx");t.style.removeProperty("--ry");t.classList.remove("hot")}
+document.addEventListener("pointermove",function(e){
+if(e.pointerType==="touch")return;pev=e;
+if(praf)return;
+praf=requestAnimationFrame(function(){praf=0;var e2=pev;
+root.style.setProperty("--px",((e2.clientX/innerWidth-.5)*2).toFixed(3));
+root.style.setProperty("--py",((e2.clientY/innerHeight-.5)*2).toFixed(3));
+var t=e2.target&&e2.target.closest?e2.target.closest(".tilt"):null;
+if(cur&&cur!==t)reset(cur);cur=t;
+if(t){var r=t.getBoundingClientRect(),x=(e2.clientX-r.left)/r.width,y=(e2.clientY-r.top)/r.height,k=Math.max(3,Math.min(10,2200/r.width));
+t.style.setProperty("--ry",((x-.5)*k).toFixed(2)+"deg");t.style.setProperty("--rx",((.5-y)*k).toFixed(2)+"deg");
+t.style.setProperty("--mx",(x*100).toFixed(1)+"%");t.style.setProperty("--my",(y*100).toFixed(1)+"%");t.classList.add("hot")}})});
+document.addEventListener("pointerleave",function(){if(cur){reset(cur);cur=null}});
+}
+
+/* remember scorecard picks and level inputs in this browser */
+var KEY="gold-desk-v1",IDS=["h","l","c","bal","rp","en","sl"];
+function save(){try{var s={r:{},i:{}};document.querySelectorAll(".seg input:checked").forEach(function(x){s.r[x.name]=x.value});
+IDS.forEach(function(id){var e=$(id);if(e)s.i[id]=e.value});localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY)||"null");if(!s)return;
+Object.keys(s.r||{}).forEach(function(k){var e=document.querySelector('input[name="'+k+'"][value="'+s.r[k]+'"]');if(e)e.checked=true});
+Object.keys(s.i||{}).forEach(function(id){var e=$(id);if(e&&s.i[id]!=="")e.value=s.i[id]});
+document.dispatchEvent(new Event("change"));
+IDS.forEach(function(id){var e=$(id);if(e)e.dispatchEvent(new Event("input",{bubbles:true}))})}catch(e){}}
+load();
+document.addEventListener("change",save);document.addEventListener("input",save);
+
+/* copy levels */
+var note=$("lvnote");
+if(note&&$("lv")){
+var bar=mk("div","btns",'<button class="btn" id="cpl" type="button">'+P("Copy levels","Levels copy karein")+'</button><span class="mute" id="cpm" role="status"></span>');
+note.insertAdjacentElement("beforebegin",bar);
+$("cpl").addEventListener("click",function(){
+var lines=[];document.querySelectorAll("#lv tr").forEach(function(tr){var c=tr.querySelectorAll("td");if(c.length===4)lines.push(c[0].textContent+" "+c[1].textContent+"  |  "+c[2].textContent+" "+c[3].textContent)});
+var text="XAU/USD levels\n"+lines.join("\n"),msg=$("cpm");
+function done(ok){msg.textContent=ok?P("Copied","Copy ho gaya"):P("Could not copy. Select the table and copy it by hand.","Copy nahi hua. Table select karke haath se copy karein.");setTimeout(function(){msg.textContent=""},2500)}
+function fallback(){try{var ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();var ok=document.execCommand("copy");document.body.removeChild(ta);done(ok)}catch(e){done(false)}}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){done(true)},fallback)}else fallback()})}
+})();
+</script>
+<script>
+/* Merged tools from the AURUM desk: trade planner, pre-trade checklist, trade journal */
+(function(){
+var XRr=window.XR=window.XR||[];
+function T(e,u){if(u)XRr.push([e,u]);return e}
+function g(i){return document.getElementById(i)}
+function num(i){var e=g(i);return e?parseFloat(e.value):NaN}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function fx(v,d){return isFinite(v)?v.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d}):"-"}
+function tile(l,v){return '<div class="tile"><small>'+T(l)+'</small><b>'+v+'</b></div>'}
+function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||"null");localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+
+/* register Roman Urdu for the static planner labels */
+[["Direction","Simt"],["BUY / LONG","BUY / LONG (Khareed)"],["SELL / SHORT","SELL / SHORT (Farokht)"],["Take profit","Take profit"],
+["Contract size (oz per lot)","Contract size (oz per lot)"],["Minimum lot","Kam se kam lot"],["Lot step","Lot step"],["Max lot cap (0 = none)","Zyada se zyada lot (0 = koi hadd nahi)"],
+["Reset planner","Planner reset karein"],
+["The result excludes spread, commission, swaps and slippage. Confirm the contract size and lot rules in your broker’s symbol specification.","Natija mein spread, commission, swaps aur slippage shamil nahi. Apne broker ki symbol specification mein contract size aur lot ke usool check karein."],
+["Risk budget","Risk budget"],["Actual risk","Asli risk"],["Stop distance","Stop ka faasla"],["Potential reward","Mumkina munafa"],["Risk : Reward","Risk : Reward"],["Target at 1:2","1:2 par target"],["No valid lot","Koi durust lot nahi"]
+].forEach(function(r){T(r[0],r[1])});
+
+/* planner */
+var PIDS=["tp","ct","mnl","lst","mxl","dir"];
+window.risk2=function(){
+var b=num("bal"),r=num("rp"),e=num("en"),s=num("sl"),t=num("tp"),c=num("ct"),mn=num("mnl"),st=num("lst"),mx=num("mxl")||0,el=g("ro"),buy=g("dir").value==="buy";
+if(!el)return;
+var ok=b>0&&r>0&&r<=100&&e>0&&s>0&&c>0&&mn>0&&st>0,d=Math.abs(e-s);
+if(!ok){el.innerHTML='<div class="r">'+T("Enter valid positive values. Risk must be 100% or less.","Durust musbat qeematein daalein. Risk 100% ya us se kam hona chahiye.")+'</div>';return}
+if(d===0){el.innerHTML='<div class="r">'+T("Entry and stop loss cannot be the same.","Entry aur stop loss aik jaise nahi ho sakte.")+'</div>';return}
+var w=[];
+if(!(buy?s<e:s>e))w.push(T("Stop loss is on the wrong side for this direction.","Is simt ke liye stop loss ghalat taraf hai."));
+var hasTp=t>0,rd=buy?t-e:e-t,tpOk=hasTp&&rd>0;
+if(hasTp&&!tpOk)w.push(T("Take profit must be beyond entry in your trade direction.","Take profit entry se aage, apni trade ki simt mein hona chahiye."));
+var cash=b*r/100,raw=cash/(d*c),dec=Math.max(2,(String(st).split(".")[1]||"").length);
+var lot=Math.floor((raw+1e-10)/st)*st;
+if(mx>0)lot=Math.min(lot,Math.floor(mx/st+1e-10)*st);
+lot=parseFloat(lot.toFixed(dec));
+var can=lot>0&&lot>=mn-1e-9;
+if(!can)w.push(T("The size is below your minimum lot. Skip the setup or change the risk budget. Do not force the lot.","Size aap ke kam se kam lot se chhota hai. Setup chhor dein ya risk budget badlein, lot zabardasti na barhayein."));
+var dir=buy?1:-1,h='<div class="big">'+(can?lot.toFixed(dec)+" lot":T("No valid lot"))+'</div><div class="tiles">'
++tile("Risk budget","$"+fx(cash,2))
++tile("Actual risk",can?"$"+fx(lot*d*c,2):"-")
++tile("Stop distance",fx(d,2))
++tile("Potential reward",tpOk&&can?"$"+fx(lot*rd*c,2):"-")
++tile("Risk : Reward",tpOk?"1 : "+fx(rd/d,2):"-")
++tile("Target at 1:2",fx(e+dir*d*2,2))+'</div>';
+w.forEach(function(x){h+='<div class="r">'+x+'</div>'});
+el.innerHTML=h};
+PIDS.forEach(function(id){var e=g(id);if(!e)return;e.addEventListener("input",risk2);e.addEventListener("change",risk2)});
+(function(){var s=store("gold-planner-v1");if(s)PIDS.forEach(function(id){if(s[id]!=null&&g(id))g(id).value=s[id]})})();
+function savePl(){var s={};PIDS.forEach(function(id){if(g(id))s[id]=g(id).value});store("gold-planner-v1",s)}
+PIDS.forEach(function(id){var e=g(id);if(e){e.addEventListener("input",savePl);e.addEventListener("change",savePl)}});
+if(g("rst"))g("rst").addEventListener("click",function(){
+["bal","rp","en","sl"].concat(PIDS).forEach(function(id){var e=g(id);if(!e)return;e.value=e.tagName==="SELECT"?"buy":e.defaultValue;e.dispatchEvent(new Event("input",{bubbles:true}))});
+savePl();risk2()});
+
+/* checklist and journal markup */
+var CK=[["Higher-timeframe direction checked","H1 and H4 structure and key swing levels","Higher-timeframe ki simt check ki","H1 aur H4 structure aur ahem swing levels"],
+["Liquidity context identified","Asia high and low, previous day high and low, or equal highs and lows","Liquidity ka pas-manzar pehchana","Asia high aur low, pichle din ka high aur low, ya barabar highs aur lows"],
+["Entry confirmation present","Displacement, structure shift or a clear rejection","Entry ki tasdeeq maujood","Displacement, structure shift ya wazeh rejection"],
+["Stop loss sits at invalidation","Not placed at random and not widened after entry","Stop loss invalidation par hai","Ittefaq se nahi lagaya aur entry ke baad chaura nahi kiya"],
+["News risk checked","Check high-impact USD events in the calendar above","News risk check kiya","Upar calendar mein high-impact USD events dekhein"],
+["Daily loss limit respected","No revenge trading and no risk escalation","Rozana loss ki hadd ka khayal","Badla lene wali trading nahi aur risk nahi barhaya"]];
+var SETUPS=[["Liquidity sweep","Liquidity sweep"],["Break of structure","Structure ka toot jana"],["Support / resistance","Support / resistance"],["Trend continuation","Trend jari rehna"],["News reaction","News ka radd-e-amal"],["Other","Dosra"]];
+var h='<h2 id="check">'+T("Pre-trade checklist","Trade se pehle ki checklist")+'</h2><p class="mute">'+T("Tick every condition before you consider an entry.","Entry sochne se pehle har shart par nishan lagayein.")+'</p><div class="panel">';
+CK.forEach(function(c,i){h+='<label class="chk" for="ck'+i+'"><input type="checkbox" id="ck'+i+'"><span><b>'+T(c[0],c[2])+'</b><small>'+T(c[1],c[3])+'</small></span></label>'});
+h+='<div class="out"><div class="big" id="ckc">0 / 6</div><div id="cka"></div></div></div>';
+h+='<h2 id="journal">'+T("Trade journal","Trade journal")+'</h2><p class="mute">'+T("Entries are saved in this browser on this device only. Use Copy CSV to keep a backup.","Entries sirf is device ke is browser mein save hoti hain. Backup ke liye Copy CSV istemal karein.")+'</p><div class="panel"><div class="fields">'
++'<div><label for="jd">'+T("Date","Tareekh")+'</label><input type="date" id="jd"></div>'
++'<div><label for="js">'+T("Side","Simt")+'</label><select id="js"><option value="BUY">BUY</option><option value="SELL">SELL</option></select></div>'
++'<div><label for="je">'+T("Entry","Entry")+'</label><input type="number" id="je" step="0.01" placeholder="3790"></div>'
++'<div><label for="jx">'+T("Exit","Exit")+'</label><input type="number" id="jx" step="0.01" placeholder="3805"></div>'
++'<div><label for="jl">'+T("Lots","Lots")+'</label><input type="number" id="jl" step="0.01" placeholder="0.10"></div>'
++'<div><label for="jp">'+T("Net P/L ($)","Net P/L ($)")+'</label><input type="number" id="jp" step="0.01" placeholder="150"></div>'
++'<div><label for="jt">'+T("Setup","Setup")+'</label><select id="jt">';
+SETUPS.forEach(function(x){h+='<option>'+T(x[0],x[1])+'</option>'});
+h+='</select></div><div><label for="jn">'+T("Note","Note")+'</label><input type="text" id="jn" placeholder="Patient, FOMO, early exit"></div></div>'
++'<div class="btns"><button class="btn pri" id="jadd" type="button">'+T("Save trade","Trade save karein")+'</button><button class="btn" id="jcsv" type="button">'+T("Copy CSV","CSV copy karein")+'</button><button class="btn" id="jclr" type="button">'+T("Clear journal","Journal saaf karein")+'</button></div>'
++'<p class="mute" id="jmsg" role="status"></p><textarea id="jta" class="gone" rows="5" readonly aria-label="CSV"></textarea>'
++'<div class="tiles" id="jst"></div><div class="tw"><table><thead><tr><th>'+T("Date")+'</th><th>'+T("Side")+'</th><th>'+T("Entry → Exit","Entry → Exit")+'</th><th>'+T("Lots")+'</th><th>'+T("Net P/L","Net P/L")+'</th><th>'+T("Setup / note","Setup / note")+'</th><th></th></tr></thead><tbody id="jrows"></tbody></table></div></div>';
+var host=g("tools2");if(host)host.innerHTML=h;
+
+/* checklist logic */
+function ckUpdate(){var n=document.querySelectorAll('#tools2 .chk input:checked').length;g("ckc").textContent=n+" / 6";
+g("cka").textContent=n===6?T("All checks ticked. Still wait for your actual entry trigger.","Sab nishan lag gaye. Phir bhi apne asli entry trigger ka intezar karein."):T("Complete all checks before taking a setup.","Setup lene se pehle sab checks mukammal karein.")}
+(function(){var s=store("gold-checks-v1");if(s&&s.length)s.forEach(function(v,i){if(g("ck"+i))g("ck"+i).checked=!!v});ckUpdate()})();
+if(host)host.addEventListener("change",function(e){if(e.target.closest&&e.target.closest(".chk")){ckUpdate();var a=[];for(var i=0;i<CK.length;i++)a.push(g("ck"+i).checked);store("gold-checks-v1",a)}});
+
+/* journal logic */
+var JK="aurum_xauusd_journal_v1",tr=store(JK);if(!Array.isArray(tr))tr=[];
+function msg(t,bad){var m=g("jmsg");if(!m)return;m.textContent=t;m.style.color=bad?"var(--down)":"";clearTimeout(msg.t);msg.t=setTimeout(function(){m.textContent=""},3200)}
+function jsave(){store(JK,tr);jrender()}
+function jrender(){var b=g("jrows");if(!b)return;
+if(!tr.length)b.innerHTML='<tr><td colspan="7" class="mute">'+T("No trades saved yet. Log your first trade after it closes.","Abhi koi trade save nahi hui. Pehli trade band hone ke baad likhein.")+'</td></tr>';
+else b.innerHTML=tr.slice().reverse().map(function(t,k){var i=tr.length-1-k;return '<tr><td>'+esc(t.date)+'</td><td class="'+(t.side==="BUY"?"g":"r")+'">'+esc(t.side)+'</td><td>'+fx(t.entry,2)+' → '+fx(t.exit,2)+'</td><td>'+fx(t.lot,2)+'</td><td class="'+(t.pl>=0?"g":"r")+'">'+(t.pl>=0?"+":"-")+'$'+fx(Math.abs(t.pl),2)+'</td><td>'+esc(t.setup)+' · '+esc(t.note||"-")+'</td><td><button class="btn" type="button" data-del="'+i+'">'+T("Delete","Hatayein")+'</button></td></tr>'}).join("");
+var n=tr.length,w=tr.filter(function(t){return t.pl>0}).length,net=tr.reduce(function(a,t){return a+t.pl},0);
+g("jst").innerHTML=tile("Total trades",String(n))+tile("Win rate",n?fx(w/n*100,1)+"%":"0%")+tile("Net P/L",(net>=0?"+":"-")+"$"+fx(Math.abs(net),2))+tile("Average P/L",(n&&net/n<0?"-":"+")+"$"+fx(Math.abs(n?net/n:0),2))}
+[["Total trades","Kul trades"],["Win rate","Jeet ki sharah"],["Net P/L","Net P/L"],["Average P/L","Ausat P/L"],["Delete","Hatayein"]].forEach(function(r){T(r[0],r[1])});
+if(g("jd"))g("jd").value=new Date().toLocaleDateString("en-CA");
+if(g("jadd"))g("jadd").addEventListener("click",function(){
+var d=g("jd").value,e=num("je"),x=num("jx"),l=num("jl"),p=num("jp");
+if(!d||!(e>0&&x>0&&l>0)||!isFinite(p)){msg(T("Enter date, entry, exit, lots and net P/L.","Tareekh, entry, exit, lots aur net P/L daalein."),true);return}
+tr.push({date:d,side:g("js").value,entry:e,exit:x,lot:l,pl:p,setup:g("jt").value,note:g("jn").value});jsave();
+["je","jx","jl","jp","jn"].forEach(function(i){g(i).value=""});msg(T("Trade saved on this device.","Trade is device par save ho gayi."))});
+if(g("jrows"))g("jrows").addEventListener("click",function(e){var b=e.target.closest("[data-del]");if(!b)return;tr.splice(+b.getAttribute("data-del"),1);jsave();msg(T("Trade deleted.","Trade hata di gayi."))});
+var armT=0;
+if(g("jclr"))g("jclr").addEventListener("click",function(){var b=g("jclr");
+if(!b.classList.contains("arm")){b.classList.add("arm");b.textContent=T("Press again to delete all","Sab hatane ke liye dobara dabayein");armT=setTimeout(function(){b.classList.remove("arm");b.textContent=T("Clear journal")},3500);return}
+clearTimeout(armT);b.classList.remove("arm");b.textContent=T("Clear journal");tr=[];jsave();msg(T("Journal cleared.","Journal saaf ho gaya."))});
+if(g("jcsv"))g("jcsv").addEventListener("click",function(){
+if(!tr.length){msg(T("No trades to copy.","Copy karne ke liye koi trade nahi."),true);return}
+var rows=[["Date","Side","Entry","Exit","Lots","Net P/L USD","Setup","Note"]].concat(tr.map(function(t){return [t.date,t.side,t.entry,t.exit,t.lot,t.pl,t.setup,t.note]}));
+var csv=rows.map(function(r){return r.map(function(x){return '"'+String(x==null?"":x).replace(/"/g,'""')+'"'}).join(",")}).join("\n"),ta=g("jta");
+function show(){ta.value=csv;ta.classList.remove("gone");ta.focus();ta.select();msg(T("Select the text below and copy it by hand.","Neeche likha text select karke haath se copy karein."),true)}
+if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(csv).then(function(){ta.classList.add("gone");msg(T("CSV copied. Paste it into Excel or a notes app.","CSV copy ho gaya. Excel ya notes app mein paste karein."))},show);else show()});
+jrender();
+
+/* nav link */
+var gl=document.querySelector('nav a[href="#guide"]');
+if(gl){var a=document.createElement("a");a.href="#journal";a.textContent=T("Journal","Journal");gl.parentNode.insertBefore(a,gl)}
+risk2();
+})();
+</script>
+<script>
+/* Trump badge and Made by Khizer footer */
+(function(){
+var XRr=window.XR=window.XR||[];
+[["Made by","Banaya","صنع بواسطة"],["Latest from Washington","Washington se taza","آخر من واشنطن"]].forEach(function(r){XRr.push(r)});
+var h=document.getElementById("trump");
+if(h&&!h.querySelector(".spk")){var s=document.createElement("span");s.className="spk";s.setAttribute("aria-hidden","true");s.appendChild(document.createElement("i"));h.insertBefore(s,h.firstChild)}
+var main=document.querySelector("main");
+if(main&&!document.getElementById("madeby")){
+var f=document.createElement("footer");f.className="made";f.id="madeby";
+f.innerHTML='<span class="mb">Made by</span><span class="nm">Khizer</span><span class="hrt" aria-hidden="true">♥</span>';
+main.appendChild(f)}
+})();
+</script>
+<script>
+/* Signal engine: Roman Urdu labels and nav link */
+(function(){
+var XRr=window.XR=window.XR||[];
+[["Automatic signal & fundamental engine","Khud-kar signal aur fundamental engine"],["Technical signal","Technical signal"],["Trade plan (candidate)","Trade plan (umeedwar)"],["Fundamental bias","Fundamental rujhan"],["Connect market data","Market data jorein"],["Automatic fundamental headlines","Khud-kar fundamental headlines"],["Macro data input (optional)","Macro data (ikhtiyari)"],["Connect / refresh candles","Candles jorein / refresh karein"],["Stop auto refresh","Auto refresh band karein"],["Upload MT5 OHLC CSV","MT5 OHLC CSV upload karein"],["Fetch latest headlines","Taza headlines layein"],["Update fundamental bias","Fundamental rujhan update karein"],["Use in trade planner","Trade planner mein istemal karein"],["Signal","Signal"],
+["This page is for education only, not financial advice. Automatic headline retrieval and connected candle analysis require an available data source; the original manual scores still depend on your selections. Trading can result in losses.","Ye page sirf taleem ke liye hai, financial advice nahi. Khud-kar headlines aur candle tajziye ke liye dastiyab data source chahiye; manual scores aapki apni selection par chalte hain. Trading mein nuqsan ho sakta hai.","هذه الصفحة للتعليم فقط وليست نصيحة مالية. يتطلب جلب العناوين وتحليل الشموع تلقائياً مصدر بيانات متاحاً، وتعتمد النتائج اليدوية على اختياراتك. قد تؤدي التجارة إلى خسائر."]
+].forEach(function(r){XRr.push(r)});
+var lv=document.querySelector('nav a[href="#live"]');
+if(lv&&!document.querySelector('nav a[href="#signal"]')){var a=document.createElement("a");a.href="#signal";a.textContent="Signal";lv.parentNode.insertBefore(a,lv.nextSibling)}
+})();
+</script>
+<script>
+(function(){
+var rows=[
+['Gold Analysis Desk',0,'مكتب تحليل الذهب'],
+['Gold Analysis Desk: Fundamental and Technical','Gold Analysis Desk: Fundamental aur Technical','مكتب تحليل الذهب: الأساسي والفني'],
+['Switch theme','Theme badlein','تغيير المظهر'],
+['Fundamental and technical analysis for XAU/USD in one place. Pick a reading for each factor below and the meter will show your combined bias.','XAU/USD ke liye fundamental aur technical analysis ek jagah. Neeche har factor chunein, aur meter aapko combined bias dikhayega.','التحليل الأساسي والفني للذهب مقابل الدولار في مكان واحد. اختر قراءة لكل عامل أدناه وسيعرض المؤشر الاتجاه المجمّع.'],
+['Bearish','Bearish (Mandi)','هابط'],['Neutral',0,'محايد'],['Bullish','Bullish (Tezi)','صاعد'],
+['Strong bullish','Bohat Bullish (Tezi)','صاعد بقوة'],['Strong bearish','Bohat Bearish (Mandi)','هابط بقوة'],
+['Mixed: fundamental and technical disagree','Mixed: fundamental aur technical mukhtalif','متباين: الأساسي والفني غير متفقين'],
+['Fundamental:',0,'الأساسي:'],['Technical:',0,'الفني:'],['Combined:',0,'المجمّع:'],
+['Fundamental',0,'الأساسي'],['Technical',0,'الفني'],['Levels',0,'المستويات'],['Risk calculator',0,'حاسبة المخاطر'],['Guide',0,'الدليل'],
+['Fundamental scorecard',0,'بطاقة التحليل الأساسي'],['Technical checklist',0,'قائمة التحليل الفني'],
+['Support and resistance levels','Support aur resistance levels','مستويات الدعم والمقاومة'],
+['Risk calculator (XAU/USD)',0,'حاسبة المخاطر (XAU/USD)'],['Quick guide','Mukhtasar guide','دليل سريع'],
+['The major forces that move gold. Check the latest data (DXY, yields, Fed, news) from a trusted source, then choose your reading.','Gold ko asar dene wale bade factors. Latest data (DXY, yields, Fed, news) kisi trusted source se dekh kar apni raye chunein.','أهم العوامل المؤثرة في الذهب. راجع أحدث البيانات (DXY والعوائد والفيدرالي والأخبار) من مصدر موثوق ثم اختر قراءتك.'],
+['Look at these items on your chart (MT5 or TradingView) and select them here. H4 or Daily timeframes work best.','Apne chart (MT5 ya TradingView) par ye cheezein dekhein aur yahan select karein. H4 ya Daily timeframe behtar rehta hai.','تحقق من هذه العناصر على الرسم البياني (MT5 أو TradingView) واخترها هنا. الأفضل استخدام الإطار الزمني H4 أو اليومي.'],
+['Enter the previous day’s (or week’s) High, Low and Close. Pivot points and Fibonacci levels are calculated automatically.','Pichle din (ya haftay) ka High, Low aur Close likhein. Pivot points aur Fibonacci levels khud ban jayenge.','أدخل أعلى وأدنى وإغلاق اليوم (أو الأسبوع) السابق. تُحسب نقاط المحور ومستويات فيبوناتشي تلقائياً.'],
+['The numbers shown are only examples. Enter the real prices from your chart.','Misal ke numbers sirf namuna hain, apne chart ki asli qeematein daalein.','الأرقام المعروضة أمثلة فقط. أدخل الأسعار الحقيقية من الرسم البياني.'],
+['Risk only a small part of your balance on each trade. This calculator works out the lot size.','Har trade mein apni balance ka thora hissa hi risk karein. Ye calculator lot size nikalta hai.','خاطر بجزء صغير فقط من رصيدك في كل صفقة. تحسب هذه الحاسبة حجم اللوت.'],
+['Math: 1 standard lot = 100 oz, so a $1 move equals $100. Check your broker’s contract size in case it differs.','Hisab: 1 standard lot = 100 oz, yani $1 ki move par $100. Agar broker ka contract size alag ho to check kar lein.','الحساب: 1 لوت قياسي = 100 أونصة، أي أن حركة 1$ تساوي 100$. تحقق من حجم العقد لدى وسيطك إن اختلف.'],
+['Gold often rises when the US dollar weakens, real yields (yields minus inflation) fall, the Fed leans toward rate cuts, or global tension increases. Central bank buying adds support too.','Gold aksar tab barhta hai jab US dollar kamzor ho, real yields (yields minus inflation) girein, Fed rate cuts ki taraf jaye, ya duniya mein tension barhe. Central banks ki khareedari bhi support deti hai.','يرتفع الذهب غالباً عندما يضعف الدولار الأمريكي، أو تنخفض العوائد الحقيقية (العوائد ناقص التضخم)، أو يميل الفيدرالي لخفض الفائدة، أو يزداد التوتر العالمي. كما تدعمه مشتريات البنوك المركزية.'],
+['Trading in the direction of the trend is usually better. Price above the 200 MA suggests a bullish trend. RSI above 70 can mean overbought and below 30 oversold, but in a strong trend it can stay there for a long time.','Trend ki simt mein trade karna aam taur par behtar hota hai. 200 MA ke upar price bullish trend batata hai. RSI 70 se upar overbought aur 30 se neeche oversold ho sakta hai, lekin strong trend mein ye der tak rehta hai.','التداول مع اتجاه الترند أفضل عادةً. السعر فوق المتوسط 200 يشير إلى ترند صاعد. قد يعني RSI فوق 70 تشبعاً شرائياً وتحت 30 تشبعاً بيعياً، لكنه قد يبقى هناك طويلاً في الترند القوي.'],
+['Most important:','Sabse zaroori:','الأهم:'],
+['Use a stop loss on every trade and keep your risk to 1-2% or less.','Stop loss har trade mein lagayein aur risk 1-2% se zyada na rakhein.','استخدم وقف الخسارة في كل صفقة وأبقِ مخاطرتك عند 1-2% أو أقل.'],
+['This page is for education only, not financial advice. It has no live prices, and the scores depend on your own selections. Trading can result in losses.','Ye page sirf taleem ke liye hai, financial advice nahi. Isme live prices nahi hain, aur scores aapki apni selection par chalte hain. Trading mein nuqsan ho sakta hai.','هذه الصفحة للتعليم فقط وليست نصيحة مالية. لا تحتوي على أسعار مباشرة، والنتائج تعتمد على اختياراتك. قد تؤدي التجارة إلى خسائر.'],
+['High',0,'الأعلى'],['Low',0,'الأدنى'],['Close',0,'الإغلاق'],['Balance ($)',0,'الرصيد ($)'],['Risk (%)',0,'المخاطرة (%)'],['Entry',0,'الدخول'],['Stop loss',0,'وقف الخسارة'],
+['Pivot levels',0,'مستويات المحور'],['Price',0,'السعر'],['Fibonacci (High to Low)','Fibonacci (High se Low tak)','فيبوناتشي (من الأعلى للأدنى)'],['Pivot',0,'المحور'],['0% (High)',0,'0% (الأعلى)'],['100% (Low)',0,'100% (الأدنى)'],
+['Enter a valid balance, risk and stop loss (stop loss must differ from entry).','Balance, risk aur stop loss sahi daalein (stop loss entry se alag ho).','أدخل رصيداً ونسبة مخاطرة ووقف خسارة صحيحة (يجب أن يختلف وقف الخسارة عن الدخول).'],
+['Even the minimum lot (0.01) risks more than your limit at this stop loss.','Is stop loss par minimum lot (0.01) bhi aapki limit se zyada risk deta hai.','حتى أقل لوت (0.01) يتجاوز حد المخاطرة عند وقف الخسارة هذا.'],
+['US Dollar (DXY)',0,'الدولار الأمريكي (DXY)'],['A weaker dollar supports gold','Dollar kamzor ho to gold ko support milti hai','ضعف الدولار يدعم الذهب'],['Dollar falling','Dollar gir raha hai','الدولار يهبط'],['Dollar flat',0,'الدولار مستقر'],['Dollar rising','Dollar barh raha hai','الدولار يرتفع'],
+['Real yields',0,'العوائد الحقيقية'],['US 10Y yield minus inflation',0,'عائد السندات الأمريكية 10 سنوات ناقص التضخم'],['Yields falling','Yields gir rahi hain','العوائد تهبط'],['Flat',0,'مستقرة'],['Yields rising','Yields barh rahi hain','العوائد ترتفع'],
+['Fed policy',0,'سياسة الفيدرالي'],['Expectations of rate cuts or hikes','Rate cut ya hike ki umeed','توقعات خفض أو رفع الفائدة'],['Cuts expected','Cuts ki umeed','توقع خفض'],['On hold','Hold','تثبيت'],['Hikes or hawkish','Hikes ya hawkish','رفع أو تشدد'],
+['Inflation',0,'التضخم'],['CPI and PCE trend','CPI aur PCE ka rujhan','اتجاه CPI وPCE'],['Rising (hedge demand)','Barh rahi hai (hedge demand)','ترتفع (طلب التحوط)'],['Stable',0,'مستقرة'],['Falling','Gir rahi hai','تنخفض'],
+['Geopolitics',0,'الجيوسياسة'],['War, tension, safe-haven demand','Jang, tension, safe-haven demand','حرب وتوتر وطلب الملاذ الآمن'],['Tension rising','Tension barh rahi hai','التوتر يتصاعد'],['Normal',0,'عادي'],['Calm','Sukoon','هدوء'],
+['Central bank and ETF demand','Central bank aur ETF demand','طلب البنوك المركزية وصناديق ETF'],['Central bank buying, ETF flows','Central banks ki khareedari, ETF flows','مشتريات البنوك المركزية وتدفقات ETF'],['Buying','Khareed rahe hain','شراء'],['Mixed',0,'متباين'],['Selling','Bech rahe hain','بيع'],
+['Price vs 200 MA',0,'السعر مقابل المتوسط 200'],['Direction of the long-term trend','Lambay trend ki simt','اتجاه الترند طويل الأجل'],['Above 200 MA','200 MA ke upar','فوق المتوسط 200'],['Near','Qareeb','قريب'],['Below','Neeche','تحته'],
+['50 MA vs 200 MA',0,'المتوسط 50 مقابل 200'],['Golden or death cross','Golden ya death cross','تقاطع ذهبي أو تقاطع الموت'],['50 above','50 upar','50 فوق'],['Equal','Barabar','متساويان'],['50 below','50 neeche','50 تحت'],
+['Momentum',0,'الزخم'],['Above 50, below 70','50 se upar, 70 se neeche','فوق 50 وتحت 70'],['Between 40 and 60','40 se 60 ke beech','بين 40 و60'],['Below 50','50 se neeche','تحت 50'],
+['Momentum direction','Momentum ki simt','اتجاه الزخم'],['Above signal','Signal ke upar','فوق الإشارة'],['Crossing','Cross ho raha hai','يتقاطع'],['Below signal','Signal ke neeche','تحت الإشارة'],
+['Price structure',0,'هيكل السعر'],['Pattern of highs and lows','Highs aur lows ka pattern','نمط القمم والقيعان'],['Higher highs, higher lows',0,'قمم أعلى وقيعان أعلى'],['Range',0,'نطاق'],['Lower highs, lower lows',0,'قمم أدنى وقيعان أدنى']
+];
+rows=rows.concat(window.XR||[]);
+var M={},O=new WeakMap(),L='en',T0=document.title;
+rows.forEach(function(r){M[r[0]]={ur:r[1]||r[0],ar:r[2]}});
+function tr(t){var k=t.trim(),v,m,p;if(!k||L==='en')return t;m=M[k];v=m&&m[L];
+if(!v){m=k.match(/^([0-9.]+) lot$/);
+if(m){v=L==='ar'?m[1]+' لوت':k}
+else if(k.indexOf('Risk: $')===0&&k.indexOf(' | ')>0){p=k.split(' | ');if(p.length===3){var a=p[0].slice(6),b=p[1].replace('Stop loss distance: ','').replace(' points',''),c=p[2].replace('Target 1:2: ','');
+v=L==='ar'?'المخاطرة: '+a+' | مسافة وقف الخسارة: '+b+' نقطة | الهدف 1:2: '+c:'Risk: '+a+' | Stop loss ka faasla: '+b+' points | Target 1:2: '+c}}}
+return v?t.replace(k,function(){return v}):t}
+function walk(n){var w=document.createTreeWalker(n,NodeFilter.SHOW_TEXT),x,a=[];while((x=w.nextNode()))a.push(x);
+a.forEach(function(t){var pn=t.parentNode.nodeName;if(pn==='SCRIPT'||pn==='STYLE')return;if(!O.has(t))O.set(t,t.nodeValue);var o=O.get(t),v=L==='en'?o:tr(o);if(t.nodeValue!==v)t.nodeValue=v})}
+function set(l){L=l;var h=document.documentElement;h.lang=l==='ur'?'ur-Latn':l;h.dir=l==='ar'?'rtl':'ltr';walk(document.body);document.title=tr(T0);
+document.querySelectorAll('.langs button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});
+try{localStorage.setItem('gold-lang',l)}catch(e){}}
+document.querySelectorAll('.langs button').forEach(function(b){b.addEventListener('click',function(){set(b.dataset.l)})});
+new MutationObserver(function(){walk(document.body)}).observe(document.body,{childList:true,subtree:true});
+var s='en';try{s=localStorage.getItem('gold-lang')||'en'}catch(e){}
+if(s!=='en')set(s);
+
+})();
+</script>
+
+</body></html>
