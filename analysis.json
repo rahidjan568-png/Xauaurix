@@ -1,16 +1,17 @@
 {
-  "updated_at": "2026-12-08T17:15:44.257224+00:00",
-  "bias": "BULLISH",
+  "updated_at": "2026-12-08T18:52:36.019322+00:00",
+  "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
+    "Potential gold-negative news: Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post",
     "Potential gold-positive news: Trump demands ‘giant’ Fed rate cut, days before an expected hike - NBC News",
     "Potential gold-positive news: Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut - The Hill"
   ],
   "levels": [
     {
       "name": "Support",
-      "price": 3781.5
+      "price": 3790.800048828125
     },
     {
       "name": "Resistance",
@@ -28,42 +29,42 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3795.10009765625,
-    "ema20": 3799.527973094825,
-    "ema50": 3800.89279160226,
-    "rsi": 51.101320006596445,
-    "support": 3781.5,
+    "price": 3794.699951171875,
+    "ema20": 3797.8425650141644,
+    "ema50": 3799.8558107898393,
+    "rsi": 44.99007127576912,
+    "support": 3790.800048828125,
     "resistance": 3826.300048828125,
-    "atr": 9.992815290178571
+    "atr": 6.314243861607143
   },
-  "news_bias": "BULLISH",
-  "news_score": 2,
+  "news_bias": "NEUTRAL",
+  "news_score": 1,
   "market": {
     "gold": {
-      "price": 3795.2,
+      "price": 3794.7,
       "previous": 3770.9
     },
     "dollar_index": {
-      "price": 104.713,
+      "price": 104.752,
       "previous": 105.04
     },
     "us_10y_yield": {
-      "price": 4.987,
+      "price": 4.983,
       "previous": 5.076
     },
     "gold_chart_source": "GC=F"
   },
   "news": [
     "Gold Technical Outlook: XAU/USD Rebounds 10%—Rally Faces Key Resistance Ahead of Fed - FOREX.com",
-    "Gold Futures - CME Group",
     "Gold Price Forecast: XAU/USD stalls below $3,800 within a near-term bullish structure - www.tmgm.com",
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Pulls Back As Appetite For Risk Declines - FXEmpire",
     "XAU Society Brings AI-Assisted Market Research, Gold Trading Signals and Structured Education Into One XAU/USD Platform - TechBullion",
-    "The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More. - WSJ",
-    "The Fed's looming interest rate increase is the easy part. What comes next will be harder - CNBC",
+    "Gold Price Forecast: Can XAU/USD Break US$3,800 and Extend Towards US$4,000? - Mitrade",
+    "Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with dot plot in focus - Yahoo Finance",
+    "Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post",
     "Trump demands ‘giant’ Fed rate cut, days before an expected hike - NBC News",
-    "The Fed Is About To Make A 'Big Mistake.' Trump Isn't The Only Critic. - Investor's Business Daily",
     "Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut - The Hill",
+    "Will the Fed Raise Interest Rates This Week? - Investopedia",
     "Newsquawk US Market Wrap - Stocks hit on more tech woes while bonds rally on weak jobs report - Newsquawk",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
@@ -72,8 +73,8 @@
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
     "US Dollar Hits Highest Level Since March 2025 as Treasury Yields Climb - Investing.com",
-    "US Dollar Price Forecast: Yields Slide, DXY Eyes 104.08 as EUR/USD, GBP/USD Stall - Yahoo Finance",
-    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - 富途牛牛"
+    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - 富途牛牛",
+    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - StoneX"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
