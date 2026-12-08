@@ -1,20 +1,19 @@
 {
-  "updated_at": "2026-12-08T20:39:33.759987+00:00",
+  "updated_at": "2026-12-08T21:29:52.097914+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
-    "Potential gold-positive news: Trump demands ‘giant’ Fed rate cut, days before an expected hike - NBC News",
     "Potential gold-negative news: Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post"
   ],
   "levels": [
     {
       "name": "Support",
-      "price": 3783.89990234375
+      "price": 3782.300048828125
     },
     {
       "name": "Resistance",
-      "price": 3807.300048828125
+      "price": 3802.39990234375
     }
   ],
   "scenarios": [
@@ -28,23 +27,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3787.89990234375,
-    "ema20": 3793.7402391711566,
-    "ema50": 3797.393713418493,
-    "rsi": 34.743099912965235,
-    "support": 3783.89990234375,
-    "resistance": 3807.300048828125,
-    "atr": 4.878557477678571
+    "price": 3782.60009765625,
+    "ema20": 3790.6300000189462,
+    "ema50": 3795.486411973157,
+    "rsi": 21.73929825915775,
+    "support": 3782.300048828125,
+    "resistance": 3802.39990234375,
+    "atr": 4.421421595982143
   },
   "news_bias": "NEUTRAL",
-  "news_score": 0,
+  "news_score": -1,
   "market": {
     "gold": {
-      "price": 3787.9,
+      "price": 3782.6,
       "previous": 3770.9
     },
     "dollar_index": {
-      "price": 104.708,
+      "price": 104.745,
       "previous": 105.04
     },
     "us_10y_yield": {
@@ -58,9 +57,9 @@
     "Gold Price Forecast: XAU/USD stalls below $3,800 within a near-term bullish structure - www.tmgm.com",
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Pulls Back As Appetite For Risk Declines - FXEmpire",
     "Gold Price Forecast: Can XAU/USD Break US$3,800 and Extend Towards US$4,000? - Mitrade",
-    "GOLD (XAUUSD) ANALYSIS — DECEMBER 7, 2026 | 3,763 IS THE BIG DECISION LEVEL! Bulls vs Bears - Binance",
-    "The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More. - WSJ",
-    "Trump demands ‘giant’ Fed rate cut, days before an expected hike - NBC News",
+    "XAU Society Brings AI-Assisted Market Research, Gold Trading Signals and Structured Education Into One XAU/USD Platform - TechBullion",
+    "The Fed's looming interest rate increase is the easy part. What comes next will be harder - CNBC",
+    "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision - PBS",
     "Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post",
     "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers - CNBC",
     "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
@@ -73,7 +72,7 @@
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
     "US Dollar Hits Highest Level Since March 2025 as Treasury Yields Climb - Investing.com",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - 富途牛牛",
-    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - StoneX"
+    "US Dollar Price Forecast: Yields Slide, DXY Eyes 104.08 as EUR/USD, GBP/USD Stall - Yahoo Finance"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
