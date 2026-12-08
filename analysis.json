@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-08T19:54:04.138250+00:00",
+  "updated_at": "2026-12-08T20:39:33.759987+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
-    "Potential gold-negative news: Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post",
-    "Potential gold-positive news: Trump demands ‘giant’ Fed rate cut, days before an expected hike - NBC News"
+    "Potential gold-positive news: Trump demands ‘giant’ Fed rate cut, days before an expected hike - NBC News",
+    "Potential gold-negative news: Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post"
   ],
   "levels": [
     {
       "name": "Support",
-      "price": 3790.0
+      "price": 3783.89990234375
     },
     {
       "name": "Resistance",
-      "price": 3816.800048828125
+      "price": 3807.300048828125
     }
   ],
   "scenarios": [
@@ -28,27 +28,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3793.10009765625,
-    "ema20": 3795.868073256317,
-    "ema50": 3798.648919524301,
-    "rsi": 35.7143815311146,
-    "support": 3790.0,
-    "resistance": 3816.800048828125,
-    "atr": 4.821393694196429
+    "price": 3787.89990234375,
+    "ema20": 3793.7402391711566,
+    "ema50": 3797.393713418493,
+    "rsi": 34.743099912965235,
+    "support": 3783.89990234375,
+    "resistance": 3807.300048828125,
+    "atr": 4.878557477678571
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3793.1,
+      "price": 3787.9,
       "previous": 3770.9
     },
     "dollar_index": {
-      "price": 104.729,
+      "price": 104.708,
       "previous": 105.04
     },
     "us_10y_yield": {
-      "price": 4.996,
+      "price": 5.004,
       "previous": 5.076
     },
     "gold_chart_source": "GC=F"
@@ -57,13 +57,13 @@
     "Gold Technical Outlook: XAU/USD Rebounds 10%—Rally Faces Key Resistance Ahead of Fed - FOREX.com",
     "Gold Price Forecast: XAU/USD stalls below $3,800 within a near-term bullish structure - www.tmgm.com",
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Pulls Back As Appetite For Risk Declines - FXEmpire",
-    "XAU Society Brings AI-Assisted Market Research, Gold Trading Signals and Structured Education Into One XAU/USD Platform - TechBullion",
     "Gold Price Forecast: Can XAU/USD Break US$3,800 and Extend Towards US$4,000? - Mitrade",
-    "Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with dot plot in focus - Yahoo Finance",
-    "Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post",
-    "Federal Reserve likely to raise rates to keep up inflation fight - The Hill",
-    "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
+    "GOLD (XAUUSD) ANALYSIS — DECEMBER 7, 2026 | 3,763 IS THE BIG DECISION LEVEL! Bulls vs Bears - Binance",
+    "The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More. - WSJ",
     "Trump demands ‘giant’ Fed rate cut, days before an expected hike - NBC News",
+    "Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post",
+    "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers - CNBC",
+    "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
     "Newsquawk US Market Wrap - Stocks hit on more tech woes while bonds rally on weak jobs report - Newsquawk",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
