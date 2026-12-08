@@ -1,0 +1,6 @@
+# This repository has no framework or build step. A scheduled GitHub Action
+# (.github/workflows/daily.yml) runs bot/analyze.py and commits the resulting
+# analysis.json; Netlify only needs to publish the repository files as-is.
+[build]
+  publish = "."
+  command = ""
