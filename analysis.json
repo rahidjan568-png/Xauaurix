@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T07:18:07.696389+00:00",
+  "updated_at": "2026-12-09T09:27:37.658158+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -9,11 +9,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3760.5
+      "price": 3773.39990234375
     },
     {
       "name": "Resistance",
-      "price": 3809.300048828125
+      "price": 3807.89990234375
     }
   ],
   "scenarios": [
@@ -27,23 +27,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3774.60009765625,
-    "ema20": 3784.8528923461918,
-    "ema50": 3787.7655661307876,
-    "rsi": 21.142034251736845,
-    "support": 3760.5,
-    "resistance": 3809.300048828125,
-    "atr": 6.421421595982143
+    "price": 3805.699951171875,
+    "ema20": 3793.154891156817,
+    "ema50": 3790.9278249013387,
+    "rsi": 69.19483758810301,
+    "support": 3773.39990234375,
+    "resistance": 3807.89990234375,
+    "atr": 7.714268275669643
   },
   "news_bias": "NEUTRAL",
   "news_score": 1,
   "market": {
     "gold": {
-      "price": 3775.1,
+      "price": 3805.7,
       "previous": 3783.3
     },
     "dollar_index": {
-      "price": 104.842,
+      "price": 104.761,
       "previous": 104.9
     },
     "us_10y_yield": {
@@ -53,13 +53,13 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold Price Forecast: XAU/USD advance pauses below $3,800 as near-term structure remains bullish - www.tmgm.com",
     "Gold (XAU/USD) Price Forecast: Bullish Reversal Opens Path Toward Recovery - FXEmpire",
-    "Gold Technical Outlook: XAU/USD Rebounds 10%—Rally Faces Key Resistance Ahead of Fed - FOREX.com",
+    "Gold Price Forecast: XAU/USD advance pauses below $3,800 as near-term structure remains bullish - www.tmgm.com",
+    "Gold Analysis: Is XAU/USD Losing Direction Again? - FOREX.com",
     "Gold Price Forecast: Can XAU/USD Break US$3,800 and Extend Towards US$4,000? - Mitrade",
     "GOLD: A Safe Haven Amid Economic Uncertainty for OANDA:XAUUSD by Paradise_Noir - TradingView",
     "Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with dot plot in focus - Yahoo Finance",
-    "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates - The Seattle Times",
+    "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates - ABC News - Breaking News, Latest News and Videos",
     "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts - CNBC",
     "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision - PBS",
     "The Fed Is About To Make A 'Big Mistake.' Trump Isn't The Only Critic. - Investor's Business Daily",
