@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-08T23:26:10.711391+00:00",
+  "updated_at": "2026-12-09T00:23:10.363026+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
-    "Potential gold-positive news: Trump demands ‘giant’ Fed rate cut, days before an expected hike - NBC News",
-    "Potential gold-negative news: Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post"
+    "Potential gold-negative news: Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post",
+    "Potential gold-positive news: Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting - Al Jazeera"
   ],
   "levels": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3802.39990234375
+      "price": 3797.0
     }
   ],
   "scenarios": [
@@ -28,19 +28,19 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3775.800048828125,
-    "ema20": 3786.2216409471907,
-    "ema50": 3792.80639601835,
-    "rsi": 27.083545260343257,
+    "price": 3780.699951171875,
+    "ema20": 3784.764227402703,
+    "ema50": 3791.4407449181567,
+    "rsi": 40.10986431287854,
     "support": 3774.199951171875,
-    "resistance": 3802.39990234375,
-    "atr": 4.7357177734375
+    "resistance": 3797.0,
+    "atr": 5.292864118303571
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3776.3,
+      "price": 3780.7,
       "previous": 3770.9
     },
     "dollar_index": {
@@ -56,21 +56,21 @@
   "news": [
     "Gold Technical Outlook: XAU/USD Rebounds 10%—Rally Faces Key Resistance Ahead of Fed - FOREX.com",
     "Gold Price Forecast: XAU/USD advance pauses below $3,800 as near-term structure remains bullish - www.tmgm.com",
-    "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Pulls Back As Appetite For Risk Declines - FXEmpire",
+    "Gold (XAU/USD) Price Forecast: Bullish Reversal Opens Path Toward Recovery - FXEmpire",
     "Gold Price Forecast: Can XAU/USD Break US$3,800 and Extend Towards US$4,000? - Mitrade",
     "XAU Society Brings AI-Assisted Market Research, Gold Trading Signals and Structured Education Into One XAU/USD Platform - TechBullion",
-    "Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with dot plot in focus - Yahoo Finance",
     "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision - PBS",
-    "Trump demands ‘giant’ Fed rate cut, days before an expected hike - NBC News",
+    "Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with dot plot in focus - Yahoo Finance",
     "The Fed Is About To Make A 'Big Mistake.' Trump Isn't The Only Critic. - Investor's Business Daily",
     "Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post",
+    "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting - Al Jazeera",
     "Newsquawk US Market Wrap - Stocks hit on more tech woes while bonds rally on weak jobs report - Newsquawk",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
     "FX Daily Snapshot - MUFG Research",
-    "Copper jumps 2.16% as 10-year Treasury yield holds at 5.01%, dollar firms - CEO Economy",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
+    "Copper jumps 2.16% as 10-year Treasury yield holds at 5.01%, dollar firms - CEO Economy",
     "US Dollar Hits Highest Level Since March 2025 as Treasury Yields Climb - Investing.com",
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - 富途牛牛"
