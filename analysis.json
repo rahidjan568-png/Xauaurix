@@ -1,13 +1,16 @@
 {
-  "updated_at": "2026-12-09T16:17:10.365439+00:00",
-  "bias": "NEUTRAL",
+  "updated_at": "2026-12-09T17:53:50.009514+00:00",
+  "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
-  "drivers": [],
+  "drivers": [
+    "Potential gold-negative news: Rate hike expected as Trump calls for cut ahead of December Fed meeting - USA Today",
+    "Potential gold-negative news: Fed poised to unveil rate hike, updated policymakers' projections - Reuters"
+  ],
   "levels": [
     {
       "name": "Support",
-      "price": 3793.39990234375
+      "price": 3794.39990234375
     },
     {
       "name": "Resistance",
@@ -25,27 +28,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3812.800048828125,
-    "ema20": 3810.6487093439337,
-    "ema50": 3802.947671539532,
-    "rsi": 57.002492374414025,
-    "support": 3793.39990234375,
+    "price": 3809.699951171875,
+    "ema20": 3809.7223301212043,
+    "ema50": 3804.130139862596,
+    "rsi": 50.45748296605977,
+    "support": 3794.39990234375,
     "resistance": 3841.699951171875,
-    "atr": 11.25
+    "atr": 10.521466936383929
   },
-  "news_bias": "NEUTRAL",
-  "news_score": 0,
+  "news_bias": "BEARISH",
+  "news_score": -2,
   "market": {
     "gold": {
-      "price": 3812.2,
+      "price": 3809.7,
       "previous": 3783.3
     },
     "dollar_index": {
-      "price": 104.666,
+      "price": 104.695,
       "previous": 104.9
     },
     "us_10y_yield": {
-      "price": 4.973,
+      "price": 4.967,
       "previous": 5.076
     },
     "gold_chart_source": "GC=F"
@@ -56,16 +59,21 @@
     "Gold (XAUUSD) & Silver Price Forecast: Gold Holds $3,727 as Citi Sees $5bn Index Bid - FXEmpire",
     "Gold Analysis: Is XAU/USD Losing Direction Again? - FOREX.com",
     "Gold Price Forecast: Can XAU/USD Break US$3,800 and Extend Towards US$4,000? - Mitrade",
+    "Trump pressed Federal Reserve to cut interest rates in email to Board of Governors, sources say - ABC News - Breaking News, Latest News and Videos",
+    "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut - NBC News",
+    "Fed rate decision live updates: Interest rates and 2027 outlook in focus - CNBC",
+    "Rate hike expected as Trump calls for cut ahead of December Fed meeting - USA Today",
+    "Fed poised to unveil rate hike, updated policymakers' projections - Reuters",
+    "Newsquawk US Market Wrap - Stocks hit on more tech woes while bonds rally on weak jobs report - Newsquawk",
+    "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
+    "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
+    "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
+    "FX Daily Snapshot - MUFG Research",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
     "Copper jumps 2.16% as 10-year Treasury yield holds at 5.01%, dollar firms - CEO Economy",
-    "US dollar strength masks growing disconnect with Treasury yields - StoneX",
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
-    "US Dollar Hits Highest Level Since March 2025 as Treasury Yields Climb - Investing.com",
-    "Precious metals surge over growing geopolitical tensions - DD News",
-    "AI Drives Global Goods Trade Facing Trump Tariffs, War Headwinds - Bloomberg.com",
-    "As U.S.-Canada tensions escalate, Republicans could face political consequences - The Washington Post",
-    "EU-US tariffs: tensions, trade deal and what could change - European Parliament",
-    "How Trump's tariffs work to redistribute wealth up the food chain - CBC"
+    "US Dollar Price Forecast: Yields Slide, DXY Eyes 104.08 as EUR/USD, GBP/USD Stall - Yahoo Finance",
+    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - 富途牛牛"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
