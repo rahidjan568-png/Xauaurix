@@ -1,12 +1,9 @@
 {
-  "updated_at": "2026-12-09T21:00:30.978082+00:00",
+  "updated_at": "2026-12-09T22:18:32.683033+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
-  "drivers": [
-    "Potential gold-positive news: Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
-    "Potential gold-negative news: Trump berates Fed governors ahead of likely interest-rate hike - The Washington Post"
-  ],
+  "drivers": [],
   "levels": [
     {
       "name": "Support",
@@ -14,7 +11,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3869.0
+      "price": 3881.199951171875
     }
   ],
   "scenarios": [
@@ -28,23 +25,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3856.89990234375,
-    "ema20": 3814.2390218214337,
-    "ema50": 3806.765418329062,
-    "rsi": 59.516286417917385,
+    "price": 3858.800048828125,
+    "ema20": 3830.748550923768,
+    "ema50": 3815.3738709914196,
+    "rsi": 60.107352183293585,
     "support": 3740.0,
-    "resistance": 3869.0,
-    "atr": 27.149989536830358
+    "resistance": 3881.199951171875,
+    "atr": 31.642857142857142
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3856.9,
+      "price": 3858.8,
       "previous": 3783.3
     },
     "dollar_index": {
-      "price": 104.673,
+      "price": 104.583,
       "previous": 104.9
     },
     "us_10y_yield": {
@@ -54,26 +51,26 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
+    "Gold Futures - CME Group",
     "Gold Technical Outlook: XAU/USD Rebounds 10%—Rally Faces Key Resistance Ahead of Fed - StoneX",
     "Gold Price Forecast: XAU/USD advance pauses below $3,800 as near-term structure remains bullish - www.tmgm.com",
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Pulls Back As Appetite For Risk Declines - FXEmpire",
     "Gold Price Forecast: Can XAU/USD Break US$3,800 and Extend Towards US$4,000? - Mitrade",
-    "Gold Analysis: Is XAU/USD Losing Direction Again? - FOREX.com",
-    "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
-    "Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
-    "Trump berates Fed governors ahead of likely interest-rate hike - The Washington Post",
-    "How Trump Is Again Trying to Sway Fed Rate Decisions - Bloomberg",
-    "Federal Reserve hikes interest rates in defiance of Donald Trump - Sky News",
+    "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
+    "Fed raises rates, defying pressure from Trump for a cut: Live updates | CNN Business - CNN",
+    "Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
+    "The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR",
+    "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts - CBS News",
     "Newsquawk US Market Wrap - Stocks hit on more tech woes while bonds rally on weak jobs report - Newsquawk",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
-    "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
+    "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
     "FX Daily Snapshot - MUFG Research",
     "US stocks and yields fall; Fed hikes, signals more rate increases - Yahoo Finance",
     "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "Copper jumps 2.16% as 10-year Treasury yield holds at 5.01%, dollar firms - CEO Economy",
-    "Dollar steady as sliding yields temper safe-haven bid - CNBC"
+    "US dollar strength masks growing disconnect with Treasury yields - StoneX",
+    "Copper jumps 2.16% as 10-year Treasury yield holds at 5.01%, dollar firms - CEO Economy"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
