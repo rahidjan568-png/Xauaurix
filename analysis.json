@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:23:10.363026+00:00",
+  "updated_at": "2026-12-09T01:49:09.352193+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -10,11 +10,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3774.199951171875
+      "price": 3767.699951171875
     },
     {
       "name": "Resistance",
-      "price": 3797.0
+      "price": 3796.10009765625
     }
   ],
   "scenarios": [
@@ -28,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3780.699951171875,
-    "ema20": 3784.764227402703,
-    "ema50": 3791.4407449181567,
-    "rsi": 40.10986431287854,
-    "support": 3774.199951171875,
-    "resistance": 3797.0,
-    "atr": 5.292864118303571
+    "price": 3773.89990234375,
+    "ema20": 3783.069960484004,
+    "ema50": 3789.4425038371965,
+    "rsi": 42.70824944581255,
+    "support": 3767.699951171875,
+    "resistance": 3796.10009765625,
+    "atr": 8.771449497767858
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3780.7,
+      "price": 3773.7,
       "previous": 3770.9
     },
     "dollar_index": {
-      "price": 104.753,
+      "price": 104.755,
       "previous": 105.04
     },
     "us_10y_yield": {
@@ -60,7 +60,7 @@
     "Gold Price Forecast: Can XAU/USD Break US$3,800 and Extend Towards US$4,000? - Mitrade",
     "XAU Society Brings AI-Assisted Market Research, Gold Trading Signals and Structured Education Into One XAU/USD Platform - TechBullion",
     "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision - PBS",
-    "Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with dot plot in focus - Yahoo Finance",
+    "The Fed's looming interest rate increase is the easy part. What comes next will be harder - CNBC",
     "The Fed Is About To Make A 'Big Mistake.' Trump Isn't The Only Critic. - Investor's Business Daily",
     "Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post",
     "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting - Al Jazeera",
@@ -71,8 +71,8 @@
     "FX Daily Snapshot - MUFG Research",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
     "Copper jumps 2.16% as 10-year Treasury yield holds at 5.01%, dollar firms - CEO Economy",
-    "US Dollar Hits Highest Level Since March 2025 as Treasury Yields Climb - Investing.com",
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
+    "US Dollar Hits Highest Level Since March 2025 as Treasury Yields Climb - Investing.com",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - 富途牛牛"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
