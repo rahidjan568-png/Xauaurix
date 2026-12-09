@@ -1,9 +1,13 @@
 {
-  "updated_at": "2026-12-09T22:18:32.683033+00:00",
+  "updated_at": "2026-12-09T23:32:31.130405+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
-  "drivers": [],
+  "drivers": [
+    "Potential gold-positive news: Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
+    "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+    "Potential gold-negative news: Here's how the Federal Reserve's latest rate hike could affect you - PBS"
+  ],
   "levels": [
     {
       "name": "Support",
@@ -25,19 +29,19 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3858.800048828125,
-    "ema20": 3830.748550923768,
-    "ema50": 3815.3738709914196,
-    "rsi": 60.107352183293585,
+    "price": 3854.199951171875,
+    "ema20": 3833.7314285682314,
+    "ema50": 3817.7529422389184,
+    "rsi": 72.44723678138186,
     "support": 3740.0,
     "resistance": 3881.199951171875,
-    "atr": 31.642857142857142
+    "atr": 28.999982561383927
   },
   "news_bias": "NEUTRAL",
-  "news_score": 0,
+  "news_score": 1,
   "market": {
     "gold": {
-      "price": 3858.8,
+      "price": 3854.2,
       "previous": 3783.3
     },
     "dollar_index": {
@@ -56,11 +60,11 @@
     "Gold Price Forecast: XAU/USD advance pauses below $3,800 as near-term structure remains bullish - www.tmgm.com",
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Pulls Back As Appetite For Risk Declines - FXEmpire",
     "Gold Price Forecast: Can XAU/USD Break US$3,800 and Extend Towards US$4,000? - Mitrade",
-    "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
-    "Fed raises rates, defying pressure from Trump for a cut: Live updates | CNN Business - CNN",
-    "Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
-    "The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR",
-    "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts - CBS News",
+    "Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
+    "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting - The New York Times",
+    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+    "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
+    "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
     "Newsquawk US Market Wrap - Stocks hit on more tech woes while bonds rally on weak jobs report - Newsquawk",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
