@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-09T12:44:55.077128+00:00",
+  "updated_at": "2026-12-09T14:32:51.915615+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
-    "Potential gold-positive news: Trump Sent Email To Federal Reserve Board Members Demanding Interest Rate Cuts, Reports Say - Forbes"
+    "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC"
   ],
   "levels": [
     {
       "name": "Support",
-      "price": 3780.800048828125
+      "price": 3793.39990234375
     },
     {
       "name": "Resistance",
@@ -27,42 +27,42 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3800.800048828125,
-    "ema20": 3798.4472832895644,
-    "ema50": 3794.928969859342,
-    "rsi": 49.602056741722194,
-    "support": 3780.800048828125,
+    "price": 3807.60009765625,
+    "ema20": 3802.2612325266973,
+    "ema50": 3797.60045839569,
+    "rsi": 59.902225299651406,
+    "support": 3793.39990234375,
     "resistance": 3812.60009765625,
-    "atr": 5.9215087890625
+    "atr": 6.328578404017857
   },
   "news_bias": "NEUTRAL",
   "news_score": 1,
   "market": {
     "gold": {
-      "price": 3800.8,
+      "price": 3807.6,
       "previous": 3783.3
     },
     "dollar_index": {
-      "price": 104.703,
+      "price": 104.641,
       "previous": 104.9
     },
     "us_10y_yield": {
-      "price": 5.004,
+      "price": 4.979,
       "previous": 5.076
     },
     "gold_chart_source": "GC=F"
   },
   "news": [
     "Gold Technical Outlook: XAU/USD Rebounds 10%—Rally Faces Key Resistance Ahead of Fed - StoneX",
-    "Gold (XAU/USD) Price Forecast: Bullish Reversal Opens Path Toward Recovery - FXEmpire",
     "Gold Price Forecast: XAU/USD advance pauses below $3,800 as near-term structure remains bullish - www.tmgm.com",
+    "Gold (XAUUSD) & Silver Price Forecast: Gold Holds $3,727 as Citi Sees $5bn Index Bid - FXEmpire",
     "Gold Analysis: Is XAU/USD Losing Direction Again? - FOREX.com",
     "Gold Price Forecast: Can XAU/USD Break US$3,800 and Extend Towards US$4,000? - Mitrade",
-    "Trump aide ‘emailed Fed officials urging them to cut interest rates’ - The Guardian",
-    "The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027? - CBS News",
+    "Trump aide ‘emailed Fed officials urging them to cut interest rates’ | Federal Reserve - The Guardian",
+    "Fed rate decision live updates: Interest rates and 2027 outlook in focus - CNBC",
+    "Trump tells Federal Reserve to cut interest rates in email to board of directors, sources say - ABC News - Breaking News, Latest News and Videos",
+    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
     "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting - AP News",
-    "Trump Sent Email To Federal Reserve Board Members Demanding Interest Rate Cuts, Reports Say - Forbes",
-    "(1) Fed expected to raise interest rates despite Trump pressure – US politics live - The Guardian",
     "Newsquawk US Market Wrap - Stocks hit on more tech woes while bonds rally on weak jobs report - Newsquawk",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
@@ -70,9 +70,9 @@
     "FX Daily Snapshot - MUFG Research",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
     "Copper jumps 2.16% as 10-year Treasury yield holds at 5.01%, dollar firms - CEO Economy",
+    "US dollar strength masks growing disconnect with Treasury yields - StoneX",
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
-    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - 富途牛牛",
-    "US Dollar Hits Highest Level Since March 2025 as Treasury Yields Climb - Investing.com"
+    "US Dollar Price Forecast: Yields Slide, DXY Eyes 104.08 as EUR/USD, GBP/USD Stall - Yahoo Finance"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
