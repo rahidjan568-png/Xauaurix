@@ -1,16 +1,13 @@
 {
-  "updated_at": "2026-12-09T17:53:50.009514+00:00",
-  "bias": "BEARISH",
+  "updated_at": "2026-12-09T18:46:48.016444+00:00",
+  "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
-  "drivers": [
-    "Potential gold-negative news: Rate hike expected as Trump calls for cut ahead of December Fed meeting - USA Today",
-    "Potential gold-negative news: Fed poised to unveil rate hike, updated policymakers' projections - Reuters"
-  ],
+  "drivers": [],
   "levels": [
     {
       "name": "Support",
-      "price": 3794.39990234375
+      "price": 3798.0
     },
     {
       "name": "Resistance",
@@ -28,27 +25,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3809.699951171875,
-    "ema20": 3809.7223301212043,
-    "ema50": 3804.130139862596,
-    "rsi": 50.45748296605977,
-    "support": 3794.39990234375,
+    "price": 3804.0,
+    "ema20": 3807.1909652424156,
+    "ema50": 3803.78608799075,
+    "rsi": 32.86024146503313,
+    "support": 3798.0,
     "resistance": 3841.699951171875,
-    "atr": 10.521466936383929
+    "atr": 7.300013950892857
   },
-  "news_bias": "BEARISH",
-  "news_score": -2,
+  "news_bias": "NEUTRAL",
+  "news_score": 0,
   "market": {
     "gold": {
-      "price": 3809.7,
+      "price": 3804.0,
       "previous": 3783.3
     },
     "dollar_index": {
-      "price": 104.695,
+      "price": 104.755,
       "previous": 104.9
     },
     "us_10y_yield": {
-      "price": 4.967,
+      "price": 4.975,
       "previous": 5.076
     },
     "gold_chart_source": "GC=F"
@@ -59,11 +56,11 @@
     "Gold (XAUUSD) & Silver Price Forecast: Gold Holds $3,727 as Citi Sees $5bn Index Bid - FXEmpire",
     "Gold Analysis: Is XAU/USD Losing Direction Again? - FOREX.com",
     "Gold Price Forecast: Can XAU/USD Break US$3,800 and Extend Towards US$4,000? - Mitrade",
-    "Trump pressed Federal Reserve to cut interest rates in email to Board of Governors, sources say - ABC News - Breaking News, Latest News and Videos",
-    "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut - NBC News",
-    "Fed rate decision live updates: Interest rates and 2027 outlook in focus - CNBC",
-    "Rate hike expected as Trump calls for cut ahead of December Fed meeting - USA Today",
-    "Fed poised to unveil rate hike, updated policymakers' projections - Reuters",
+    "Trump emails Federal Reserve officials to call for lower rates; Fed likely to lift rates Wednesday - AP News",
+    "The Fed is expected to raise interest rates today. How many more hikes could follow in 2027? - CBS News",
+    "Trump ramps up unprecedented pressure on Fed ahead of high-stakes decision - CNN",
+    "How Trump Is Again Trying to Sway Fed Rate Decisions - Bloomberg.com",
+    "Trump directly emailed Federal Reserve board members ahead of rate decision - The Hill",
     "Newsquawk US Market Wrap - Stocks hit on more tech woes while bonds rally on weak jobs report - Newsquawk",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
