@@ -1,11 +1,9 @@
 {
-  "updated_at": "2026-12-09T14:32:51.915615+00:00",
+  "updated_at": "2026-12-09T16:17:10.365439+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
-  "drivers": [
-    "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC"
-  ],
+  "drivers": [],
   "levels": [
     {
       "name": "Support",
@@ -13,7 +11,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3812.60009765625
+      "price": 3841.699951171875
     }
   ],
   "scenarios": [
@@ -27,27 +25,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3807.60009765625,
-    "ema20": 3802.2612325266973,
-    "ema50": 3797.60045839569,
-    "rsi": 59.902225299651406,
+    "price": 3812.800048828125,
+    "ema20": 3810.6487093439337,
+    "ema50": 3802.947671539532,
+    "rsi": 57.002492374414025,
     "support": 3793.39990234375,
-    "resistance": 3812.60009765625,
-    "atr": 6.328578404017857
+    "resistance": 3841.699951171875,
+    "atr": 11.25
   },
   "news_bias": "NEUTRAL",
-  "news_score": 1,
+  "news_score": 0,
   "market": {
     "gold": {
-      "price": 3807.6,
+      "price": 3812.2,
       "previous": 3783.3
     },
     "dollar_index": {
-      "price": 104.641,
+      "price": 104.666,
       "previous": 104.9
     },
     "us_10y_yield": {
-      "price": 4.979,
+      "price": 4.973,
       "previous": 5.076
     },
     "gold_chart_source": "GC=F"
@@ -58,21 +56,16 @@
     "Gold (XAUUSD) & Silver Price Forecast: Gold Holds $3,727 as Citi Sees $5bn Index Bid - FXEmpire",
     "Gold Analysis: Is XAU/USD Losing Direction Again? - FOREX.com",
     "Gold Price Forecast: Can XAU/USD Break US$3,800 and Extend Towards US$4,000? - Mitrade",
-    "Trump aide ‘emailed Fed officials urging them to cut interest rates’ | Federal Reserve - The Guardian",
-    "Fed rate decision live updates: Interest rates and 2027 outlook in focus - CNBC",
-    "Trump tells Federal Reserve to cut interest rates in email to board of directors, sources say - ABC News - Breaking News, Latest News and Videos",
-    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
-    "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting - AP News",
-    "Newsquawk US Market Wrap - Stocks hit on more tech woes while bonds rally on weak jobs report - Newsquawk",
-    "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
-    "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
-    "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
-    "FX Daily Snapshot - MUFG Research",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
     "Copper jumps 2.16% as 10-year Treasury yield holds at 5.01%, dollar firms - CEO Economy",
     "US dollar strength masks growing disconnect with Treasury yields - StoneX",
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
-    "US Dollar Price Forecast: Yields Slide, DXY Eyes 104.08 as EUR/USD, GBP/USD Stall - Yahoo Finance"
+    "US Dollar Hits Highest Level Since March 2025 as Treasury Yields Climb - Investing.com",
+    "Precious metals surge over growing geopolitical tensions - DD News",
+    "AI Drives Global Goods Trade Facing Trump Tariffs, War Headwinds - Bloomberg.com",
+    "As U.S.-Canada tensions escalate, Republicans could face political consequences - The Washington Post",
+    "EU-US tariffs: tensions, trade deal and what could change - European Parliament",
+    "How Trump's tariffs work to redistribute wealth up the food chain - CBC"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
