@@ -1,20 +1,21 @@
 {
-  "updated_at": "2026-12-10T19:30:39.781194+00:00",
+  "updated_at": "2026-12-10T20:54:02.810669+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
     "Potential gold-positive news: Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
+    "Potential gold-negative news: What the Fed rate hike means for credit cards, mortgages and savings - USA Today",
     "Potential gold-negative news: Here is how the latest rate hike will impact your money - Reuters"
   ],
   "levels": [
     {
       "name": "Support",
-      "price": 3725.199951171875
+      "price": 3716.0
     },
     {
       "name": "Resistance",
-      "price": 3805.300048828125
+      "price": 3778.800048828125
     }
   ],
   "scenarios": [
@@ -28,27 +29,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3728.800048828125,
-    "ema20": 3752.9575952591304,
-    "ema50": 3773.988107452001,
-    "rsi": 21.72815148469394,
-    "support": 3725.199951171875,
-    "resistance": 3805.300048828125,
-    "atr": 11.264264787946429
+    "price": 3720.800048828125,
+    "ema20": 3740.095437344217,
+    "ema50": 3764.2308254229556,
+    "rsi": 35.758611046023844,
+    "support": 3716.0,
+    "resistance": 3778.800048828125,
+    "atr": 9.407121930803571
   },
   "news_bias": "NEUTRAL",
-  "news_score": 0,
+  "news_score": -1,
   "market": {
     "gold": {
-      "price": 3729.1,
+      "price": 3721.2,
       "previous": 3784.8
     },
     "dollar_index": {
-      "price": 105.582,
+      "price": 105.698,
       "previous": 104.64
     },
     "us_10y_yield": {
-      "price": 4.919,
+      "price": 4.929,
       "previous": 5.022
     },
     "gold_chart_source": "GC=F"
@@ -61,19 +62,19 @@
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2.5% As Dollar Tests Yearly Highs - FXEmpire",
     "Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
     "Trump fumes after failed pressure campaign on Fed interest rates - NBC News",
-    "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
+    "What the Fed rate hike means for credit cards, mortgages and savings - USA Today",
+    "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
     "Here is how the latest rate hike will impact your money - Reuters",
-    "Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "FX Daily Snapshot - MUFG Research",
     "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
-    "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
+    "Gold prices surging higher as U.S. economy loses 23k jobs in July - Kitco",
     "Euro sinks toward 1.0800 as Wall Street sell-off fuels US Dollar demand - FXStreet",
     "1.0800 in sight as Euro slides and Wall Street sell-off drives US Dollar demand - www.tmgm.com",
     "Markets Reverse as Gold and Silver Recover All Losses, U.S. 2-Year Treasury Yields and Dollar Erase Gains - TradingView",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "Ringgit opens higher vs US dollar on longer-term Fed policy outlook - The Malaysian Reserve"
+    "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
