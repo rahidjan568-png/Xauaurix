@@ -1,19 +1,20 @@
 {
-  "updated_at": "2026-12-10T18:08:24.891567+00:00",
+  "updated_at": "2026-12-10T19:30:39.781194+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
-    "Potential gold-positive news: Fed raises interest rates again, defying calls from Trump for a rate cut - CNN"
+    "Potential gold-positive news: Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
+    "Potential gold-negative news: Here is how the latest rate hike will impact your money - Reuters"
   ],
   "levels": [
     {
       "name": "Support",
-      "price": 3736.699951171875
+      "price": 3725.199951171875
     },
     {
       "name": "Resistance",
-      "price": 3858.0
+      "price": 3805.300048828125
     }
   ],
   "scenarios": [
@@ -27,27 +28,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3748.300048828125,
-    "ema20": 3768.13848819359,
-    "ema50": 3784.568736828712,
-    "rsi": 31.944444444444443,
-    "support": 3736.699951171875,
-    "resistance": 3858.0,
-    "atr": 16.142857142857142
+    "price": 3728.800048828125,
+    "ema20": 3752.9575952591304,
+    "ema50": 3773.988107452001,
+    "rsi": 21.72815148469394,
+    "support": 3725.199951171875,
+    "resistance": 3805.300048828125,
+    "atr": 11.264264787946429
   },
   "news_bias": "NEUTRAL",
-  "news_score": 1,
+  "news_score": 0,
   "market": {
     "gold": {
-      "price": 3748.3,
+      "price": 3729.1,
       "previous": 3784.8
     },
     "dollar_index": {
-      "price": 105.473,
+      "price": 105.582,
       "previous": 104.64
     },
     "us_10y_yield": {
-      "price": 4.917,
+      "price": 4.919,
       "previous": 5.022
     },
     "gold_chart_source": "GC=F"
@@ -59,20 +60,20 @@
     "Gold Price Forecast: XAU/USD advance pauses below $3,800 as near-term structure remains bullish - www.tmgm.com",
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2.5% As Dollar Tests Yearly Highs - FXEmpire",
     "Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
-    "Trump says the Fed is hurting the US economy after it raises rates and signals more hikes - DW.com",
+    "Trump fumes after failed pressure campaign on Fed interest rates - NBC News",
+    "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
+    "Here is how the latest rate hike will impact your money - Reuters",
     "Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
-    "The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR",
-    "Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "FX Daily Snapshot - MUFG Research",
     "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "Euro sinks toward 1.0800 as Wall Street sell-off fuels US Dollar demand - FXStreet",
-    "Markets Reverse as Gold and Silver Recover All Losses, U.S. 2-Year Treasury Yields and Dollar Erase Gains - TradingView",
     "1.0800 in sight as Euro slides and Wall Street sell-off drives US Dollar demand - www.tmgm.com",
+    "Markets Reverse as Gold and Silver Recover All Losses, U.S. 2-Year Treasury Yields and Dollar Erase Gains - TradingView",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire"
+    "Ringgit opens higher vs US dollar on longer-term Fed policy outlook - The Malaysian Reserve"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
