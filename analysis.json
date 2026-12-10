@@ -1,13 +1,15 @@
 {
-  "updated_at": "2026-12-10T16:32:14.975427+00:00",
+  "updated_at": "2026-12-10T18:08:24.891567+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
-  "drivers": [],
+  "drivers": [
+    "Potential gold-positive news: Fed raises interest rates again, defying calls from Trump for a rate cut - CNN"
+  ],
   "levels": [
     {
       "name": "Support",
-      "price": 3750.0
+      "price": 3736.699951171875
     },
     {
       "name": "Resistance",
@@ -25,27 +27,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3766.89990234375,
-    "ema20": 3784.1885731696507,
-    "ema50": 3794.3175255952356,
-    "rsi": 35.29809139561934,
-    "support": 3750.0,
+    "price": 3748.300048828125,
+    "ema20": 3768.13848819359,
+    "ema50": 3784.568736828712,
+    "rsi": 31.944444444444443,
+    "support": 3736.699951171875,
     "resistance": 3858.0,
-    "atr": 23.321446010044642
+    "atr": 16.142857142857142
   },
   "news_bias": "NEUTRAL",
-  "news_score": 0,
+  "news_score": 1,
   "market": {
     "gold": {
-      "price": 3766.5,
+      "price": 3748.3,
       "previous": 3784.8
     },
     "dollar_index": {
-      "price": 105.422,
+      "price": 105.473,
       "previous": 104.64
     },
     "us_10y_yield": {
-      "price": 4.935,
+      "price": 4.917,
       "previous": 5.022
     },
     "gold_chart_source": "GC=F"
@@ -55,22 +57,22 @@
     "Gold Analysis: Is XAU/USD Losing Direction Again? - StoneX",
     "Gold Price Forecast: Can US CPI inflation data revive XAU/USD bulls? - FXStreet",
     "Gold Price Forecast: XAU/USD advance pauses below $3,800 as near-term structure remains bullish - www.tmgm.com",
-    "Gold Analysis – Daily Chart XAUUSD - Howl.Link",
-    "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
-    "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting - The New York Times",
+    "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2.5% As Dollar Tests Yearly Highs - FXEmpire",
+    "Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
+    "Trump says the Fed is hurting the US economy after it raises rates and signals more hikes - DW.com",
     "Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
-    "Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
     "The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR",
+    "Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "FX Daily Snapshot - MUFG Research",
     "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
+    "Euro sinks toward 1.0800 as Wall Street sell-off fuels US Dollar demand - FXStreet",
     "Markets Reverse as Gold and Silver Recover All Losses, U.S. 2-Year Treasury Yields and Dollar Erase Gains - TradingView",
+    "1.0800 in sight as Euro slides and Wall Street sell-off drives US Dollar demand - www.tmgm.com",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire",
-    "Ringgit opens higher vs US dollar on longer-term Fed policy outlook - The Malaysian Reserve",
-    "US Dollar Price Forecast: Yields Slide, DXY Eyes 104.08 as EUR/USD, GBP/USD Stall - Yahoo Finance"
+    "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
