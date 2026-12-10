@@ -1,15 +1,13 @@
 {
-  "updated_at": "2026-12-10T07:59:58.741187+00:00",
+  "updated_at": "2026-12-10T09:57:02.115474+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
-  "drivers": [
-    "Potential gold-negative news: Here's how the Federal Reserve's latest rate hike could affect you - PBS"
-  ],
+  "drivers": [],
   "levels": [
     {
       "name": "Support",
-      "price": 3792.699951171875
+      "price": 3778.10009765625
     },
     {
       "name": "Resistance",
@@ -27,23 +25,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3794.699951171875,
-    "ema20": 3804.4734442586205,
-    "ema50": 3809.2114476906263,
-    "rsi": 36.05023591132948,
-    "support": 3792.699951171875,
+    "price": 3787.800048828125,
+    "ema20": 3795.2805728379867,
+    "ema50": 3803.2697844329,
+    "rsi": 38.721287731942226,
+    "support": 3778.10009765625,
     "resistance": 3826.0,
-    "atr": 8.571428571428571
+    "atr": 8.342843191964286
   },
   "news_bias": "NEUTRAL",
-  "news_score": -1,
+  "news_score": 0,
   "market": {
     "gold": {
-      "price": 3794.7,
+      "price": 3788.0,
       "previous": 3784.8
     },
     "dollar_index": {
-      "price": 104.701,
+      "price": 104.795,
       "previous": 104.64
     },
     "us_10y_yield": {
@@ -53,26 +51,26 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold Analysis: Is XAU/USD Losing Direction Again? - StoneX",
+    "Gold (XAU/USD) Price Forecast: Bullish Momentum Targets Key Resistance - FXEmpire",
     "Gold Price Forecast: Can US CPI inflation data revive XAU/USD bulls? - FXStreet",
+    "Gold Analysis: Is XAU/USD Losing Direction Again? - StoneX",
+    "Gold Analysis – Daily Chart XAUUSD - Howl.Link",
     "Gold Price Forecast: XAU/USD advance pauses below $3,800 as near-term structure remains bullish - www.tmgm.com",
-    "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Pulls Back As Appetite For Risk Declines - FXEmpire",
-    "Gold Price Forecast: Can XAU/USD Break US$3,800 and Extend Towards US$4,000? - Mitrade",
     "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
     "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting - The New York Times",
-    "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
-    "Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates - NBC News",
     "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
+    "The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR",
+    "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "FX Daily Snapshot - MUFG Research",
     "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
     "Gold prices surging higher as U.S. economy loses 23k jobs in July - Kitco",
-    "US stocks and yields fall; Fed hikes, signals more rate increases - Yahoo Finance",
     "Markets Reverse as Gold and Silver Recover All Losses, U.S. 2-Year Treasury Yields and Dollar Erase Gains - TradingView",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
     "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire",
-    "Ringgit opens higher vs US dollar on longer-term Fed policy outlook - The Malaysian Reserve"
+    "Ringgit opens higher vs US dollar on longer-term Fed policy outlook - The Malaysian Reserve",
+    "Gold advances ahead of Fed rate decision as focus turns to 2027 outlook - www.tmgm.com"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
