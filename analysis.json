@@ -1,11 +1,9 @@
 {
-  "updated_at": "2026-12-09T23:32:31.130405+00:00",
+  "updated_at": "2026-12-10T00:44:46.903392+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
-    "Potential gold-positive news: Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
-    "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
     "Potential gold-negative news: Here's how the Federal Reserve's latest rate hike could affect you - PBS"
   ],
   "levels": [
@@ -29,19 +27,19 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3854.199951171875,
-    "ema20": 3833.7314285682314,
-    "ema50": 3817.7529422389184,
-    "rsi": 72.44723678138186,
+    "price": 3843.10009765625,
+    "ema20": 3837.8956008435143,
+    "ema50": 3822.5988882486226,
+    "rsi": 63.581262400376644,
     "support": 3740.0,
     "resistance": 3881.199951171875,
-    "atr": 28.999982561383927
+    "atr": 20.385707310267858
   },
   "news_bias": "NEUTRAL",
-  "news_score": 1,
+  "news_score": -1,
   "market": {
     "gold": {
-      "price": 3854.2,
+      "price": 3843.1,
       "previous": 3783.3
     },
     "dollar_index": {
@@ -55,26 +53,26 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold Futures - CME Group",
     "Gold Technical Outlook: XAU/USD Rebounds 10%—Rally Faces Key Resistance Ahead of Fed - StoneX",
     "Gold Price Forecast: XAU/USD advance pauses below $3,800 as near-term structure remains bullish - www.tmgm.com",
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Pulls Back As Appetite For Risk Declines - FXEmpire",
     "Gold Price Forecast: Can XAU/USD Break US$3,800 and Extend Towards US$4,000? - Mitrade",
-    "Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
-    "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting - The New York Times",
-    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+    "Gold Analysis: Is XAU/USD Losing Direction Again? - FOREX.com",
+    "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
+    "Trump fumes after failed pressure campaign on Fed interest rates - NBC News",
     "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
     "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
+    "Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
     "Newsquawk US Market Wrap - Stocks hit on more tech woes while bonds rally on weak jobs report - Newsquawk",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
-    "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
     "FX Daily Snapshot - MUFG Research",
+    "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
     "US stocks and yields fall; Fed hikes, signals more rate increases - Yahoo Finance",
     "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "US dollar strength masks growing disconnect with Treasury yields - StoneX",
-    "Copper jumps 2.16% as 10-year Treasury yield holds at 5.01%, dollar firms - CEO Economy"
+    "Copper jumps 2.16% as 10-year Treasury yield holds at 5.01%, dollar firms - CEO Economy",
+    "Dollar steady as sliding yields temper safe-haven bid - CNBC"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
