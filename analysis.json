@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:29:55.187608+00:00",
+  "updated_at": "2026-12-10T13:03:19.528107+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -7,11 +7,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3778.10009765625
+      "price": 3779.10009765625
     },
     {
       "name": "Resistance",
-      "price": 3810.0
+      "price": 3813.800048828125
     }
   ],
   "scenarios": [
@@ -25,23 +25,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3807.800048828125,
-    "ema20": 3798.477075689346,
-    "ema50": 3802.946707868696,
-    "rsi": 73.42243093613168,
-    "support": 3778.10009765625,
-    "resistance": 3810.0,
-    "atr": 8.264299665178571
+    "price": 3801.199951171875,
+    "ema20": 3800.304641280934,
+    "ema50": 3802.831236570714,
+    "rsi": 62.699854729949486,
+    "support": 3779.10009765625,
+    "resistance": 3813.800048828125,
+    "atr": 9.092878069196429
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3807.8,
+      "price": 3801.5,
       "previous": 3784.8
     },
     "dollar_index": {
-      "price": 104.784,
+      "price": 104.854,
       "previous": 104.64
     },
     "us_10y_yield": {
@@ -52,14 +52,14 @@
   },
   "news": [
     "Gold (XAU/USD) Price Forecast: Bullish Momentum Targets Key Resistance - FXEmpire",
-    "Gold Price Forecast: Can US CPI inflation data revive XAU/USD bulls? - FXStreet",
     "Gold Analysis: Is XAU/USD Losing Direction Again? - StoneX",
+    "Gold Price Forecast: Can US CPI inflation data revive XAU/USD bulls? - FXStreet",
     "Gold Analysis – Daily Chart XAUUSD - Howl.Link",
     "Gold Price Forecast: XAU/USD advance pauses below $3,800 as near-term structure remains bullish - www.tmgm.com",
     "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
-    "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting - The New York Times",
+    "Trump fumes after failed pressure campaign on Fed interest rates - NBC News",
+    "Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
     "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
-    "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
     "The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
@@ -70,7 +70,7 @@
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
     "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire",
     "Ringgit opens higher vs US dollar on longer-term Fed policy outlook - The Malaysian Reserve",
-    "Gold advances ahead of Fed rate decision as focus turns to 2027 outlook - www.tmgm.com"
+    "US Dollar Price Forecast: Yields Slide, DXY Eyes 104.08 as EUR/USD, GBP/USD Stall - Yahoo Finance"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
