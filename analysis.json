@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T02:35:27.682904+00:00",
+  "updated_at": "2026-12-10T04:21:22.559333+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -11,7 +11,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3881.199951171875
+      "price": 3867.10009765625
     }
   ],
   "scenarios": [
@@ -25,23 +25,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3785.300048828125,
-    "ema20": 3813.6326059580415,
-    "ema50": 3814.7597383863776,
-    "rsi": 24.159921946027453,
+    "price": 3808.10009765625,
+    "ema20": 3810.9373821462273,
+    "ema50": 3813.2818256301725,
+    "rsi": 36.14253897550111,
     "support": 3776.699951171875,
-    "resistance": 3881.199951171875,
-    "atr": 15.528564453125
+    "resistance": 3867.10009765625,
+    "atr": 14.342860630580358
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3785.4,
+      "price": 3808.1,
       "previous": 3783.3
     },
     "dollar_index": {
-      "price": 104.685,
+      "price": 104.639,
       "previous": 104.9
     },
     "us_10y_yield": {
@@ -54,23 +54,23 @@
     "Gold Technical Outlook: XAU/USD Rebounds 10%—Rally Faces Key Resistance Ahead of Fed - StoneX",
     "Gold Price Forecast: XAU/USD advance pauses below $3,800 as near-term structure remains bullish - www.tmgm.com",
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Pulls Back As Appetite For Risk Declines - FXEmpire",
-    "Gold Price Forecast: Can XAU/USD Break US$3,800 and Extend Towards US$4,000? - Mitrade",
     "Gold Analysis: Is XAU/USD Losing Direction Again? - FOREX.com",
+    "Gold Price Forecast: Can XAU/USD Break US$3,800 and Extend Towards US$4,000? - Mitrade",
     "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
     "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting - The New York Times",
-    "Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
     "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
-    "Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
-    "Newsquawk US Market Wrap - Stocks hit on more tech woes while bonds rally on weak jobs report - Newsquawk",
+    "Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates - NBC News",
+    "The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "FX Daily Snapshot - MUFG Research",
     "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
-    "US stocks and yields fall; Fed hikes, signals more rate increases - Yahoo Finance",
-    "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire",
-    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "Ringgit opens higher vs US dollar on longer-term Fed policy outlook - The Malaysian Reserve",
-    "Copper jumps 2.16% as 10-year Treasury yield holds at 5.01%, dollar firms - CEO Economy"
+    "Gold prices surging higher as U.S. economy loses 23k jobs in July - Kitco",
+    "Precious metals surge over growing geopolitical tensions - DD News",
+    "AI Drives Global Goods Trade Facing Trump Tariffs, War Headwinds - Bloomberg.com",
+    "As U.S.-Canada tensions escalate, Republicans could face political consequences - The Washington Post",
+    "EU-US tariffs: tensions, trade deal and what could change - European Parliament",
+    "How Trump's tariffs work to redistribute wealth up the food chain - CBC"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
