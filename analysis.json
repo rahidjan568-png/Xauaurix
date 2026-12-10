@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T09:57:02.115474+00:00",
+  "updated_at": "2026-12-10T11:29:55.187608+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -11,7 +11,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3826.0
+      "price": 3810.0
     }
   ],
   "scenarios": [
@@ -25,23 +25,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3787.800048828125,
-    "ema20": 3795.2805728379867,
-    "ema50": 3803.2697844329,
-    "rsi": 38.721287731942226,
+    "price": 3807.800048828125,
+    "ema20": 3798.477075689346,
+    "ema50": 3802.946707868696,
+    "rsi": 73.42243093613168,
     "support": 3778.10009765625,
-    "resistance": 3826.0,
-    "atr": 8.342843191964286
+    "resistance": 3810.0,
+    "atr": 8.264299665178571
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3788.0,
+      "price": 3807.8,
       "previous": 3784.8
     },
     "dollar_index": {
-      "price": 104.795,
+      "price": 104.784,
       "previous": 104.64
     },
     "us_10y_yield": {
@@ -59,8 +59,8 @@
     "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
     "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting - The New York Times",
     "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
-    "The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR",
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
+    "The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "FX Daily Snapshot - MUFG Research",
