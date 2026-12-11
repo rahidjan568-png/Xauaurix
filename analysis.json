@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T14:26:04.678463+00:00",
+  "updated_at": "2026-12-11T15:56:09.647210+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -7,7 +7,7 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3729.300048828125
+      "price": 3704.300048828125
     },
     {
       "name": "Resistance",
@@ -25,27 +25,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3745.0,
-    "ema20": 3742.823114747739,
-    "ema50": 3730.9021145438765,
-    "rsi": 41.55454104217529,
-    "support": 3729.300048828125,
+    "price": 3720.89990234375,
+    "ema20": 3730.951428884999,
+    "ema50": 3727.7445240377047,
+    "rsi": 37.811458498651014,
+    "support": 3704.300048828125,
     "resistance": 3763.10009765625,
-    "atr": 8.335710797991071
+    "atr": 12.699986049107142
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3746.7,
+      "price": 3720.1,
       "previous": 3784.8
     },
     "dollar_index": {
-      "price": 105.3,
+      "price": 105.422,
       "previous": 104.64
     },
     "us_10y_yield": {
-      "price": 4.883,
+      "price": 4.863,
       "previous": 5.004
     },
     "gold_chart_source": "GC=F"
@@ -53,24 +53,24 @@
   "news": [
     "Gold (XAU/USD) Price Forecast: Critical Support Holds as Recovery Faces Test - FXEmpire",
     "Gold Futures - CME Group",
-    "Gold Analysis: Is XAU/USD Losing Direction Again? - StoneX",
     "Gold Price Forecast: XAU/USD finds support at $3,635 area to return above $3,700 - www.tmgm.com",
+    "Gold Technical Outlook: XAU/USD Rebounds 10%—Rally Faces Key Resistance Ahead of Fed - StoneX",
     "Gold Forecast: Dollar Strength Challenges XAU/USD Once Again - FOREX.com",
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
     "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting - The New York Times",
     "Spot gold set for biggest intraday drop in over one month as Fed outlook weighs - CNBC",
-    "The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More. - WSJ",
     "Trump fumes after failed pressure campaign on Fed interest rates - NBC News",
+    "The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More. - WSJ",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
-    "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
+    "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "FX Daily Snapshot - MUFG Research",
     "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
-    "Gold bounces back above $3,700 as US Dollar retreats, hawkish Fed outlook caps gains - FXStreet",
+    "Gold holds above $3,700 but remains on track for a weekly loss - FXStreet",
+    "Gold bounces back above $3,700 as US Dollar retreats, hawkish Fed outlook caps gains - www.tmgm.com",
     "Markets Reverse as Gold and Silver Recover All Losses, U.S. 2-Year Treasury Yields and Dollar Erase Gains - TradingView",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "Dollar steady as sliding yields temper safe-haven bid - CNBC",
-    "1.0800 in sight as Euro slides and Wall Street sell-off drives US Dollar demand - www.tmgm.com"
+    "Dollar steady as sliding yields temper safe-haven bid - CNBC"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
