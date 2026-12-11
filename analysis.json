@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T04:00:19.348763+00:00",
+  "updated_at": "2026-12-11T05:46:48.074245+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -25,23 +25,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3667.5,
-    "ema20": 3681.8564421541373,
-    "ema50": 3711.8584049597175,
-    "rsi": 38.41811611194637,
+    "price": 3677.89990234375,
+    "ema20": 3684.673838993714,
+    "ema50": 3713.1208525111088,
+    "rsi": 45.81003300690144,
     "support": 3663.10009765625,
     "resistance": 3708.10009765625,
-    "atr": 11.128609793526786
+    "atr": 10.8428955078125
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3667.0,
+      "price": 3677.9,
       "previous": 3784.8
     },
     "dollar_index": {
-      "price": 105.64,
+      "price": 105.621,
       "previous": 104.64
     },
     "us_10y_yield": {
@@ -51,13 +51,13 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
+    "Gold (XAU/USD) Price Forecast: Critical Support Holds as Recovery Faces Test - FXEmpire",
     "Gold Forecast: Dollar Strength Challenges XAU/USD Once Again - FOREX.com",
-    "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2.5% As Dollar Tests Yearly Highs - FXEmpire",
     "Gold Analysis: Is XAU/USD Losing Direction Again? - StoneX",
     "Gold Price Forecast: XAU/USD advance pauses below $3,800 as near-term structure remains bullish - www.tmgm.com",
     "Gold Price Forecast: Can US CPI inflation data revive XAU/USD bulls? - FXStreet",
     "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
-    "Trump fumes after failed pressure campaign on Fed interest rates - NBC News",
+    "Spot gold set for biggest intraday drop in over one month as Fed outlook weighs - CNBC",
     "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut - NBC News",
     "Fed Raises Rates Again and Plans for More - The New York Times",
     "Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
@@ -66,11 +66,11 @@
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "FX Daily Snapshot - MUFG Research",
     "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
-    "US Dollar Strength Masks Growing Disconnect With Treasury Yields - Investing.com",
     "Euro sinks toward 1.0800 as Wall Street sell-off fuels US Dollar demand - FXStreet",
     "Markets Reverse as Gold and Silver Recover All Losses, U.S. 2-Year Treasury Yields and Dollar Erase Gains - TradingView",
-    "Dollar jumps 1.00% as gold slides 2.58% and euro falls to $1.0765 - CEO Economy",
-    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo"
+    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
+    "US Dollar Price Forecast: Yields Slide, DXY Eyes 104.08 as EUR/USD, GBP/USD Stall - Yahoo Finance",
+    "Gold advances ahead of Fed rate decision as focus turns to 2027 outlook - www.tmgm.com"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
