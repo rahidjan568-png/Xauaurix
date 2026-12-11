@@ -1,17 +1,19 @@
 {
-  "updated_at": "2026-12-10T23:29:57.357015+00:00",
+  "updated_at": "2026-12-11T00:35:12.804147+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
-  "drivers": [],
+  "drivers": [
+    "Potential gold-negative news: Trump berates Fed governors ahead of likely interest-rate hike - The Washington Post"
+  ],
   "levels": [
     {
       "name": "Support",
-      "price": 3702.300048828125
+      "price": 3678.0
     },
     {
       "name": "Resistance",
-      "price": 3755.89990234375
+      "price": 3749.60009765625
     }
   ],
   "scenarios": [
@@ -25,19 +27,19 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3705.199951171875,
-    "ema20": 3722.81145651119,
-    "ema50": 3749.9543200944386,
-    "rsi": 16.70816869509099,
-    "support": 3702.300048828125,
-    "resistance": 3755.89990234375,
-    "atr": 7.021432059151786
+    "price": 3681.800048828125,
+    "ema20": 3709.024492772043,
+    "ema50": 3739.722028704802,
+    "rsi": 10.420395356414375,
+    "support": 3678.0,
+    "resistance": 3749.60009765625,
+    "atr": 7.700003487723214
   },
   "news_bias": "NEUTRAL",
-  "news_score": 0,
+  "news_score": -1,
   "market": {
     "gold": {
-      "price": 3705.2,
+      "price": 3681.8,
       "previous": 3784.8
     },
     "dollar_index": {
@@ -51,26 +53,21 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold Forecast: Dollar Strength Challenges XAU/USD Once Again - StoneX",
     "Gold Forecast: Dollar Strength Challenges XAU/USD Once Again - FOREX.com",
-    "Gold (XAU/USD) Price Forecast: Bullish Momentum Targets Key Resistance - FXEmpire",
-    "Gold Price Forecast: Can US CPI inflation data revive XAU/USD bulls? - FXStreet",
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2.5% As Dollar Tests Yearly Highs - FXEmpire",
+    "Gold Analysis: Is XAU/USD Losing Direction Again? - StoneX",
+    "Gold Price Forecast: Can US CPI inflation data revive XAU/USD bulls? - FXStreet",
+    "Gold Price Forecast: XAU/USD advance pauses below $3,800 as near-term structure remains bullish - www.tmgm.com",
     "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
     "Trump fumes after failed pressure campaign on Fed interest rates - NBC News",
-    "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
-    "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-    "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut - NBC News",
-    "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
-    "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
-    "FX Daily Snapshot - MUFG Research",
-    "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
-    "Gold prices surging higher as U.S. economy loses 23k jobs in July - Kitco",
-    "Euro sinks toward 1.0800 as Wall Street sell-off fuels US Dollar demand - FXStreet",
-    "Dollar jumps 1.00% as gold slides 2.58% and euro falls to $1.0765 - CEO Economy",
-    "Markets Reverse as Gold and Silver Recover All Losses, U.S. 2-Year Treasury Yields and Dollar Erase Gains - TradingView",
-    "1.0800 in sight as Euro slides and Wall Street sell-off drives US Dollar demand - www.tmgm.com",
-    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo"
+    "Spot gold set for biggest intraday drop in over one month as Fed outlook weighs - CNBC",
+    "Trump berates Fed governors ahead of likely interest-rate hike - The Washington Post",
+    "Fed's Warsh signals dot plot's days are numbered - Reuters",
+    "Precious metals surge over growing geopolitical tensions - DD News",
+    "AI Drives Global Goods Trade Facing Trump Tariffs, War Headwinds - Bloomberg",
+    "As U.S.-Canada tensions escalate, Republicans could face political consequences - The Washington Post",
+    "EU-US tariffs: tensions, trade deal and what could change - European Parliament",
+    "How Trump's tariffs work to redistribute wealth up the food chain - CBC"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
