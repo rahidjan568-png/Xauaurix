@@ -1,17 +1,20 @@
 {
-  "updated_at": "2026-12-11T23:52:48.920860+00:00",
+  "updated_at": "2026-12-14T00:56:27.341465+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
-  "drivers": [],
+  "drivers": [
+    "Potential gold-negative news: Steve Forbes slams Federal Reserve over interest rate hikes and policy decisions - Fox Business",
+    "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC"
+  ],
   "levels": [
     {
       "name": "Support",
-      "price": 3731.60009765625
+      "price": 3738.10009765625
     },
     {
       "name": "Resistance",
-      "price": 3755.0
+      "price": 3770.5
     }
   ],
   "scenarios": [
@@ -25,24 +28,24 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3753.39990234375,
-    "ema20": 3744.9793149966904,
-    "ema50": 3738.302638776639,
-    "rsi": 57.66880354682164,
-    "support": 3731.60009765625,
-    "resistance": 3755.0,
-    "atr": 5.128574916294643
+    "price": 3759.5,
+    "ema20": 3752.7191217854297,
+    "ema50": 3743.9105126061695,
+    "rsi": 64.67466157509708,
+    "support": 3738.10009765625,
+    "resistance": 3770.5,
+    "atr": 7.714285714285714
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3753.4,
-      "previous": 3784.8
+      "price": 3759.5,
+      "previous": 3797.1
     },
     "dollar_index": {
-      "price": 105.493,
-      "previous": 104.64
+      "price": 105.508,
+      "previous": 104.74
     },
     "us_10y_yield": {
       "price": 4.883,
@@ -51,26 +54,26 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold Futures - CME Group",
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds As Oil Dives 5% - FXEmpire",
-    "Gold Forecast: Dollar Strength Challenges XAU/USD Once Again - FOREX.com",
     "Gold Technical Outlook: XAU/USD Rebounds 10%—Rally Faces Key Resistance Ahead of Fed - StoneX",
     "Gold Price Forecast: XAU/USD regains $3,700 as support emerges near $3,635 - www.tmgm.com",
-    "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
-    "Spot gold set for biggest intraday drop in over one month as Fed outlook weighs - CNBC",
-    "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut - NBC News",
-    "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
-    "Fed Raises Interest Rates Despite Trump’s Call for a Cut - Time Magazine",
+    "Gold Price Forecast: Can US CPI inflation data revive XAU/USD bulls? - FXStreet",
+    "Gold Analysis: Is XAU/USD Losing Direction Again? - FOREX.com",
+    "Fed Raises Rates a Quarter Percent: How It Affects Your Debt and Savings - Yahoo Finance",
+    "Federal Reserve looks to raise interest rates - Fox News",
+    "Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
+    "Steve Forbes slams Federal Reserve over interest rate hikes and policy decisions - Fox Business",
+    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
-    "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
-    "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
+    "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "FX Daily Snapshot - MUFG Research",
-    "Markets Reverse as Gold and Silver Recover All Losses, U.S. 2-Year Treasury Yields and Dollar Erase Gains - TradingView",
-    "Gold heads for weekly loss amid hawkish Fed outlook - FXStreet",
+    "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
+    "Can the Dollar Rally Continue Into 2027? for TVC:DXY by Trade8Eight - TradingView",
+    "US dollar index dips below 105, 10-year yield falls under 4.9% - clb.org.hk",
     "US Dollar Strength Masks Growing Disconnect With Treasury Yields - Investing.com",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "Dollar steady as sliding yields temper safe-haven bid - CNBC"
+    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - StoneX"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
