@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T15:00:11.763697+00:00",
+  "updated_at": "2026-12-14T16:45:10.112857+00:00",
   "bias": "BULLISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -11,7 +11,7 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3696.5
+      "price": 3686.39990234375
     },
     {
       "name": "Resistance",
@@ -29,27 +29,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3715.5,
-    "ema20": 3719.494725163426,
-    "ema50": 3722.624987818606,
-    "rsi": 55.588266973037015,
-    "support": 3696.5,
+    "price": 3687.699951171875,
+    "ema20": 3704.6008906309403,
+    "ema50": 3714.5598386153883,
+    "rsi": 17.27559930083258,
+    "support": 3686.39990234375,
     "resistance": 3739.699951171875,
-    "atr": 9.592843191964286
+    "atr": 9.607142857142858
   },
   "news_bias": "BULLISH",
   "news_score": 3,
   "market": {
     "gold": {
-      "price": 3716.4,
+      "price": 3687.7,
       "previous": 3801.8
     },
     "dollar_index": {
-      "price": 105.87,
+      "price": 105.879,
       "previous": 104.65
     },
     "us_10y_yield": {
-      "price": 4.889,
+      "price": 4.8669996,
       "previous": 5.004
     },
     "gold_chart_source": "GC=F"
@@ -68,13 +68,13 @@
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
+    "FX Daily Snapshot - MUFG Research",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
-    "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
     "Can the Dollar Rally Continue Into 2027? for TVC:DXY by Trade8Eight - TradingView",
-    "US dollar index dips below 105, 10-year yield falls under 4.9% - China Labour Bulletin",
-    "US Dollar Strength Masks Growing Disconnect With Treasury Yields - Investing.com",
+    "US dollar index dips below 105, 10-year yield falls under 4.9% - clb.org.hk",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "Oil tumbles 6.06% on WTI, Brent sinks 8.25% as Treasury yields slip - CEO Economy"
+    "US Dollar Strength Masks Growing Disconnect With Treasury Yields - Investing.com",
+    "Dollar steady as sliding yields temper safe-haven bid - CNBC"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
