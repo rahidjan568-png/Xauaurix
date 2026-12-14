@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-14T20:57:15.542596+00:00",
-  "bias": "BULLISH",
+  "updated_at": "2026-12-14T21:51:20.464631+00:00",
+  "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
-    "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
-    "Potential gold-positive news: Trump demands ‘giant’ Fed rate cut, days before an expected hike - NBC News"
+    "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC"
   ],
   "levels": [
     {
@@ -14,7 +13,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3700.199951171875
+      "price": 3693.89990234375
     }
   ],
   "scenarios": [
@@ -28,23 +27,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3686.89990234375,
-    "ema20": 3689.896141974001,
-    "ema50": 3700.635568199836,
-    "rsi": 53.74558641091707,
+    "price": 3683.199951171875,
+    "ema20": 3687.7062152088665,
+    "ema50": 3698.427956835596,
+    "rsi": 40.557067271352985,
     "support": 3675.800048828125,
-    "resistance": 3700.199951171875,
-    "atr": 4.7642822265625
+    "resistance": 3693.89990234375,
+    "atr": 4.700003487723214
   },
-  "news_bias": "BULLISH",
-  "news_score": 2,
+  "news_bias": "NEUTRAL",
+  "news_score": 1,
   "market": {
     "gold": {
-      "price": 3687.5,
+      "price": 3683.2,
       "previous": 3801.8
     },
     "dollar_index": {
-      "price": 105.92,
+      "price": 105.934,
       "previous": 104.65
     },
     "us_10y_yield": {
@@ -59,21 +58,21 @@
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
     "Gold Technical Outlook: XAU/USD Rebounds 10%—Rally Faces Key Resistance Ahead of Fed - StoneX",
     "Gold Price Forecast: XAU/USD regains $3,700 as support emerges near $3,635 - www.tmgm.com",
+    "Federal Reserve Interest Rates Now at 4%–4.25% After the December Hike - Norada Real Estate Investments",
     "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email - Yahoo Finance",
-    "Fed Raises Rates a Quarter Percent: How It Affects Your Debt and Savings - Yahoo Finance",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
-    "Trump demands ‘giant’ Fed rate cut, days before an expected hike - NBC News",
     "Federal reserve gives final interest rate decision of 2026 - BBC",
-    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
-    "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
-    "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
-    "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
-    "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
+    "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut - NBC News",
     "Can the Dollar Rally Continue Into 2027? for TVC:DXY by Trade8Eight - TradingView",
     "US dollar index dips below 105, 10-year yield falls under 4.9% - clb.org.hk",
-    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
     "US Dollar Strength Masks Growing Disconnect With Treasury Yields - Investing.com",
-    "Dollar steady as sliding yields temper safe-haven bid - CNBC"
+    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
+    "Dollar steady as sliding yields temper safe-haven bid - CNBC",
+    "AI Drives Global Goods Trade Facing Trump Tariffs, War Headwinds - Bloomberg",
+    "As U.S.-Canada tensions escalate, Republicans could face political consequences - The Washington Post",
+    "How Trump's tariffs work to redistribute wealth up the food chain - CBC",
+    "EU-US tariffs: tensions, trade deal and what could change - European Parliament",
+    "Canadian tourism to U.S. fell 25% in 2025 amid political tensions, data shows - CBS News"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
