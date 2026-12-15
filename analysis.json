@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T21:49:51.042436+00:00",
+  "updated_at": "2026-12-15T22:57:43.400044+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -9,7 +9,7 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3721.199951171875
+      "price": 3722.39990234375
     },
     {
       "name": "Resistance",
@@ -27,23 +27,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3727.699951171875,
-    "ema20": 3729.689589044345,
-    "ema50": 3725.0721944595102,
-    "rsi": 34.08329081132001,
-    "support": 3721.199951171875,
+    "price": 3724.89990234375,
+    "ema20": 3728.9609584000855,
+    "ema50": 3724.945452776092,
+    "rsi": 30.447615438432834,
+    "support": 3722.39990234375,
     "resistance": 3748.199951171875,
-    "atr": 5.257114955357143
+    "atr": 5.264264787946429
   },
   "news_bias": "NEUTRAL",
   "news_score": 1,
   "market": {
     "gold": {
-      "price": 3727.7,
+      "price": 3724.9,
       "previous": 3745.8
     },
     "dollar_index": {
-      "price": 105.797,
+      "price": 105.798,
       "previous": 105.67
     },
     "us_10y_yield": {
@@ -54,23 +54,23 @@
   },
   "news": [
     "Gold Analysis: Is XAU/USD Losing Momentum? - www.stonex.com",
-    "Gold Futures - CME Group",
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2% As Dollar Tests New Highs - FXEmpire",
+    "XAU USD Chart & Rate - XAU USD Trading - FOREX.com",
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
-    "XAU USD Chart & Rate - XAU USD Trading - Forex.com",
-    "Federal Reserve looks to raise interest rates - Fox News",
+    "Gold Price Forecast — XAU/USD ($3,691) $3,880 Upside Target on PBOC's 25th Month and 105.76 Dollar Peak - TradingNEWS",
     "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email - Yahoo Finance",
+    "Federal Reserve looks to raise interest rates - Fox News",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+    "Fed raises rates, defying pressure from Trump for a cut | CNN Business - CNN",
     "Federal reserve gives final interest rate decision of 2026 - BBC",
-    "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut - NBC News",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
     "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
-    "Gold slides 1.63% and copper drops 1.60% as dollar index climbs 0.40% - CEO Economy",
     "US dollar index dips below 105, 10-year yield falls under 4.9% - clb.org.hk",
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
+    "Gold slides 1.63% and copper drops 1.60% as dollar index climbs 0.40% - CEO Economy",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
     "US Dollar Strength Masks Growing Disconnect With Treasury Yields - Investing.com"
   ],
