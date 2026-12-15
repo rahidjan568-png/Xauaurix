@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:23:45.079899+00:00",
+  "updated_at": "2026-12-15T16:57:26.486844+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -28,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3714.800048828125,
-    "ema20": 3715.344906161119,
-    "ema50": 3715.3130599251717,
-    "rsi": 47.280410236853214,
+    "price": 3716.89990234375,
+    "ema20": 3716.2683702736235,
+    "ema50": 3715.7752558293896,
+    "rsi": 54.25696247416967,
     "support": 3693.0,
     "resistance": 3734.5,
-    "atr": 10.257114955357142
+    "atr": 10.685756138392858
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3714.3,
+      "price": 3717.0,
       "previous": 3745.8
     },
     "dollar_index": {
-      "price": 105.908,
+      "price": 105.847,
       "previous": 105.67
     },
     "us_10y_yield": {
@@ -56,9 +56,9 @@
   "news": [
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2% As Dollar Tests New Highs - FXEmpire",
     "Gold Futures - CME Group",
+    "XAU USD Chart & Rate - XAU USD Trading - Forex.com",
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
     "Gold Price Forecast — XAU/USD ($3,691) $3,880 Upside Target on PBOC's 25th Month and 105.76 Dollar Peak - TradingNEWS",
-    "Gold Price Forecast: XAU/USD Breaks Multi-Year Uptrend in Worst Week Since March - FOREX.com",
     "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email - Yahoo Finance",
     "Federal Reserve looks to raise interest rates - Fox News",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
@@ -66,14 +66,14 @@
     "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut - NBC News",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
-    "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
+    "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
     "US Dollar Index Hits 21-Month High as January Fed Rate Hike Odds Surge Above 80% - Coinpaper",
     "US dollar index dips below 105, 10-year yield falls under 4.9% - clb.org.hk",
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "US Dollar Strength Masks Growing Disconnect With Treasury Yields - Investing.com"
+    "Oil tumbles 6.06% on WTI, Brent sinks 8.25% as Treasury yields slip - CEO Economy"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
