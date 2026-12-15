@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-15T00:17:05.269939+00:00",
+  "updated_at": "2026-12-15T02:08:57.210987+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
     "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+    "Potential gold-positive news: Trump demands ‘giant’ Fed rate cut, days before an expected hike - NBC News",
     "Potential gold-negative news: US Dollar Index Hits 21-Month High as January Fed Rate Hike Odds Surge Above 80% - Coinpaper"
   ],
   "levels": [
@@ -14,7 +15,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3693.89990234375
+      "price": 3705.5
     }
   ],
   "scenarios": [
@@ -28,19 +29,19 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3679.60009765625,
-    "ema20": 3684.8292807971866,
-    "ema50": 3694.811399591486,
-    "rsi": 43.37677161609436,
+    "price": 3691.5,
+    "ema20": 3690.9482196937242,
+    "ema50": 3695.6662512705007,
+    "rsi": 58.5062682031151,
     "support": 3673.300048828125,
-    "resistance": 3693.89990234375,
-    "atr": 5.5428466796875
+    "resistance": 3705.5,
+    "atr": 8.178536551339286
   },
   "news_bias": "NEUTRAL",
-  "news_score": 0,
+  "news_score": 1,
   "market": {
     "gold": {
-      "price": 3680.7,
+      "price": 3691.5,
       "previous": 3801.8
     },
     "dollar_index": {
@@ -54,26 +55,26 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold Futures - CME Group",
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2% As Dollar Tests New Highs - FXEmpire",
+    "Gold Futures - CME Group",
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
-    "Gold Forecast: Dollar Strength Challenges XAU/USD Once Again - FOREX.com",
     "Gold Technical Outlook: XAU/USD Rebounds 10%—Rally Faces Key Resistance Ahead of Fed - StoneX",
+    "Gold Price Forecast: XAU/USD Breaks Multi-Year Uptrend in Worst Week Since March - FOREX.com",
     "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email - Yahoo Finance",
     "Federal Reserve Interest Rates Now at 4%–4.25% After the December Hike - Norada Real Estate Investments",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+    "Trump demands ‘giant’ Fed rate cut, days before an expected hike - NBC News",
     "Federal reserve gives final interest rate decision of 2026 - BBC",
-    "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut - NBC News",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
-    "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
+    "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
     "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
     "US Dollar Index Hits 21-Month High as January Fed Rate Hike Odds Surge Above 80% - Coinpaper",
     "Can the Dollar Rally Continue Into 2027? for TVC:DXY by Trade8Eight - TradingView",
     "US dollar index dips below 105, 10-year yield falls under 4.9% - clb.org.hk",
-    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "US Dollar Strength Masks Growing Disconnect With Treasury Yields - Investing.com"
+    "US Dollar Strength Masks Growing Disconnect With Treasury Yields - Investing.com",
+    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
