@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:27:41.180202+00:00",
+  "updated_at": "2026-12-16T19:57:38.501903+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -14,7 +14,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3668.800048828125
+      "price": 3664.0
     }
   ],
   "scenarios": [
@@ -29,12 +29,12 @@
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
     "price": 3660.0,
-    "ema20": 3652.6863237989214,
-    "ema50": 3664.8247758125767,
-    "rsi": 58.565173097889215,
+    "ema20": 3653.75161279891,
+    "ema50": 3664.329317418536,
+    "rsi": 69.66513234097339,
     "support": 3632.699951171875,
-    "resistance": 3668.800048828125,
-    "atr": 7.628592354910714
+    "resistance": 3664.0,
+    "atr": 6.785714285714286
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
@@ -44,11 +44,11 @@
       "previous": 3743.7
     },
     "dollar_index": {
-      "price": 106.613,
+      "price": 106.614,
       "previous": 105.51
     },
     "us_10y_yield": {
-      "price": 4.893,
+      "price": 4.891,
       "previous": 4.929
     },
     "gold_chart_source": "GC=F"
@@ -58,7 +58,7 @@
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
     "Gold Analysis: Is XAU/USD Losing Momentum? - FOREX.com",
     "Is Day Trading Gold Worth It? Auditing Cody DTG's $497 XAUUSD System - Buttondown",
-    "Gold Price Forecast — XAU/USD ($3,691) $3,880 Upside Target on PBOC's 25th Month and 105.76 Dollar Peak - TradingNEWS",
+    "Gold forecast: XAU/USD remains in bearish trend despite bounce - www.stonex.com",
     "Gold falls on firm dollar as sticky inflation keeps interest rates in focus - CNBC",
     "Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
     "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
