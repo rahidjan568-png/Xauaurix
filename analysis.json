@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T03:27:55.052487+00:00",
+  "updated_at": "2026-12-16T04:08:18.691385+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -14,7 +14,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3728.5
+      "price": 3725.699951171875
     }
   ],
   "scenarios": [
@@ -28,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3710.5,
-    "ema20": 3712.0811966928213,
-    "ema50": 3717.0492701498747,
-    "rsi": 51.66912934556523,
+    "price": 3710.89990234375,
+    "ema20": 3710.703583913556,
+    "ema50": 3716.01971409799,
+    "rsi": 41.37438664854148,
     "support": 3690.5,
-    "resistance": 3728.5,
-    "atr": 9.357142857142858
+    "resistance": 3725.699951171875,
+    "atr": 9.621425083705358
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3710.5,
+      "price": 3710.9,
       "previous": 3745.8
     },
     "dollar_index": {
-      "price": 105.969,
+      "price": 105.982,
       "previous": 105.67
     },
     "us_10y_yield": {
@@ -54,11 +54,11 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds As Dollar Retreats From Yearly Highs - FXEmpire",
     "Gold Analysis: Is XAU/USD Losing Momentum? - www.stonex.com",
+    "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds As Dollar Retreats From Yearly Highs - FXEmpire",
     "XAU USD Chart & Rate - XAU USD Trading - FOREX.com",
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
-    "Gold Price Forecast — XAU/USD ($3,691) $3,880 Upside Target on PBOC's 25th Month and 105.76 Dollar Peak - TradingNEWS",
+    "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2% As Dollar Tests New Highs - FXEmpire",
     "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email - Yahoo Finance",
     "Federal Reserve looks to raise interest rates - Fox News",
     "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Globe and Mail",
