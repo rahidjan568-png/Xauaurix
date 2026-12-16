@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T02:14:55.974883+00:00",
+  "updated_at": "2026-12-16T02:52:33.733517+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -10,11 +10,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3698.300048828125
+      "price": 3690.5
     },
     {
       "name": "Resistance",
-      "price": 3733.10009765625
+      "price": 3732.10009765625
     }
   ],
   "scenarios": [
@@ -28,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3703.89990234375,
-    "ema20": 3715.6576398190996,
-    "ema50": 3719.556325974503,
-    "rsi": 31.3166285828475,
-    "support": 3698.300048828125,
-    "resistance": 3733.10009765625,
-    "atr": 8.085710797991071
+    "price": 3706.0,
+    "ema20": 3712.3419959841663,
+    "ema50": 3717.7652599547364,
+    "rsi": 41.304297347950836,
+    "support": 3690.5,
+    "resistance": 3732.10009765625,
+    "atr": 9.3214111328125
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3703.8,
+      "price": 3706.5,
       "previous": 3745.8
     },
     "dollar_index": {
-      "price": 105.882,
+      "price": 105.961,
       "previous": 105.67
     },
     "us_10y_yield": {
@@ -58,7 +58,7 @@
     "Gold Analysis: Is XAU/USD Losing Momentum? - www.stonex.com",
     "XAU USD Chart & Rate - XAU USD Trading - FOREX.com",
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
-    "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2% As Dollar Tests New Highs - FXEmpire",
+    "Gold Price Forecast — XAU/USD ($3,691) $3,880 Upside Target on PBOC's 25th Month and 105.76 Dollar Peak - TradingNEWS",
     "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email - Yahoo Finance",
     "Federal Reserve looks to raise interest rates - Fox News",
     "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Globe and Mail",
