@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-16T16:20:15.714038+00:00",
+  "updated_at": "2026-12-16T17:06:02.873391+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
+    "Potential gold-negative news: Gold falls on firm dollar as sticky inflation keeps interest rates in focus - CNBC",
     "Potential gold-positive news: Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
-    "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
-    "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
+    "Potential gold-negative news: Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy. - Yahoo Finance"
   ],
   "levels": [
     {
       "name": "Support",
-      "price": 3635.699951171875
+      "price": 3632.699951171875
     },
     {
       "name": "Resistance",
-      "price": 3684.699951171875
+      "price": 3681.89990234375
     }
   ],
   "scenarios": [
@@ -29,52 +29,52 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3641.5,
-    "ema20": 3658.373224748282,
-    "ema50": 3675.6538635573925,
-    "rsi": 29.222163748718245,
-    "support": 3635.699951171875,
-    "resistance": 3684.699951171875,
-    "atr": 12.550013950892858
+    "price": 3643.60009765625,
+    "ema20": 3654.084236880599,
+    "ema50": 3671.8208433897385,
+    "rsi": 43.439944442350864,
+    "support": 3632.699951171875,
+    "resistance": 3681.89990234375,
+    "atr": 11.057181222098214
   },
   "news_bias": "NEUTRAL",
-  "news_score": 1,
+  "news_score": -1,
   "market": {
     "gold": {
-      "price": 3641.4,
+      "price": 3643.8,
       "previous": 3743.7
     },
     "dollar_index": {
-      "price": 106.439,
+      "price": 106.574,
       "previous": 105.51
     },
     "us_10y_yield": {
-      "price": 4.859,
+      "price": 4.879,
       "previous": 4.929
     },
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold Futures - CME Group",
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds As Dollar Retreats From Yearly Highs - FXEmpire",
     "Gold Analysis: Is XAU/USD Losing Momentum? - FOREX.com",
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
     "Gold forecast: XAU/USD remains in bearish trend despite bounce - www.stonex.com",
-    "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
+    "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2% As Dollar Tests New Highs - FXEmpire",
+    "Gold falls on firm dollar as sticky inflation keeps interest rates in focus - CNBC",
     "Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
+    "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
+    "Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy. - Yahoo Finance",
     "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email - Yahoo Finance",
-    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
-    "Federal Reserve raises key interest rate amid inflation concerns - Fox Business",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
     "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
     "Gold slides 1.63% and copper drops 1.60% as dollar index climbs 0.40% - CEO Economy",
-    "Dollar steady as sliding yields temper safe-haven bid - CNBC",
     "US dollar index dips below 105, 10-year yield falls under 4.9% - clb.org.hk",
+    "Dollar steady as sliding yields temper safe-haven bid - CNBC",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
+    "US dollar reaches highest level in 21 months amid strong yields, Middle East tensions - Anadolu Ajansı"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
