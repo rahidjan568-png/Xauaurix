@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:06:16.224475+00:00",
+  "updated_at": "2026-12-17T16:48:02.802845+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -29,27 +29,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3692.89990234375,
-    "ema20": 3694.3695482319017,
-    "ema50": 3693.943889523213,
-    "rsi": 42.08687160326087,
+    "price": 3695.300048828125,
+    "ema20": 3694.3492300620583,
+    "ema50": 3693.9686077177644,
+    "rsi": 36.969924144529834,
     "support": 3679.5,
     "resistance": 3718.199951171875,
-    "atr": 10.149989536830358
+    "atr": 8.935703822544642
   },
   "news_bias": "NEUTRAL",
   "news_score": 1,
   "market": {
     "gold": {
-      "price": 3692.9,
+      "price": 3695.3,
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 106.289,
+      "price": 106.2,
       "previous": 105.92
     },
     "us_10y_yield": {
-      "price": 4.965,
+      "price": 4.979,
       "previous": 4.883
     },
     "gold_chart_source": "GC=F"
