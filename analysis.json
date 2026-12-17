@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:00:13.755725+00:00",
+  "updated_at": "2026-12-17T08:02:26.431113+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -11,11 +11,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3690.89990234375
+      "price": 3689.39990234375
     },
     {
       "name": "Resistance",
-      "price": 3704.699951171875
+      "price": 3706.39990234375
     }
   ],
   "scenarios": [
@@ -29,23 +29,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3702.5,
-    "ema20": 3696.818561168816,
-    "ema50": 3688.1141815969772,
-    "rsi": 64.85506284885315,
-    "support": 3690.89990234375,
-    "resistance": 3704.699951171875,
-    "atr": 5.164271763392857
+    "price": 3702.800048828125,
+    "ema20": 3697.446277282716,
+    "ema50": 3688.100881719215,
+    "rsi": 57.05141748241352,
+    "support": 3689.39990234375,
+    "resistance": 3706.39990234375,
+    "atr": 5.314243861607143
   },
   "news_bias": "NEUTRAL",
   "news_score": 1,
   "market": {
     "gold": {
-      "price": 3702.5,
+      "price": 3702.8,
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 106.495,
+      "price": 106.446,
       "previous": 105.92
     },
     "us_10y_yield": {
@@ -56,10 +56,10 @@
   },
   "news": [
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Tests New Highs - FXEmpire",
-    "META_TITLE_QUOTE - Yahoo Finance",
+    "Gold Feb 27 (GC=F) Stock Price, News, Quote & History - Yahoo Finance",
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
-    "Is Day Trading Gold Worth It? Auditing Cody DTG's $497 XAUUSD System - Buttondown",
     "Gold forecast: XAU/USD remains in bearish trend despite bounce - www.stonex.com",
+    "Gold Analysis: Is XAU/USD Losing Momentum? - FOREX.com",
     "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - The Motley Fool",
     "Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
@@ -69,7 +69,7 @@
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
-    "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
+    "Gold prices surging higher as U.S. economy loses 23k jobs in July - Kitco",
     "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
