@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:48:02.802845+00:00",
+  "updated_at": "2026-12-17T17:22:49.712131+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -29,27 +29,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3695.300048828125,
-    "ema20": 3694.3492300620583,
-    "ema50": 3693.9686077177644,
-    "rsi": 36.969924144529834,
+    "price": 3706.800048828125,
+    "ema20": 3697.096662441377,
+    "ema50": 3695.179266854949,
+    "rsi": 61.93423286749118,
     "support": 3679.5,
     "resistance": 3718.199951171875,
-    "atr": 8.935703822544642
+    "atr": 8.685703822544642
   },
   "news_bias": "NEUTRAL",
   "news_score": 1,
   "market": {
     "gold": {
-      "price": 3695.3,
+      "price": 3706.8,
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 106.2,
+      "price": 106.144,
       "previous": 105.92
     },
     "us_10y_yield": {
-      "price": 4.979,
+      "price": 4.975,
       "previous": 4.883
     },
     "gold_chart_source": "GC=F"
@@ -72,8 +72,8 @@
     "FX Daily Snapshot - MUFG Research",
     "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
     "Data \"cold outside, hot inside\": US dollar index hits 21-month high, precious metals futures consolidate [SMM precious metals macro analysis] - Shanghai Metals Market",
-    "US Dollar Index Falls 0.13% as Asian Spot Gold Rebounds 0.36% Intraday to $3,669.80 an Ounce - BigGo Finance",
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
+    "US Dollar Index Falls 0.13% as Asian Spot Gold Rebounds 0.36% Intraday to $3,669.80 an Ounce - BigGo Finance",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
