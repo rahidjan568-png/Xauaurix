@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:41:58.213432+00:00",
+  "updated_at": "2026-12-17T23:09:24.100844+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -26,9 +26,9 @@
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
     "price": 3714.199951171875,
-    "ema20": 3719.0690820788795,
-    "ema50": 3710.9281528652596,
-    "rsi": 39.364273988956874,
+    "ema20": 3719.0400803103903,
+    "ema50": 3710.9009497898905,
+    "rsi": 39.51794612339026,
     "support": 3706.0,
     "resistance": 3739.10009765625,
     "atr": 5.514317103794643
@@ -41,7 +41,7 @@
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 106.052,
+      "price": 106.057,
       "previous": 105.92
     },
     "us_10y_yield": {
@@ -61,7 +61,7 @@
     "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email - Yahoo Finance",
     "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’ - The Guardian",
     "Federal Reserve raises key interest rate amid inflation concerns - Fox Business",
-    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
+    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - ig.com",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
