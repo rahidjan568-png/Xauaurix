@@ -1,15 +1,13 @@
 {
-  "updated_at": "2026-12-17T21:30:24.668776+00:00",
+  "updated_at": "2026-12-17T22:13:11.441333+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
-  "drivers": [
-    "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
-  ],
+  "drivers": [],
   "levels": [
     {
       "name": "Support",
-      "price": 3693.800048828125
+      "price": 3706.0
     },
     {
       "name": "Resistance",
@@ -27,23 +25,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3720.800048828125,
-    "ema20": 3721.0261310162086,
-    "ema50": 3711.021327580264,
-    "rsi": 35.69946839688275,
-    "support": 3693.800048828125,
+    "price": 3714.199951171875,
+    "ema20": 3719.083164210617,
+    "ema50": 3710.919788698003,
+    "rsi": 39.7645869356664,
+    "support": 3706.0,
     "resistance": 3739.10009765625,
-    "atr": 5.971452985491071
+    "atr": 5.514317103794643
   },
   "news_bias": "NEUTRAL",
-  "news_score": -1,
+  "news_score": 0,
   "market": {
     "gold": {
-      "price": 3720.8,
+      "price": 3714.2,
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 106.054,
+      "price": 106.074,
       "previous": 105.92
     },
     "us_10y_yield": {
@@ -70,9 +68,9 @@
     "FX Daily Snapshot - MUFG Research",
     "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
     "Data \"cold outside, hot inside\": US dollar index hits 21-month high, precious metals futures consolidate [SMM precious metals macro analysis] - Shanghai Metals Market",
-    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
+    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
+    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
