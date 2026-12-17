@@ -1,13 +1,12 @@
 {
-  "updated_at": "2026-12-17T02:50:44.400001+00:00",
+  "updated_at": "2026-12-17T03:27:50.639886+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
     "Potential gold-positive news: Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
     "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
-    "Potential gold-negative news: What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
-    "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
+    "Potential gold-negative news: What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance"
   ],
   "levels": [
     {
@@ -30,23 +29,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3700.39990234375,
-    "ema20": 3686.0766528167715,
-    "ema50": 3677.80516195404,
-    "rsi": 58.83288620877947,
+    "price": 3700.800048828125,
+    "ema20": 3689.03316502864,
+    "ema50": 3679.9975197079903,
+    "rsi": 64.19351536104963,
     "support": 3671.0,
     "resistance": 3704.0,
-    "atr": 9.057146344866071
+    "atr": 8.828578404017858
   },
   "news_bias": "NEUTRAL",
-  "news_score": 0,
+  "news_score": 1,
   "market": {
     "gold": {
-      "price": 3700.4,
+      "price": 3700.6,
       "previous": 3743.7
     },
     "dollar_index": {
-      "price": 106.459,
+      "price": 106.484,
       "previous": 105.51
     },
     "us_10y_yield": {
@@ -58,7 +57,7 @@
   "news": [
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Tests New Highs - FXEmpire",
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
-    "Gold Analysis: Is XAU/USD Losing Momentum? - FOREX.com",
+    "Gold Forecast: Dollar Strength Challenges XAU/USD Once Again - FOREX.com",
     "Gold forecast: XAU/USD remains in bearish trend despite bounce - www.stonex.com",
     "Is Day Trading Gold Worth It? Auditing Cody DTG's $497 XAUUSD System - Buttondown",
     "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
@@ -70,12 +69,12 @@
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
-    "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
+    "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
+    "Dollar steady as sliding yields temper safe-haven bid - CNBC",
     "US dollar index dips below 105, 10-year yield falls under 4.9% - clb.org.hk",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "Dollar steady as sliding yields temper safe-haven bid - CNBC",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
+    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
