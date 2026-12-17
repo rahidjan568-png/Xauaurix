@@ -1,15 +1,13 @@
 {
-  "updated_at": "2026-12-17T20:22:35.905224+00:00",
+  "updated_at": "2026-12-17T21:00:27.514947+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
-  "drivers": [
-    "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC"
-  ],
+  "drivers": [],
   "levels": [
     {
       "name": "Support",
-      "price": 3685.699951171875
+      "price": 3691.5
     },
     {
       "name": "Resistance",
@@ -27,23 +25,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3730.10009765625,
-    "ema20": 3720.1636568729978,
-    "ema50": 3708.47147723321,
-    "rsi": 72.94470557323446,
-    "support": 3685.699951171875,
+    "price": 3723.60009765625,
+    "ema20": 3721.4154318517285,
+    "ema50": 3710.332001164482,
+    "rsi": 50.38182165504195,
+    "support": 3691.5,
     "resistance": 3739.10009765625,
-    "atr": 7.664271763392857
+    "atr": 6.435721261160714
   },
   "news_bias": "NEUTRAL",
-  "news_score": 1,
+  "news_score": 0,
   "market": {
     "gold": {
-      "price": 3730.1,
+      "price": 3724.1,
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 106.02,
+      "price": 106.023,
       "previous": 105.92
     },
     "us_10y_yield": {
@@ -57,12 +55,12 @@
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
     "Gold forecast: XAU/USD remains in bearish trend despite bounce - www.stonex.com",
     "Gold Price Forecast: XAU/USD Breaks Multi-Year Uptrend in Worst Week Since March - Forex.com",
-    "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Tests New Highs - FXEmpire",
+    "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2% As Dollar Tests New Highs - FXEmpire",
     "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates - The Motley Fool",
-    "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - The Motley Fool",
-    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+    "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
     "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email - Yahoo Finance",
-    "Federal reserve gives final interest rate decision of 2026 - BBC",
+    "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’ - The Guardian",
+    "Federal Reserve raises key interest rate amid inflation concerns - Fox Business",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - ig.com",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
