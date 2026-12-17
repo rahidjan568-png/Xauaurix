@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:03:12.832050+00:00",
+  "updated_at": "2026-12-17T14:00:56.081500+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -11,11 +11,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3690.300048828125
+      "price": 3690.89990234375
     },
     {
       "name": "Resistance",
-      "price": 3708.89990234375
+      "price": 3718.199951171875
     }
   ],
   "scenarios": [
@@ -29,28 +29,28 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3703.199951171875,
-    "ema20": 3698.7658295315796,
-    "ema50": 3694.4779052625727,
-    "rsi": 51.00005493130535,
-    "support": 3690.300048828125,
-    "resistance": 3708.89990234375,
-    "atr": 6.242867606026786
+    "price": 3694.39990234375,
+    "ema20": 3699.2256599205625,
+    "ema50": 3695.4283493607595,
+    "rsi": 44.36259843462027,
+    "support": 3690.89990234375,
+    "resistance": 3718.199951171875,
+    "atr": 7.742850167410714
   },
   "news_bias": "NEUTRAL",
   "news_score": 1,
   "market": {
     "gold": {
-      "price": 3703.2,
+      "price": 3694.3,
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 106.161,
+      "price": 106.199,
       "previous": 105.92
     },
     "us_10y_yield": {
-      "price": 4.895,
-      "previous": 4.929
+      "price": 4.943,
+      "previous": 4.883
     },
     "gold_chart_source": "GC=F"
   },
@@ -58,8 +58,8 @@
     "Gold Futures - CME Group",
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Tests New Highs - FXEmpire",
     "Gold forecast: XAU/USD remains in bearish trend despite bounce - www.stonex.com",
-    "Is Day Trading Gold Worth It? Auditing Cody DTG's $497 XAUUSD System - Buttondown",
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
+    "Gold Price Forecast: XAU/USD Breaks Multi-Year Uptrend in Worst Week Since March - FOREX.com",
     "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates - The Motley Fool",
     "Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
