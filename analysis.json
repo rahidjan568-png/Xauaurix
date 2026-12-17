@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:02:26.431113+00:00",
+  "updated_at": "2026-12-17T08:56:41.936258+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -29,23 +29,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3702.800048828125,
-    "ema20": 3697.446277282716,
-    "ema50": 3688.100881719215,
-    "rsi": 57.05141748241352,
+    "price": 3696.199951171875,
+    "ema20": 3696.7431023812824,
+    "ema50": 3690.490953551085,
+    "rsi": 45.901658090337335,
     "support": 3689.39990234375,
     "resistance": 3706.39990234375,
-    "atr": 5.314243861607143
+    "atr": 5.778529575892857
   },
   "news_bias": "NEUTRAL",
   "news_score": 1,
   "market": {
     "gold": {
-      "price": 3702.8,
+      "price": 3696.2,
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 106.446,
+      "price": 106.312,
       "previous": 105.92
     },
     "us_10y_yield": {
@@ -56,10 +56,10 @@
   },
   "news": [
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Tests New Highs - FXEmpire",
-    "Gold Feb 27 (GC=F) Stock Price, News, Quote & History - Yahoo Finance",
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
     "Gold forecast: XAU/USD remains in bearish trend despite bounce - www.stonex.com",
-    "Gold Analysis: Is XAU/USD Losing Momentum? - FOREX.com",
+    "Is Day Trading Gold Worth It? Auditing Cody DTG's $497 XAUUSD System - Buttondown",
+    "Gold Forecast: Dollar Strength Challenges XAU/USD Once Again - FOREX.com",
     "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - The Motley Fool",
     "Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
