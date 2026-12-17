@@ -1,18 +1,17 @@
 {
-  "updated_at": "2026-12-16T23:54:09.780648+00:00",
+  "updated_at": "2026-12-17T00:23:13.827502+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
     "Potential gold-positive news: Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
     "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
-    "Potential gold-negative news: What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
-    "Potential gold-negative news: US Dollar Index Hits 21-Month High as January Fed Rate Hike Odds Surge Above 80% - Coinpaper"
+    "Potential gold-negative news: What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance"
   ],
   "levels": [
     {
       "name": "Support",
-      "price": 3634.199951171875
+      "price": 3637.800048828125
     },
     {
       "name": "Resistance",
@@ -30,19 +29,19 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3681.89990234375,
-    "ema20": 3671.7151470918357,
-    "ema50": 3669.9393029195253,
-    "rsi": 68.52454423565668,
-    "support": 3634.199951171875,
+    "price": 3678.60009765625,
+    "ema20": 3672.7199866338938,
+    "ema50": 3670.4926029335647,
+    "rsi": 60.689826448959664,
+    "support": 3637.800048828125,
     "resistance": 3695.800048828125,
-    "atr": 7.028512137276786
+    "atr": 6.749965122767857
   },
   "news_bias": "NEUTRAL",
-  "news_score": 0,
+  "news_score": 1,
   "market": {
     "gold": {
-      "price": 3682.4,
+      "price": 3680.3,
       "previous": 3743.7
     },
     "dollar_index": {
@@ -56,11 +55,6 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Tests New Highs - FXEmpire",
-    "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
-    "Gold Analysis: Is XAU/USD Losing Momentum? - FOREX.com",
-    "Is Day Trading Gold Worth It? Auditing Cody DTG's $497 XAUUSD System - Buttondown",
-    "Gold Price Forecast — XAU/USD ($3,691) $3,880 Upside Target on PBOC's 25th Month and 105.76 Dollar Peak - TradingNEWS",
     "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - The Motley Fool",
     "Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
@@ -74,8 +68,13 @@
     "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "US Dollar Index Hits 21-Month High as January Fed Rate Hike Odds Surge Above 80% - Coinpaper",
-    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com"
+    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com",
+    "US dollar reaches highest level in 21 months amid strong yields, Middle East tensions - Anadolu Ajansı",
+    "Global Trade Faces New Tariff Pressures as Latin America Expands Export Opportunities - AgroLatam",
+    "AI Drives Global Goods Trade Facing Trump Tariffs, War Headwinds - Bloomberg.com",
+    "As U.S.-Canada tensions escalate, Republicans could face political consequences - The Washington Post",
+    "How Trump's tariffs work to redistribute wealth up the food chain - CBC",
+    "U.S.-Iran talks are 'eerily similar' to Trump's bumpy China dealings in his first term, says top economist—don't rule out further oil price spikes - Fortune"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
