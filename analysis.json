@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:10:35.436849+00:00",
+  "updated_at": "2026-12-17T07:00:13.755725+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -11,11 +11,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3671.0
+      "price": 3690.89990234375
     },
     {
       "name": "Resistance",
-      "price": 3702.5
+      "price": 3704.699951171875
     }
   ],
   "scenarios": [
@@ -29,23 +29,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3696.300048828125,
-    "ema20": 3686.604060764229,
-    "ema50": 3678.3489050219705,
-    "rsi": 60.258417704294736,
-    "support": 3671.0,
-    "resistance": 3702.5,
-    "atr": 7.314261300223214
+    "price": 3702.5,
+    "ema20": 3696.818561168816,
+    "ema50": 3688.1141815969772,
+    "rsi": 64.85506284885315,
+    "support": 3690.89990234375,
+    "resistance": 3704.699951171875,
+    "atr": 5.164271763392857
   },
   "news_bias": "NEUTRAL",
   "news_score": 1,
   "market": {
     "gold": {
-      "price": 3696.3,
+      "price": 3702.5,
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 106.496,
+      "price": 106.495,
       "previous": 105.92
     },
     "us_10y_yield": {
@@ -56,10 +56,10 @@
   },
   "news": [
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Tests New Highs - FXEmpire",
+    "META_TITLE_QUOTE - Yahoo Finance",
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
-    "Gold forecast: XAU/USD remains in bearish trend despite bounce - www.stonex.com",
-    "Gold Forecast: Dollar Strength Challenges XAU/USD Once Again - FOREX.com",
     "Is Day Trading Gold Worth It? Auditing Cody DTG's $497 XAUUSD System - Buttondown",
+    "Gold forecast: XAU/USD remains in bearish trend despite bounce - www.stonex.com",
     "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - The Motley Fool",
     "Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
