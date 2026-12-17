@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:27:55.889722+00:00",
+  "updated_at": "2026-12-17T02:09:57.738704+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -11,7 +11,7 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3658.0
+      "price": 3663.300048828125
     },
     {
       "name": "Resistance",
@@ -29,23 +29,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3681.800048828125,
-    "ema20": 3676.69588747246,
-    "ema50": 3672.7489346398092,
-    "rsi": 54.55865570445848,
-    "support": 3658.0,
+    "price": 3691.39990234375,
+    "ema20": 3680.1922461907934,
+    "ema50": 3674.5717132491195,
+    "rsi": 59.01623836153732,
+    "support": 3663.300048828125,
     "resistance": 3695.800048828125,
-    "atr": 7.628574916294643
+    "atr": 8.75
   },
   "news_bias": "NEUTRAL",
   "news_score": 1,
   "market": {
     "gold": {
-      "price": 3682.1,
+      "price": 3691.4,
       "previous": 3743.7
     },
     "dollar_index": {
-      "price": 106.498,
+      "price": 106.514,
       "previous": 105.51
     },
     "us_10y_yield": {
@@ -58,8 +58,8 @@
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Tests New Highs - FXEmpire",
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
     "Gold Analysis: Is XAU/USD Losing Momentum? - FOREX.com",
-    "Gold forecast: XAU/USD remains in bearish trend despite bounce - www.stonex.com",
     "Is Day Trading Gold Worth It? Auditing Cody DTG's $497 XAUUSD System - Buttondown",
+    "Gold Price Forecast — XAU/USD ($3,691) $3,880 Upside Target on PBOC's 25th Month and 105.76 Dollar Peak - TradingNEWS",
     "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - The Motley Fool",
     "Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
@@ -72,9 +72,9 @@
     "April jobs and inflation data land days apart as the Fed enters a new era - Kraken Blog",
     "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
+    "US dollar index dips below 105, 10-year yield falls under 4.9% - clb.org.hk",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com",
-    "US dollar reaches highest level in 21 months amid strong yields, Middle East tensions - Anadolu Ajansı"
+    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
