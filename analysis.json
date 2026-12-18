@@ -1,13 +1,10 @@
 {
-  "updated_at": "2026-12-18T11:03:07.621223+00:00",
+  "updated_at": "2026-12-18T11:45:05.726297+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
     "Potential gold-positive news: COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
-    "Potential gold-positive news: Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
-    "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
-    "Potential gold-negative news: What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
     "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "levels": [
@@ -17,7 +14,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3696.10009765625
+      "price": 3693.800048828125
     }
   ],
   "scenarios": [
@@ -31,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3666.0,
-    "ema20": 3677.064424954796,
-    "ema50": 3689.176925828675,
-    "rsi": 22.437510144457065,
+    "price": 3669.10009765625,
+    "ema20": 3675.4862384936537,
+    "ema50": 3687.1653507994984,
+    "rsi": 27.4597330621868,
     "support": 3661.0,
-    "resistance": 3696.10009765625,
-    "atr": 6.007132393973214
+    "resistance": 3693.800048828125,
+    "atr": 6.164289202008929
   },
   "news_bias": "NEUTRAL",
-  "news_score": 1,
+  "news_score": 0,
   "market": {
     "gold": {
-      "price": 3666.0,
+      "price": 3668.9,
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 106.089,
+      "price": 106.115,
       "previous": 105.92
     },
     "us_10y_yield": {
@@ -60,18 +57,18 @@
     "Gold Futures - CME Group",
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds As BoE Leaves Interest Rate Unchanged - FXEmpire",
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
-    "Gold forecast: XAU/USD remains in bearish trend despite bounce - www.stonex.com",
+    "Gold outlook: resilient dollar caps XAU/USD upside as Fed hikes loom - www.stonex.com",
     "Gold Price Forecast: XAU/USD Breaks Multi-Year Uptrend in Worst Week Since March - Forex.com",
     "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
-    "Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
+    "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email - Yahoo Finance",
     "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates - The Motley Fool",
-    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
-    "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
+    "Federal Reserve raises key interest rate amid inflation concerns - Fox Business",
+    "What is happening with US interest rates and the economy? - BBC",
+    "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - ig.com",
-    "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
-    "Newsquawk US Market Wrap - Stocks hit on more tech woes while bonds rally on weak jobs report - Newsquawk",
+    "S&P 500 Forecast: SPX pulls back from the 7,000 level ahead of inflation data - www.stonex.com",
     "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
     "US Dollar Index Above 106: Are Investors Chasing Yield or Seeking Safety? - Investing.com",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
