@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:45:05.726297+00:00",
+  "updated_at": "2026-12-18T12:18:47.145172+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -28,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3669.10009765625,
-    "ema20": 3675.4862384936537,
-    "ema50": 3687.1653507994984,
-    "rsi": 27.4597330621868,
+    "price": 3671.699951171875,
+    "ema20": 3674.3980810263515,
+    "ema50": 3685.7786498893497,
+    "rsi": 37.52648374015481,
     "support": 3661.0,
     "resistance": 3693.800048828125,
-    "atr": 6.164289202008929
+    "atr": 6.400006975446429
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3668.9,
+      "price": 3671.7,
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 106.115,
+      "price": 106.112,
       "previous": 105.92
     },
     "us_10y_yield": {
@@ -64,11 +64,11 @@
     "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates - The Motley Fool",
     "Federal Reserve raises key interest rate amid inflation concerns - Fox Business",
     "What is happening with US interest rates and the economy? - BBC",
-    "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - ig.com",
+    "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
-    "S&P 500 Forecast: SPX pulls back from the 7,000 level ahead of inflation data - www.stonex.com",
+    "Newsquawk US Market Wrap - Stocks hit on more tech woes while bonds rally on weak jobs report - Newsquawk",
     "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
     "US Dollar Index Above 106: Are Investors Chasing Yield or Seeking Safety? - Investing.com",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
