@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:52:02.849875+00:00",
+  "updated_at": "2026-12-18T15:27:13.930022+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -10,7 +10,7 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3646.39990234375
+      "price": 3644.199951171875
     },
     {
       "name": "Resistance",
@@ -28,27 +28,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3648.199951171875,
-    "ema20": 3664.8408809410153,
-    "ema50": 3677.5991875865975,
-    "rsi": 27.82388844906403,
-    "support": 3646.39990234375,
+    "price": 3649.699951171875,
+    "ema20": 3661.1885165662084,
+    "ema50": 3674.5775143251367,
+    "rsi": 22.247951651543474,
+    "support": 3644.199951171875,
     "resistance": 3677.5,
-    "atr": 7.714268275669643
+    "atr": 7.978567940848214
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3648.8,
+      "price": 3649.2,
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 106.357,
+      "price": 106.355,
       "previous": 105.92
     },
     "us_10y_yield": {
-      "price": 4.987,
+      "price": 4.979,
       "previous": 4.859
     },
     "gold_chart_source": "GC=F"
@@ -63,7 +63,7 @@
     "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email - Yahoo Finance",
     "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates - The Motley Fool",
     "Federal Reserve raises key interest rate amid inflation concerns - Fox Business",
-    "What is happening with US interest rates and the economy? - BBC",
+    "Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates - NBC News",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - ig.com",
     "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
