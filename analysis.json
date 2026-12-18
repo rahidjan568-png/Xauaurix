@@ -1,17 +1,16 @@
 {
-  "updated_at": "2026-12-18T03:21:55.849775+00:00",
-  "bias": "NEUTRAL",
+  "updated_at": "2026-12-18T04:10:55.567729+00:00",
+  "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
     "Potential gold-negative news: Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks - Reuters",
-    "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
     "Potential gold-negative news: What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance"
   ],
   "levels": [
     {
       "name": "Support",
-      "price": 3694.800048828125
+      "price": 3691.5
     },
     {
       "name": "Resistance",
@@ -29,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3696.39990234375,
-    "ema20": 3710.720898014304,
-    "ema50": 3710.585048847632,
-    "rsi": 38.9249842938599,
-    "support": 3694.800048828125,
+    "price": 3695.60009765625,
+    "ema20": 3705.5351059177824,
+    "ema50": 3708.273766710247,
+    "rsi": 27.11578729917275,
+    "support": 3691.5,
     "resistance": 3731.800048828125,
-    "atr": 8.67138671875
+    "atr": 7.571393694196429
   },
-  "news_bias": "NEUTRAL",
-  "news_score": -1,
+  "news_bias": "BEARISH",
+  "news_score": -2,
   "market": {
     "gold": {
-      "price": 3696.4,
+      "price": 3695.6,
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 105.94,
+      "price": 105.973,
       "previous": 105.92
     },
     "us_10y_yield": {
@@ -61,20 +60,20 @@
     "Gold Price Forecast: XAU/USD Breaks Multi-Year Uptrend in Worst Week Since March - Forex.com",
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2% As Dollar Tests New Highs - FXEmpire",
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks - Reuters",
-    "Fed raises rates, defying pressure from Trump for a cut | CNN Business - CNN",
     "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates - The Motley Fool",
-    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+    "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
+    "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’ - The Guardian",
     "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - ig.com",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
-    "FX Daily Snapshot - MUFG Research",
+    "NFP, FOMC minutes, and CPI span the next two weeks - Kraken Blog",
     "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
     "US Dollar Index Above 106: Are Investors Chasing Yield or Seeking Safety? - Investing.com",
     "Data \"cold outside, hot inside\": US dollar index hits 21-month high, precious metals futures consolidate [SMM precious metals macro analysis] - Shanghai Metals Market",
-    "Dollar steady as sliding yields temper safe-haven bid - CNBC",
-    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo"
+    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
+    "Dollar steady as sliding yields temper safe-haven bid - CNBC"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
