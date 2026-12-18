@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T17:41:10.431238+00:00",
+  "updated_at": "2026-12-18T18:08:18.684621+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -14,7 +14,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3677.0
+      "price": 3676.0
     }
   ],
   "scenarios": [
@@ -28,27 +28,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3663.0,
-    "ema20": 3662.40608682173,
-    "ema50": 3671.113235314228,
-    "rsi": 57.17595863121309,
+    "price": 3672.39990234375,
+    "ema20": 3665.019280641642,
+    "ema50": 3671.9127445188396,
+    "rsi": 77.16209778701659,
     "support": 3644.199951171875,
-    "resistance": 3677.0,
-    "atr": 7.214285714285714
+    "resistance": 3676.0,
+    "atr": 7.228567940848214
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3663.0,
+      "price": 3672.4,
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 106.32,
+      "price": 106.275,
       "previous": 105.92
     },
     "us_10y_yield": {
-      "price": 4.9849997,
+      "price": 4.977,
       "previous": 4.859
     },
     "gold_chart_source": "GC=F"
@@ -59,16 +59,16 @@
     "Gold (XAU/USD) Price Forecast: Bearish Momentum Puts Key Support at Risk - FXEmpire",
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
     "Gold outlook: resilient dollar caps XAU/USD upside as Fed hikes loom - www.stonex.com",
-    "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - The Motley Fool",
     "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
     "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email - Yahoo Finance",
     "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates - The Motley Fool",
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
+    "Trump fumes after failed pressure campaign on Fed interest rates - NBC News",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - ig.com",
-    "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex.com",
+    "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
-    "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
+    "Newsquawk US Market Wrap - Stocks hit on more tech woes while bonds rally on weak jobs report - Newsquawk",
     "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
     "Gold Price Today Australia: Gold Fails to Hold US$3,700 as US Treasury Yields Approach 5% - Mitrade",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
