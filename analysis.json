@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-18T15:59:31.306932+00:00",
+  "updated_at": "2026-12-18T16:28:33.199281+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
     "Potential gold-positive news: COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
+    "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
     "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "levels": [
@@ -28,27 +29,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3653.800048828125,
-    "ema20": 3659.8044793085583,
-    "ema50": 3672.967408882524,
-    "rsi": 26.030451476234603,
+    "price": 3663.300048828125,
+    "ema20": 3660.945683317431,
+    "ema50": 3672.4724110876678,
+    "rsi": 39.65857500231632,
     "support": 3644.199951171875,
     "resistance": 3677.5,
-    "atr": 8.4571533203125
+    "atr": 8.721435546875
   },
   "news_bias": "NEUTRAL",
-  "news_score": 0,
+  "news_score": 1,
   "market": {
     "gold": {
-      "price": 3653.0,
+      "price": 3663.0,
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 106.408,
+      "price": 106.341,
       "previous": 105.92
     },
     "us_10y_yield": {
-      "price": 4.987,
+      "price": 4.9830003,
       "previous": 4.859
     },
     "gold_chart_source": "GC=F"
@@ -63,7 +64,7 @@
     "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email - Yahoo Finance",
     "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates - The Motley Fool",
     "Federal Reserve raises key interest rate amid inflation concerns - Fox Business",
-    "What is happening with US interest rates and the economy? - BBC",
+    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - ig.com",
     "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
