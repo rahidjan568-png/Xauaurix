@@ -1,13 +1,16 @@
 {
-  "updated_at": "2026-12-17T23:37:59.052550+00:00",
-  "bias": "NEUTRAL",
+  "updated_at": "2026-12-18T00:03:53.821672+00:00",
+  "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
-  "drivers": [],
+  "drivers": [
+    "Potential gold-negative news: Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks - Reuters",
+    "Potential gold-negative news: What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance"
+  ],
   "levels": [
     {
       "name": "Support",
-      "price": 3707.10009765625
+      "price": 3707.0
     },
     {
       "name": "Resistance",
@@ -25,19 +28,19 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3708.699951171875,
-    "ema20": 3716.9377876973313,
-    "ema50": 3710.64084088325,
-    "rsi": 22.050694561821942,
-    "support": 3707.10009765625,
+    "price": 3711.10009765625,
+    "ema20": 3716.2477321598876,
+    "ema50": 3710.8467344635515,
+    "rsi": 23.71100288191691,
+    "support": 3707.0,
     "resistance": 3739.10009765625,
-    "atr": 5.464285714285714
+    "atr": 5.607142857142857
   },
-  "news_bias": "NEUTRAL",
-  "news_score": 0,
+  "news_bias": "BEARISH",
+  "news_score": -2,
   "market": {
     "gold": {
-      "price": 3708.6,
+      "price": 3711.1,
       "previous": 3689.6
     },
     "dollar_index": {
@@ -56,11 +59,11 @@
     "Gold forecast: XAU/USD remains in bearish trend despite bounce - www.stonex.com",
     "Gold Price Forecast: XAU/USD Breaks Multi-Year Uptrend in Worst Week Since March - Forex.com",
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2% As Dollar Tests New Highs - FXEmpire",
+    "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks - Reuters",
     "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates - The Motley Fool",
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
-    "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email - Yahoo Finance",
     "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’ - The Guardian",
-    "Federal Reserve raises key interest rate amid inflation concerns - Fox Business",
+    "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
