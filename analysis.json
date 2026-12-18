@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:08:06.626923+00:00",
+  "updated_at": "2026-12-18T08:54:36.721480+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -12,11 +12,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3685.0
+      "price": 3684.699951171875
     },
     {
       "name": "Resistance",
-      "price": 3731.800048828125
+      "price": 3698.5
     }
   ],
   "scenarios": [
@@ -30,23 +30,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3688.300048828125,
-    "ema20": 3695.6053240894344,
-    "ema50": 3702.3847365573347,
-    "rsi": 34.351500694205015,
-    "support": 3685.0,
-    "resistance": 3731.800048828125,
-    "atr": 4.7642822265625
+    "price": 3687.199951171875,
+    "ema20": 3692.5049339806246,
+    "ema50": 3699.483766344457,
+    "rsi": 38.91079045112996,
+    "support": 3684.699951171875,
+    "resistance": 3698.5,
+    "atr": 4.985752650669643
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3688.1,
+      "price": 3686.8,
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 106.025,
+      "price": 106.061,
       "previous": 105.92
     },
     "us_10y_yield": {
@@ -67,10 +67,10 @@
     "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
     "Federal Reserve raises key interest rate amid inflation concerns - Fox Business",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
-    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - ig.com",
+    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
-    "Newsquawk US Market Wrap - Stocks hit on more tech woes while bonds rally on weak jobs report - Newsquawk",
+    "S&P 500 Forecast: SPX pulls back from the 7,000 level ahead of inflation data - www.stonex.com",
     "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
     "US Dollar Index Above 106: Are Investors Chasing Yield or Seeking Safety? - Investing.com",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
