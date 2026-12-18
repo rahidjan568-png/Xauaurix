@@ -1,13 +1,18 @@
 {
-  "updated_at": "2026-12-18T07:01:37.071079+00:00",
+  "updated_at": "2026-12-18T08:08:06.626923+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
-  "drivers": [],
+  "drivers": [
+    "Potential gold-positive news: Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
+    "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+    "Potential gold-negative news: What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
+    "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
+  ],
   "levels": [
     {
       "name": "Support",
-      "price": 3688.300048828125
+      "price": 3685.0
     },
     {
       "name": "Resistance",
@@ -25,23 +30,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3691.60009765625,
-    "ema20": 3697.3942961589396,
-    "ema50": 3703.3157189109606,
-    "rsi": 38.38917943259129,
-    "support": 3688.300048828125,
+    "price": 3688.300048828125,
+    "ema20": 3695.6053240894344,
+    "ema50": 3702.3847365573347,
+    "rsi": 34.351500694205015,
+    "support": 3685.0,
     "resistance": 3731.800048828125,
-    "atr": 4.535714285714286
+    "atr": 4.7642822265625
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3691.6,
+      "price": 3688.1,
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 105.863,
+      "price": 106.025,
       "previous": 105.92
     },
     "us_10y_yield": {
@@ -56,6 +61,11 @@
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
     "Gold forecast: XAU/USD remains in bearish trend despite bounce - www.stonex.com",
     "Gold Price Forecast: XAU/USD Breaks Multi-Year Uptrend in Worst Week Since March - Forex.com",
+    "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates - The Motley Fool",
+    "Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
+    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+    "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
+    "Federal Reserve raises key interest rate amid inflation concerns - Fox Business",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - ig.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
@@ -65,7 +75,7 @@
     "US Dollar Index Above 106: Are Investors Chasing Yield or Seeking Safety? - Investing.com",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
-    "Data \"cold outside, hot inside\": US dollar index hits 21-month high, precious metals futures consolidate [SMM precious metals macro analysis] - Shanghai Metals Market"
+    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
