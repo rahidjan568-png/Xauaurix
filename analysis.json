@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:10:55.567729+00:00",
+  "updated_at": "2026-12-18T04:52:33.637620+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -10,7 +10,7 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3691.5
+      "price": 3688.39990234375
     },
     {
       "name": "Resistance",
@@ -28,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3695.60009765625,
-    "ema20": 3705.5351059177824,
-    "ema50": 3708.273766710247,
-    "rsi": 27.11578729917275,
-    "support": 3691.5,
+    "price": 3691.10009765625,
+    "ema20": 3702.559875460459,
+    "ema50": 3706.7994658735447,
+    "rsi": 9.176762541575485,
+    "support": 3688.39990234375,
     "resistance": 3731.800048828125,
-    "atr": 7.571393694196429
+    "atr": 6.971418108258929
   },
   "news_bias": "BEARISH",
   "news_score": -2,
   "market": {
     "gold": {
-      "price": 3695.6,
+      "price": 3691.4,
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 105.973,
+      "price": 105.991,
       "previous": 105.92
     },
     "us_10y_yield": {
@@ -68,12 +68,12 @@
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
-    "NFP, FOMC minutes, and CPI span the next two weeks - Kraken Blog",
+    "Gold prices surging higher as U.S. economy loses 23k jobs in July - Kitco",
     "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
     "US Dollar Index Above 106: Are Investors Chasing Yield or Seeking Safety? - Investing.com",
     "Data \"cold outside, hot inside\": US dollar index hits 21-month high, precious metals futures consolidate [SMM precious metals macro analysis] - Shanghai Metals Market",
-    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "Dollar steady as sliding yields temper safe-haven bid - CNBC"
+    "Dollar steady as sliding yields temper safe-haven bid - CNBC",
+    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
