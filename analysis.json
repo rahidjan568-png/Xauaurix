@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:21:25.346039+00:00",
+  "updated_at": "2026-12-18T21:56:09.291572+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -28,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3671.0,
-    "ema20": 3669.6769677026527,
-    "ema50": 3671.8821852303545,
-    "rsi": 47.19777608135164,
+    "price": 3674.39990234375,
+    "ema20": 3670.7467025942433,
+    "ema50": 3672.0924928826325,
+    "rsi": 50.30856522820264,
     "support": 3661.199951171875,
     "resistance": 3680.89990234375,
-    "atr": 4.978567940848214
+    "atr": 4.357160295758929
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3671.0,
+      "price": 3674.4,
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 106.42,
+      "price": 106.449,
       "previous": 105.92
     },
     "us_10y_yield": {
@@ -54,8 +54,8 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Rebounds - FXEmpire",
     "Gold 2027 outlook: can XAU/USD regain its shine? - Forex.com",
+    "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Rebounds - FXEmpire",
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
     "Gold outlook: resilient dollar caps XAU/USD upside as Fed hikes loom - www.stonex.com",
     "Gold Analysis: Is XAU/USD Losing Momentum? - Forex.com",
