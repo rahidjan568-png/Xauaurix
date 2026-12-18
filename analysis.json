@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-18T22:19:16.897713+00:00",
+  "updated_at": "2026-12-18T22:55:36.561656+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
     "Potential gold-positive news: COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
+    "Potential gold-negative news: Gold falls 1.63% to $3,673.60 as dollar index climbs 0.38% in Friday trading - CEO Economy",
     "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "levels": [
@@ -37,7 +38,7 @@
     "atr": 4.507167271205357
   },
   "news_bias": "NEUTRAL",
-  "news_score": 0,
+  "news_score": -1,
   "market": {
     "gold": {
       "price": 3675.1,
@@ -54,11 +55,11 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold 2027 outlook: can XAU/USD regain its shine? - Forex.com",
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Rebounds - FXEmpire",
+    "Gold Analysis: Is XAU/USD Losing Momentum? - Forex.com",
     "Gold forecast: XAU/USD under pressure as dollar hits 2026 high on weak global data - stonex.com",
     "Gold Price Forecast: XAU/USD sellers to retain control in the final full week of 2026 - FXStreet",
-    "Gold Analysis: Is XAU/USD Losing Momentum? - Forex.com",
+    "Gold (XAU/USD) Price Forecast: Bearish Momentum Puts Key Support at Risk - FXEmpire",
     "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027? - The Motley Fool",
     "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
     "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email - Yahoo Finance",
@@ -69,7 +70,7 @@
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
     "Newsquawk US Market Wrap - Stocks hit on more tech woes while bonds rally on weak jobs report - Newsquawk",
-    "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
+    "Gold falls 1.63% to $3,673.60 as dollar index climbs 0.38% in Friday trading - CEO Economy",
     "Gold Price Today Australia: Gold Fails to Hold US$3,700 as US Treasury Yields Approach 5% - Mitrade",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
