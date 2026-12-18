@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-18T05:27:51.552551+00:00",
+  "updated_at": "2026-12-18T06:05:03.743862+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
+    "Potential gold-negative news: Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks - Reuters",
     "Potential gold-positive news: Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
     "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
     "Potential gold-negative news: What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance"
@@ -29,23 +30,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3695.300048828125,
-    "ema20": 3702.621826063535,
-    "ema50": 3706.6923146629333,
-    "rsi": 9.629933268631433,
+    "price": 3692.0,
+    "ema20": 3700.379032048501,
+    "ema50": 3705.4105994104425,
+    "rsi": 10.290527439574845,
     "support": 3688.300048828125,
     "resistance": 3731.800048828125,
-    "atr": 6.55712890625
+    "atr": 5.949986049107143
   },
   "news_bias": "NEUTRAL",
-  "news_score": 1,
+  "news_score": 0,
   "market": {
     "gold": {
-      "price": 3695.3,
+      "price": 3691.5,
       "previous": 3689.6
     },
     "dollar_index": {
-      "price": 105.961,
+      "price": 105.906,
       "previous": 105.92
     },
     "us_10y_yield": {
@@ -60,11 +61,11 @@
     "Gold forecast: XAU/USD remains in bearish trend despite bounce - www.stonex.com",
     "Gold Price Forecast: XAU/USD Breaks Multi-Year Uptrend in Worst Week Since March - Forex.com",
     "Gold (XAU/USD) Price Forecast: Bearish Momentum Puts Key Support at Risk - FXEmpire",
-    "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates - The Motley Fool",
+    "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks - Reuters",
     "Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
+    "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates - The Motley Fool",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
     "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
-    "Federal Reserve raises key interest rate amid inflation concerns - Fox Business",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - FOREX.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - ig.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
@@ -72,9 +73,9 @@
     "Newsquawk US Market Wrap - Stocks hit on more tech woes while bonds rally on weak jobs report - Newsquawk",
     "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
     "US Dollar Index Above 106: Are Investors Chasing Yield or Seeking Safety? - Investing.com",
-    "Data \"cold outside, hot inside\": US dollar index hits 21-month high, precious metals futures consolidate [SMM precious metals macro analysis] - Shanghai Metals Market",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "Dollar steady as sliding yields temper safe-haven bid - CNBC"
+    "Dollar steady as sliding yields temper safe-haven bid - CNBC",
+    "Data \"cold outside, hot inside\": US dollar index hits 21-month high, precious metals futures consolidate [SMM precious metals macro analysis] - Shanghai Metals Market"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
