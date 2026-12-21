@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T13:03:17.971096+00:00",
+  "updated_at": "2026-12-21T14:07:41.868727+00:00",
   "bias": "BEARISH",
-  "headline": "XAURIX Gold Analysis: WAIT",
+  "headline": "XAURIX Gold Analysis: SELL",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
     "Potential gold-negative news: Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027 - Morningstar",
@@ -11,7 +11,7 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3651.10009765625
+      "price": 3641.39990234375
     },
     {
       "name": "Resistance",
@@ -23,41 +23,41 @@
     "Bearish: wait for price confirmation and check MT5."
   ],
   "signal": {
-    "signal": "WAIT",
-    "entry": null,
-    "stop_loss": null,
-    "take_profit_1": null,
-    "take_profit_2": null,
-    "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3651.800048828125,
-    "ema20": 3660.4564619015405,
-    "ema50": 3666.693077145981,
-    "rsi": 23.61647883390539,
-    "support": 3651.10009765625,
+    "signal": "SELL",
+    "entry": 3644.5,
+    "stop_loss": 3652.97501046317,
+    "take_profit_1": 3636.02498953683,
+    "take_profit_2": 3630.374982561384,
+    "reason": "EMA trend, RSI and news sentiment agree bearish.",
+    "price": 3644.5,
+    "ema20": 3657.6660956575083,
+    "ema50": 3664.650882172968,
+    "rsi": 30.905043950654544,
+    "support": 3641.39990234375,
     "resistance": 3668.699951171875,
-    "atr": 4.414271763392857
+    "atr": 5.650006975446429
   },
   "news_bias": "BEARISH",
   "news_score": -3,
   "market": {
     "gold": {
-      "price": 3651.9,
+      "price": 3644.2,
       "previous": 3638.8
     },
     "dollar_index": {
-      "price": 106.165,
+      "price": 106.102,
       "previous": 106.62
     },
     "us_10y_yield": {
-      "price": 4.979,
-      "previous": 4.859
+      "price": 5.003,
+      "previous": 4.839
     },
     "gold_chart_source": "GC=F"
   },
   "news": [
     "Gold weekly outlook: XAU/USD finally finds support but overhead resistance looms - www.stonex.com",
+    "Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak - Forex.com",
     "Gold Futures - CME Group",
-    "Gold 2027 outlook: can XAU/USD regain its shine? - Forex.com",
     "XAUUSD: Gold Hovers Below $3,700 as Christmas-Week Inflation Test Looms - TradingView",
     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
     "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? - CNBC",
@@ -68,13 +68,13 @@
     "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
-    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - ig.com",
+    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
-    "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
+    "Oil surges past $90 a barrel as 10-year Treasury yield nears 5% on Mideast fears - CEO Economy",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
     "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
-    "US dollar strength masks growing disconnect with Treasury yields - Forex.com"
+    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
