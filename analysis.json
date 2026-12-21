@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T14:56:42.959346+00:00",
+  "updated_at": "2026-12-21T15:36:27.306554+00:00",
   "bias": "BEARISH",
-  "headline": "XAURIX Gold Analysis: SELL",
+  "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
     "Potential gold-negative news: Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027 - Morningstar",
@@ -23,29 +23,29 @@
     "Bearish: wait for price confirmation and check MT5."
   ],
   "signal": {
-    "signal": "SELL",
-    "entry": 3646.699951171875,
-    "stop_loss": 3657.564226422991,
-    "take_profit_1": 3635.835675920759,
-    "take_profit_2": 3628.5928257533483,
-    "reason": "EMA trend, RSI and news sentiment agree bearish.",
-    "price": 3646.699951171875,
-    "ema20": 3653.432331402453,
-    "ema50": 3661.685108132605,
-    "rsi": 37.16624723021547,
+    "signal": "WAIT",
+    "entry": null,
+    "stop_loss": null,
+    "take_profit_1": null,
+    "take_profit_2": null,
+    "reason": "No confirmed setup. Wait for clearer conditions.",
+    "price": 3635.0,
+    "ema20": 3649.081161141346,
+    "ema50": 3659.1500328180314,
+    "rsi": 26.930150439548314,
     "support": 3629.39990234375,
     "resistance": 3666.0,
-    "atr": 7.242850167410714
+    "atr": 8.321393694196429
   },
   "news_bias": "BEARISH",
   "news_score": -3,
   "market": {
     "gold": {
-      "price": 3646.7,
+      "price": 3635.2,
       "previous": 3638.8
     },
     "dollar_index": {
-      "price": 106.109,
+      "price": 106.153,
       "previous": 106.62
     },
     "us_10y_yield": {
@@ -73,8 +73,8 @@
     "Oil surges past $90 a barrel as 10-year Treasury yield nears 5% on Mideast fears - CEO Economy",
     "Macroeconomic Weekly Outlook | December 20-26, 2026 for BINANCE:BTCUSDT by forexcitypro_leemeenal - TradingView",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "Dollar steady as sliding yields temper safe-haven bid - CNBC",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
+    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
+    "Dollar steady as sliding yields temper safe-haven bid - CNBC"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
