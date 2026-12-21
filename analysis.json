@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:15:00.254254+00:00",
+  "updated_at": "2026-12-21T19:53:04.760641+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: SELL",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -11,11 +11,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3629.39990234375
+      "price": 3630.699951171875
     },
     {
       "name": "Resistance",
-      "price": 3652.89990234375
+      "price": 3649.800048828125
     }
   ],
   "scenarios": [
@@ -24,32 +24,32 @@
   ],
   "signal": {
     "signal": "SELL",
-    "entry": 3636.300048828125,
-    "stop_loss": 3643.5857892717636,
-    "take_profit_1": 3629.0143083844864,
-    "take_profit_2": 3624.157148088728,
+    "entry": 3635.300048828125,
+    "stop_loss": 3642.810773577009,
+    "take_profit_1": 3627.789324079241,
+    "take_profit_2": 3622.7821742466517,
     "reason": "EMA trend, RSI and news sentiment agree bearish.",
-    "price": 3636.300048828125,
-    "ema20": 3641.247309584749,
-    "ema50": 3650.4754739148984,
-    "rsi": 37.844299977042006,
-    "support": 3629.39990234375,
-    "resistance": 3652.89990234375,
-    "atr": 4.857160295758929
+    "price": 3635.300048828125,
+    "ema20": 3639.9347490137734,
+    "ema50": 3649.2043400536722,
+    "rsi": 39.549345380139776,
+    "support": 3630.699951171875,
+    "resistance": 3649.800048828125,
+    "atr": 5.007149832589286
   },
   "news_bias": "BEARISH",
   "news_score": -3,
   "market": {
     "gold": {
-      "price": 3636.3,
+      "price": 3635.3,
       "previous": 3638.8
     },
     "dollar_index": {
-      "price": 106.164,
+      "price": 106.182,
       "previous": 106.62
     },
     "us_10y_yield": {
-      "price": 5.013,
+      "price": 5.01,
       "previous": 4.839
     },
     "gold_chart_source": "GC=F"
@@ -59,22 +59,22 @@
     "Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak - Forex.com",
     "Gold Futures - CME Group",
     "XAUUSD: Gold Hovers Below $3,700 as Christmas-Week Inflation Test Looms - TradingView",
-    "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
-    "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
+    "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Rebounds - FXEmpire",
     "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027 - Morningstar",
+    "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
     "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
     "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
     "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
-    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - ig.com",
+    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
     "Oil surges past $90 a barrel as 10-year Treasury yield nears 5% on Mideast fears - CEO Economy",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
     "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
-    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com"
+    "US dollar strength masks growing disconnect with Treasury yields - Forex.com"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
