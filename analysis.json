@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T01:59:55.082319+00:00",
+  "updated_at": "2026-12-21T02:47:30.848998+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -11,7 +11,7 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3664.300048828125
+      "price": 3664.800048828125
     },
     {
       "name": "Resistance",
@@ -29,23 +29,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3690.199951171875,
-    "ema20": 3686.353893575782,
-    "ema50": 3680.260567443452,
-    "rsi": 65.28760867656099,
-    "support": 3664.300048828125,
+    "price": 3668.199951171875,
+    "ema20": 3681.193035455397,
+    "ema50": 3678.660494267528,
+    "rsi": 35.40578261841212,
+    "support": 3664.800048828125,
     "resistance": 3708.0,
-    "atr": 7.121425083705357
+    "atr": 8.2357177734375
   },
   "news_bias": "BEARISH",
   "news_score": -3,
   "market": {
     "gold": {
-      "price": 3689.6,
+      "price": 3668.0,
       "previous": 3738.1
     },
     "dollar_index": {
-      "price": 106.237,
+      "price": 106.29,
       "previous": 105.72
     },
     "us_10y_yield": {
@@ -55,7 +55,7 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold weekly outlook: XAU/USD finally finds support but overhead resistance looms - StoneX",
+    "Gold weekly outlook: XAU/USD finally finds support but overhead resistance looms - www.stonex.com",
     "Gold Futures - CME Group",
     "Gold 2027 outlook: can XAU/USD regain its shine? - Forex.com",
     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
@@ -67,14 +67,14 @@
     "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
     "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
+    "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - ig.com",
     "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
-    "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
-    "US dollar strength masks growing disconnect with Treasury yields - www.stonex.com",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
+    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
+    "US dollar strength masks growing disconnect with Treasury yields - Forex.com"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
