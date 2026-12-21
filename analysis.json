@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:26:58.113464+00:00",
+  "updated_at": "2026-12-21T22:59:57.721453+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: SELL",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -45,7 +45,7 @@
       "previous": 3638.8
     },
     "dollar_index": {
-      "price": 106.147,
+      "price": 106.13,
       "previous": 106.62
     },
     "us_10y_yield": {
@@ -71,10 +71,10 @@
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
     "Copper jumps 2.15% as Treasury yields climb across the curve on Dec. 21 - CEO Economy",
+    "US dollar strength masks growing disconnect with Treasury yields - www.stonex.com",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
     "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
-    "Dollar steady as sliding yields temper safe-haven bid - CNBC",
-    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com"
+    "Dollar steady as sliding yields temper safe-haven bid - CNBC"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
