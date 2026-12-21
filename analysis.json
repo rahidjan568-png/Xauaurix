@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T14:07:41.868727+00:00",
+  "updated_at": "2026-12-21T14:56:42.959346+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: SELL",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -11,11 +11,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3641.39990234375
+      "price": 3629.39990234375
     },
     {
       "name": "Resistance",
-      "price": 3668.699951171875
+      "price": 3666.0
     }
   ],
   "scenarios": [
@@ -24,32 +24,32 @@
   ],
   "signal": {
     "signal": "SELL",
-    "entry": 3644.5,
-    "stop_loss": 3652.97501046317,
-    "take_profit_1": 3636.02498953683,
-    "take_profit_2": 3630.374982561384,
+    "entry": 3646.699951171875,
+    "stop_loss": 3657.564226422991,
+    "take_profit_1": 3635.835675920759,
+    "take_profit_2": 3628.5928257533483,
     "reason": "EMA trend, RSI and news sentiment agree bearish.",
-    "price": 3644.5,
-    "ema20": 3657.6660956575083,
-    "ema50": 3664.650882172968,
-    "rsi": 30.905043950654544,
-    "support": 3641.39990234375,
-    "resistance": 3668.699951171875,
-    "atr": 5.650006975446429
+    "price": 3646.699951171875,
+    "ema20": 3653.432331402453,
+    "ema50": 3661.685108132605,
+    "rsi": 37.16624723021547,
+    "support": 3629.39990234375,
+    "resistance": 3666.0,
+    "atr": 7.242850167410714
   },
   "news_bias": "BEARISH",
   "news_score": -3,
   "market": {
     "gold": {
-      "price": 3644.2,
+      "price": 3646.7,
       "previous": 3638.8
     },
     "dollar_index": {
-      "price": 106.102,
+      "price": 106.109,
       "previous": 106.62
     },
     "us_10y_yield": {
-      "price": 5.003,
+      "price": 5.02,
       "previous": 4.839
     },
     "gold_chart_source": "GC=F"
@@ -71,10 +71,10 @@
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
     "Oil surges past $90 a barrel as 10-year Treasury yield nears 5% on Mideast fears - CEO Economy",
+    "Macroeconomic Weekly Outlook | December 20-26, 2026 for BINANCE:BTCUSDT by forexcitypro_leemeenal - TradingView",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
     "Dollar steady as sliding yields temper safe-haven bid - CNBC",
-    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com"
+    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
