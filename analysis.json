@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:28:24.572552+00:00",
+  "updated_at": "2026-12-21T23:57:53.015883+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -15,7 +15,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3644.199951171875
+      "price": 3646.39990234375
     }
   ],
   "scenarios": [
@@ -29,19 +29,19 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3643.699951171875,
-    "ema20": 3638.213185529324,
-    "ema50": 3644.7233501326973,
-    "rsi": 60.27373208701904,
+    "price": 3640.800048828125,
+    "ema20": 3638.249937066798,
+    "ema50": 3644.216220958824,
+    "rsi": 61.165056214396884,
     "support": 3628.800048828125,
-    "resistance": 3644.199951171875,
-    "atr": 4.064261300223214
+    "resistance": 3646.39990234375,
+    "atr": 4.121407645089286
   },
   "news_bias": "BEARISH",
   "news_score": -3,
   "market": {
     "gold": {
-      "price": 3643.4,
+      "price": 3640.6,
       "previous": 3638.8
     },
     "dollar_index": {
@@ -59,7 +59,7 @@
     "Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak - Forex.com",
     "Gold Futures - CME Group",
     "Gold Price Forecast — XAU/USD ($3,640) $3,780 Upside Target on 5% Yields and $2.4B ETF Exit - TradingNEWS",
-    "XAUUSD: Gold Hovers Below $3,700 as Christmas-Week Inflation Test Looms - TradingView",
+    "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Rebounds - FXEmpire",
     "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027 - Morningstar",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
