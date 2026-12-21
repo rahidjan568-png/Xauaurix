@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:25:50.380741+00:00",
+  "updated_at": "2026-12-21T12:05:49.991972+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: SELL",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -15,7 +15,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3674.5
+      "price": 3671.800048828125
     }
   ],
   "scenarios": [
@@ -24,24 +24,24 @@
   ],
   "signal": {
     "signal": "SELL",
-    "entry": 3662.199951171875,
-    "stop_loss": 3668.907052176339,
-    "take_profit_1": 3655.492850167411,
-    "take_profit_2": 3651.0214494977677,
+    "entry": 3658.0,
+    "stop_loss": 3664.4070957728795,
+    "take_profit_1": 3651.5929042271205,
+    "take_profit_2": 3647.321507045201,
     "reason": "EMA trend, RSI and news sentiment agree bearish.",
-    "price": 3662.199951171875,
-    "ema20": 3665.3180900143184,
-    "ema50": 3669.9273123372377,
-    "rsi": 44.702059030388284,
+    "price": 3658.0,
+    "ema20": 3663.801309872145,
+    "ema50": 3668.9207076607813,
+    "rsi": 48.042537663556274,
     "support": 3657.5,
-    "resistance": 3674.5,
-    "atr": 4.471400669642857
+    "resistance": 3671.800048828125,
+    "atr": 4.271397181919643
   },
   "news_bias": "BEARISH",
   "news_score": -3,
   "market": {
     "gold": {
-      "price": 3662.2,
+      "price": 3658.1,
       "previous": 3638.8
     },
     "dollar_index": {
@@ -72,8 +72,8 @@
     "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
     "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "Dollar steady as sliding yields temper safe-haven bid - CNBC",
     "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
+    "Dollar steady as sliding yields temper safe-haven bid - CNBC",
     "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
