@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-22T11:27:42.428954+00:00",
+  "updated_at": "2026-12-22T12:05:26.597326+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: SELL",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
+    "Potential gold-negative news: Federal Reserve: Rate hikes expected in January and March - TD Securities - FXStreet",
     "Potential gold-negative news: What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
-    "Potential gold-negative news: Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
     "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "levels": [
@@ -24,28 +24,28 @@
   ],
   "signal": {
     "signal": "SELL",
-    "entry": 3607.39990234375,
-    "stop_loss": 3615.864240373884,
-    "take_profit_1": 3598.935564313616,
-    "take_profit_2": 3593.2926722935267,
+    "entry": 3605.89990234375,
+    "stop_loss": 3614.5677751813614,
+    "take_profit_1": 3597.2320295061386,
+    "take_profit_2": 3591.453447614397,
     "reason": "EMA trend, RSI and news sentiment agree bearish.",
-    "price": 3607.39990234375,
-    "ema20": 3609.8182251953413,
-    "ema50": 3618.7352985635753,
-    "rsi": 46.4479634990728,
+    "price": 3605.89990234375,
+    "ema20": 3608.6217253202126,
+    "ema50": 3617.5206155448627,
+    "rsi": 42.58771814377089,
     "support": 3598.10009765625,
     "resistance": 3620.800048828125,
-    "atr": 5.642892020089286
+    "atr": 5.778581891741071
   },
   "news_bias": "BEARISH",
   "news_score": -3,
   "market": {
     "gold": {
-      "price": 3607.4,
+      "price": 3605.9,
       "previous": 3734.6
     },
     "dollar_index": {
-      "price": 106.171,
+      "price": 106.159,
       "previous": 106.05
     },
     "us_10y_yield": {
@@ -56,14 +56,14 @@
   },
   "news": [
     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
+    "XAU/USD Live Price & Chart, Trade Gold CFDs - ThinkMarkets",
     "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
     "Gold Futures - CME Group",
     "Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak - Forex.com",
-    "XAU/USD Live Price & Chart, Trade Gold CFDs - ThinkMarkets",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
+    "Federal Reserve: Rate hikes expected in January and March - TD Securities - FXStreet",
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
     "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
-    "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
     "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
     "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
