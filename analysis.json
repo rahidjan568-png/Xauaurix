@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:20:23.261222+00:00",
+  "updated_at": "2026-12-22T20:08:01.065031+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -14,7 +14,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3638.39990234375
+      "price": 3633.199951171875
     }
   ],
   "scenarios": [
@@ -28,39 +28,39 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3611.300048828125,
-    "ema20": 3609.7646820816512,
-    "ema50": 3612.1904208723845,
-    "rsi": 38.560364521878846,
+    "price": 3612.10009765625,
+    "ema20": 3610.3171119669078,
+    "ema50": 3612.1487791565874,
+    "rsi": 50.0,
     "support": 3602.10009765625,
-    "resistance": 3638.39990234375,
-    "atr": 4.971452985491071
+    "resistance": 3633.199951171875,
+    "atr": 4.342878069196429
   },
   "news_bias": "BEARISH",
   "news_score": -2,
   "market": {
     "gold": {
-      "price": 3611.3,
+      "price": 3612.1,
       "previous": 3734.6
     },
     "dollar_index": {
-      "price": 106.113,
+      "price": 106.096,
       "previous": 106.05
     },
     "us_10y_yield": {
-      "price": 5.005,
+      "price": 5.016,
       "previous": 4.895
     },
     "gold_chart_source": "GC=F"
   },
   "news": [
     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
+    "XAU/USD Live Price & Chart, Trade Gold CFDs - ThinkMarkets",
     "Gold Futures - CME Group",
     "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
-    "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
-    "Gold Analysis: Is XAU/USD Losing Momentum? - www.stonex.com",
+    "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - www.stonex.com",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
-    "How US Interest Rates Affect Emerging Markets And The Gulf - Forbes Middle East",
+    "Trump urges Federal Reserve to lower interest rates to boost economy - Fox Business",
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
     "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
     "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
@@ -70,8 +70,8 @@
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
     "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine",
-    "Copper jumps 2.15% as Treasury yields climb across the curve on Dec. 21 - CEO Economy",
     "Asia FX: Firm US Dollar limits regional currency gains - MUFG - FXStreet",
+    "Copper jumps 2.15% as Treasury yields climb across the curve on Dec. 21 - CEO Economy",
     "Why Is the US Dollar Index Holding Near 100.4 Despite Rising Treasury Yields Ahead of Wednesday's Inflation Data? - kalkine.ca",
     "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
