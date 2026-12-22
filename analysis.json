@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T08:40:20.120311+00:00",
+  "updated_at": "2026-12-22T09:26:30.383598+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: SELL",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -15,7 +15,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3629.300048828125
+      "price": 3628.5
     }
   ],
   "scenarios": [
@@ -24,28 +24,28 @@
   ],
   "signal": {
     "signal": "SELL",
-    "entry": 3613.199951171875,
-    "stop_loss": 3623.250008719308,
-    "take_profit_1": 3603.149893624442,
-    "take_profit_2": 3596.4498552594864,
+    "entry": 3613.300048828125,
+    "stop_loss": 3623.2537144252233,
+    "take_profit_1": 3603.3463832310267,
+    "take_profit_2": 3596.710606166295,
     "reason": "EMA trend, RSI and news sentiment agree bearish.",
-    "price": 3613.199951171875,
-    "ema20": 3616.73358974672,
-    "ema50": 3625.516273287411,
-    "rsi": 41.66656978433994,
+    "price": 3613.300048828125,
+    "ema20": 3615.930600473088,
+    "ema50": 3624.179244781837,
+    "rsi": 41.991396894849764,
     "support": 3605.10009765625,
-    "resistance": 3629.300048828125,
-    "atr": 6.700038364955357
+    "resistance": 3628.5,
+    "atr": 6.635777064732143
   },
   "news_bias": "BEARISH",
   "news_score": -3,
   "market": {
     "gold": {
-      "price": 3613.2,
+      "price": 3613.5,
       "previous": 3734.6
     },
     "dollar_index": {
-      "price": 106.105,
+      "price": 106.026,
       "previous": 106.05
     },
     "us_10y_yield": {
@@ -64,17 +64,17 @@
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
     "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
     "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
-    "Why the US central bank has raised interest rates despite Trump's call for cuts - BBC",
+    "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
     "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
     "Copper jumps 2.15% as Treasury yields climb across the curve on Dec. 21 - CEO Economy",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com",
-    "Dollar steady as sliding yields temper safe-haven bid - CNBC"
+    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
+    "US dollar strength masks growing disconnect with Treasury yields - Forex.com",
+    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
