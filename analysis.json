@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:31:24.452341+00:00",
+  "updated_at": "2026-12-22T03:26:56.934055+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -29,23 +29,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3634.199951171875,
-    "ema20": 3633.894159001846,
-    "ema50": 3639.996243969252,
-    "rsi": 43.98334574298348,
+    "price": 3636.5,
+    "ema20": 3633.7710371312032,
+    "ema50": 3638.9890075837416,
+    "rsi": 45.873262074685684,
     "support": 3620.300048828125,
     "resistance": 3646.39990234375,
-    "atr": 7.064278738839286
+    "atr": 7.2642822265625
   },
   "news_bias": "BEARISH",
   "news_score": -3,
   "market": {
     "gold": {
-      "price": 3634.2,
+      "price": 3637.1,
       "previous": 3638.8
     },
     "dollar_index": {
-      "price": 106.253,
+      "price": 106.271,
       "previous": 106.62
     },
     "us_10y_yield": {
@@ -68,13 +68,13 @@
     "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
-    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
+    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - ig.com",
     "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
     "Copper jumps 2.15% as Treasury yields climb across the curve on Dec. 21 - CEO Economy",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
     "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
-    "Dollar steady as sliding yields temper safe-haven bid - CNBC",
-    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com"
+    "US dollar strength masks growing disconnect with Treasury yields - Forex.com",
+    "Dollar steady as sliding yields temper safe-haven bid - CNBC"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
