@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:57:53.015883+00:00",
+  "updated_at": "2026-12-22T00:35:10.025495+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -29,19 +29,19 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3640.800048828125,
-    "ema20": 3638.249937066798,
-    "ema50": 3644.216220958824,
-    "rsi": 61.165056214396884,
+    "price": 3639.5,
+    "ema20": 3638.544116800144,
+    "ema50": 3643.887775553322,
+    "rsi": 64.33349609375,
     "support": 3628.800048828125,
     "resistance": 3646.39990234375,
-    "atr": 4.121407645089286
+    "atr": 4.5142822265625
   },
   "news_bias": "BEARISH",
   "news_score": -3,
   "market": {
     "gold": {
-      "price": 3640.6,
+      "price": 3639.5,
       "previous": 3638.8
     },
     "dollar_index": {
@@ -68,13 +68,13 @@
     "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
-    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
+    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - ig.com",
     "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
     "Copper jumps 2.15% as Treasury yields climb across the curve on Dec. 21 - CEO Economy",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
     "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
-    "Dollar steady as sliding yields temper safe-haven bid - CNBC",
-    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com"
+    "US dollar strength masks growing disconnect with Treasury yields - Forex.com",
+    "Dollar steady as sliding yields temper safe-haven bid - CNBC"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
