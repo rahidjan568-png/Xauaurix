@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:18:47.988085+00:00",
+  "updated_at": "2026-12-22T19:20:23.261222+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -10,7 +10,7 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3591.0
+      "price": 3602.10009765625
     },
     {
       "name": "Resistance",
@@ -28,37 +28,37 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3603.699951171875,
-    "ema20": 3609.2977599465107,
-    "ema50": 3612.429155187043,
-    "rsi": 28.09726745850415,
-    "support": 3591.0,
+    "price": 3611.300048828125,
+    "ema20": 3609.7646820816512,
+    "ema50": 3612.1904208723845,
+    "rsi": 38.560364521878846,
+    "support": 3602.10009765625,
     "resistance": 3638.39990234375,
-    "atr": 6.5999755859375
+    "atr": 4.971452985491071
   },
   "news_bias": "BEARISH",
   "news_score": -2,
   "market": {
     "gold": {
-      "price": 3603.7,
+      "price": 3611.3,
       "previous": 3734.6
     },
     "dollar_index": {
-      "price": 106.131,
+      "price": 106.113,
       "previous": 106.05
     },
     "us_10y_yield": {
-      "price": 5.007,
+      "price": 5.005,
       "previous": 4.895
     },
     "gold_chart_source": "GC=F"
   },
   "news": [
     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
-    "XAU/USD Live Price & Chart, Trade Gold CFDs - ThinkMarkets",
     "Gold Futures - CME Group",
     "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
-    "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - www.stonex.com",
+    "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
+    "Gold Analysis: Is XAU/USD Losing Momentum? - www.stonex.com",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
     "How US Interest Rates Affect Emerging Markets And The Gulf - Forbes Middle East",
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
