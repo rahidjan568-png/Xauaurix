@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:26:16.507628+00:00",
+  "updated_at": "2026-12-22T16:13:24.492254+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -29,52 +29,52 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3624.800048828125,
-    "ema20": 3611.956043085429,
-    "ema50": 3614.4046571542317,
-    "rsi": 64.64168235316487,
+    "price": 3618.5,
+    "ema20": 3613.838335308756,
+    "ema50": 3614.9541067701844,
+    "rsi": 77.2972212080289,
     "support": 3583.89990234375,
     "resistance": 3638.39990234375,
-    "atr": 9.749982561383929
+    "atr": 9.8642578125
   },
   "news_bias": "BEARISH",
   "news_score": -3,
   "market": {
     "gold": {
-      "price": 3624.8,
+      "price": 3618.5,
       "previous": 3734.6
     },
     "dollar_index": {
-      "price": 106.04,
+      "price": 106.139,
       "previous": 106.05
     },
     "us_10y_yield": {
-      "price": 5.007,
+      "price": 5.016,
       "previous": 4.895
     },
     "gold_chart_source": "GC=F"
   },
   "news": [
     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
+    "XAU/USD Live Price & Chart, Trade Gold CFDs - ThinkMarkets",
+    "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
     "Gold Futures - CME Group",
     "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
-    "Gold Analysis: Is XAU/USD Losing Momentum? - www.stonex.com",
-    "Gold 2027 outlook: can XAU/USD regain its shine? - Forex.com",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
     "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
     "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
     "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
-    "How to Read US Payrolls, CPI and GDP - Longbridge",
-    "Payrolls vs CPI and How Two Data Releases Steer the U.S. Dollar - StoneX",
-    "Australian Dollar Outlook: RBA, Fed and US CPI Raise the Stakes for AUD/USD - Forex.com",
-    "Gold eases as strong US jobs data boosts Fed rate-hike bets - Reuters",
+    "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex.com",
+    "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
+    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
+    "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
     "Copper jumps 2.15% as Treasury yields climb across the curve on Dec. 21 - CEO Economy",
     "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine",
     "Asia FX: Firm US Dollar limits regional currency gains - MUFG - FXStreet",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
-    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo"
+    "US dollar strength masks growing disconnect with Treasury yields - www.stonex.com",
+    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
