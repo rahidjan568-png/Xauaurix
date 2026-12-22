@@ -1,10 +1,9 @@
 {
-  "updated_at": "2026-12-22T05:57:07.962882+00:00",
+  "updated_at": "2026-12-22T06:42:29.709513+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: SELL",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
-    "Potential gold-negative news: What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
     "Potential gold-negative news: Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
     "Potential gold-negative news: Here's how the Federal Reserve's latest rate hike could affect you - PBS",
     "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
@@ -25,28 +24,28 @@
   ],
   "signal": {
     "signal": "SELL",
-    "entry": 3621.60009765625,
-    "stop_loss": 3632.4965471540177,
-    "take_profit_1": 3610.7036481584823,
-    "take_profit_2": 3603.4393484933034,
+    "entry": 3616.10009765625,
+    "stop_loss": 3627.0286690848216,
+    "take_profit_1": 3605.1715262276784,
+    "take_profit_2": 3597.885811941964,
     "reason": "EMA trend, RSI and news sentiment agree bearish.",
-    "price": 3621.60009765625,
-    "ema20": 3628.0544743041805,
-    "ema50": 3635.1881093929155,
-    "rsi": 39.014302687581775,
+    "price": 3616.10009765625,
+    "ema20": 3625.126561568665,
+    "ema50": 3633.1196256942776,
+    "rsi": 33.14390611561687,
     "support": 3611.199951171875,
     "resistance": 3644.199951171875,
-    "atr": 7.264299665178571
+    "atr": 7.285714285714286
   },
   "news_bias": "BEARISH",
-  "news_score": -4,
+  "news_score": -3,
   "market": {
     "gold": {
-      "price": 3621.5,
+      "price": 3616.1,
       "previous": 3734.6
     },
     "dollar_index": {
-      "price": 106.234,
+      "price": 106.281,
       "previous": 106.05
     },
     "us_10y_yield": {
@@ -62,10 +61,10 @@
     "Gold Price Forecast — XAU/USD ($3,640) $3,780 Upside Target on 5% Yields and $2.4B ETF Exit - TradingNEWS",
     "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Rebounds - FXEmpire",
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
-    "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
-    "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
     "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
+    "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
     "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
+    "Trump fumes after failed pressure campaign on Fed interest rates - NBC News",
     "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
