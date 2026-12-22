@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:08:01.065031+00:00",
+  "updated_at": "2026-12-22T20:49:42.388294+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -14,7 +14,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3633.199951171875
+      "price": 3622.300048828125
     }
   ],
   "scenarios": [
@@ -28,37 +28,37 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3612.10009765625,
-    "ema20": 3610.3171119669078,
-    "ema50": 3612.1487791565874,
-    "rsi": 50.0,
+    "price": 3613.10009765625,
+    "ema20": 3610.343583773859,
+    "ema50": 3611.9134839408284,
+    "rsi": 66.13974905742012,
     "support": 3602.10009765625,
-    "resistance": 3633.199951171875,
-    "atr": 4.342878069196429
+    "resistance": 3622.300048828125,
+    "atr": 4.149989536830357
   },
   "news_bias": "BEARISH",
   "news_score": -2,
   "market": {
     "gold": {
-      "price": 3612.1,
+      "price": 3612.9,
       "previous": 3734.6
     },
     "dollar_index": {
-      "price": 106.096,
+      "price": 106.123,
       "previous": 106.05
     },
     "us_10y_yield": {
-      "price": 5.016,
+      "price": 5.011,
       "previous": 4.895
     },
     "gold_chart_source": "GC=F"
   },
   "news": [
     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
-    "XAU/USD Live Price & Chart, Trade Gold CFDs - ThinkMarkets",
     "Gold Futures - CME Group",
     "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
-    "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - www.stonex.com",
+    "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
+    "Gold Analysis: Is XAU/USD Losing Momentum? - www.stonex.com",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
     "Trump urges Federal Reserve to lower interest rates to boost economy - Fox Business",
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
