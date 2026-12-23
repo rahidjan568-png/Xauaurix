@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T20:46:26.699193+00:00",
+  "updated_at": "2026-12-23T21:25:06.959985+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -10,11 +10,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3589.199951171875
+      "price": 3599.699951171875
     },
     {
       "name": "Resistance",
-      "price": 3636.89990234375
+      "price": 3640.800048828125
     }
   ],
   "scenarios": [
@@ -28,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3636.800048828125,
-    "ema20": 3621.641119169113,
-    "ema50": 3615.9164307016763,
-    "rsi": 76.43695498137379,
-    "support": 3589.199951171875,
-    "resistance": 3636.89990234375,
-    "atr": 4.450003487723214
+    "price": 3638.0,
+    "ema20": 3624.105308705396,
+    "ema50": 3617.3692036614207,
+    "rsi": 70.15880889453818,
+    "support": 3599.699951171875,
+    "resistance": 3640.800048828125,
+    "atr": 4.378592354910714
   },
   "news_bias": "BEARISH",
   "news_score": -2,
   "market": {
     "gold": {
-      "price": 3636.8,
+      "price": 3638.0,
       "previous": 3677.9
     },
     "dollar_index": {
-      "price": 106.321,
+      "price": 106.337,
       "previous": 106.29
     },
     "us_10y_yield": {
@@ -66,14 +66,14 @@
     "Trump pressed Federal Reserve to cut interest rates in email to Board of Governors, sources say - ABC News - Breaking News, Latest News and Videos",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
+    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
-    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "United States Dollar Index receives support from inflation fears, Fed hike bets - FXStreet",
     "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
     "Dollar and Treasury Yields Double Whammy: Gold Falls for Third Straight Session, Nearing $3,600 Level - BigGo Finance",
-    "US dollar strength masks growing disconnect with Treasury yields - www.stonex.com",
-    "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine"
+    "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine",
+    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
