@@ -1,13 +1,16 @@
 {
-  "updated_at": "2026-12-23T22:31:26.192491+00:00",
-  "bias": "NEUTRAL",
+  "updated_at": "2026-12-23T23:17:32.877522+00:00",
+  "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
-  "drivers": [],
+  "drivers": [
+    "Potential gold-negative news: What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
+    "Potential gold-negative news: Dollar and Treasury Yields Double Whammy: Gold Falls for Third Straight Session, Nearing $3,600 Level - BigGo Finance"
+  ],
   "levels": [
     {
       "name": "Support",
-      "price": 3613.0
+      "price": 3615.39990234375
     },
     {
       "name": "Resistance",
@@ -25,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3641.39990234375,
-    "ema20": 3628.466957157725,
-    "ema50": 3620.0291438235727,
-    "rsi": 91.96783998431219,
-    "support": 3613.0,
+    "price": 3639.60009765625,
+    "ema20": 3629.337691299237,
+    "ema50": 3620.713742853211,
+    "rsi": 84.15112765330188,
+    "support": 3615.39990234375,
     "resistance": 3642.199951171875,
-    "atr": 4.007167271205357
+    "atr": 4.257167271205357
   },
-  "news_bias": "NEUTRAL",
-  "news_score": 0,
+  "news_bias": "BEARISH",
+  "news_score": -2,
   "market": {
     "gold": {
-      "price": 3641.4,
+      "price": 3639.6,
       "previous": 3677.9
     },
     "dollar_index": {
-      "price": 106.336,
+      "price": 106.352,
       "previous": 106.29
     },
     "us_10y_yield": {
@@ -54,13 +57,23 @@
     "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
     "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 23, 2026 - Mitrade",
     "Gold forecast: XAU/USD undermined by US dollar strength - Forex.com",
-    "XAU/USD Live Price & Chart, Trade Gold CFDs - ThinkMarkets",
     "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
-    "EU-US tariffs: tensions, trade deal and what could change - European Parliament",
-    "The U.S.-China Trade Relationship: What’s Behind the Competition? - Council on Foreign Relations",
-    "US-China relations: What to expect from the Trump-Xi summit - World Economic Forum",
-    "As U.S.-Canada tensions escalate, Republicans could face political consequences - The Washington Post",
-    "Trump’s Tariffs, Global Trade and Europe’s Strategic Choice - Intereconomics | Review of European Economic Policy"
+    "Gold Analysis: Is XAU/USD Losing Momentum? - www.stonex.com",
+    "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
+    "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
+    "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
+    "Federal Reserve gets set for a bumpy 2027 - mpamag.com",
+    "Trump pressed Federal Reserve to cut interest rates in email to Board of Governors, sources say - ABC News - Breaking News, Latest News and Videos",
+    "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
+    "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
+    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
+    "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
+    "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
+    "United States Dollar Index receives support from inflation fears, Fed hike bets - FXStreet",
+    "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
+    "Dollar and Treasury Yields Double Whammy: Gold Falls for Third Straight Session, Nearing $3,600 Level - BigGo Finance",
+    "US dollar strength masks growing disconnect with Treasury yields - www.stonex.com",
+    "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
