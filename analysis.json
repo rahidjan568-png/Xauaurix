@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:28:46.114677+00:00",
+  "updated_at": "2026-12-23T11:11:57.714398+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -28,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3622.39990234375,
-    "ema20": 3618.159841684158,
-    "ema50": 3615.422366831843,
-    "rsi": 68.57838660578386,
+    "price": 3622.199951171875,
+    "ema20": 3618.907832464253,
+    "ema50": 3616.022789491201,
+    "rsi": 46.48310051590649,
     "support": 3602.39990234375,
     "resistance": 3628.60009765625,
-    "atr": 5.607160295758929
+    "atr": 5.1357421875
   },
   "news_bias": "BEARISH",
   "news_score": -2,
   "market": {
     "gold": {
-      "price": 3622.4,
+      "price": 3622.1,
       "previous": 3677.9
     },
     "dollar_index": {
-      "price": 106.249,
+      "price": 106.259,
       "previous": 106.29
     },
     "us_10y_yield": {
@@ -56,9 +56,9 @@
   "news": [
     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
     "XAU/USD Live Price & Chart, Trade Gold CFDs - ThinkMarkets",
-    "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - Forex.com",
+    "Gold Price Today Australia: XAU/USD Battles US$3,600 as Two Major Risks Threaten Further Losses - Mitrade",
+    "Gold 2027 outlook: can XAU/USD regain its shine? - Forex.com",
     "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
-    "Gold Price Forecast — XAU/USD ($3,640) $3,780 Upside Target on 5% Yields and $2.4B ETF Exit - TradingNEWS",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
     "Trump urges Federal Reserve to lower interest rates to boost economy - Fox Business",
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
