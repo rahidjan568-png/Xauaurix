@@ -1,10 +1,9 @@
 {
-  "updated_at": "2026-12-23T16:55:11.649910+00:00",
+  "updated_at": "2026-12-23T17:31:50.290096+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
-    "Potential gold-negative news: What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
     "Potential gold-negative news: Dollar and Treasury Yields Double Whammy: Gold Falls for Third Straight Session, Nearing $3,600 Level - BigGo Finance",
     "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
@@ -29,27 +28,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3602.699951171875,
-    "ema20": 3601.9079743370808,
-    "ema50": 3607.637466680259,
-    "rsi": 41.66662145519453,
+    "price": 3613.800048828125,
+    "ema20": 3605.163718358452,
+    "ema50": 3608.4182192855246,
+    "rsi": 60.66765173822609,
     "support": 3581.60009765625,
     "resistance": 3622.39990234375,
-    "atr": 10.264247349330358
+    "atr": 7.799961635044643
   },
   "news_bias": "BEARISH",
-  "news_score": -3,
+  "news_score": -2,
   "market": {
     "gold": {
-      "price": 3602.1,
+      "price": 3613.8,
       "previous": 3677.9
     },
     "dollar_index": {
-      "price": 106.382,
+      "price": 106.39,
       "previous": 106.29
     },
     "us_10y_yield": {
-      "price": 5.038,
+      "price": 5.028,
       "previous": 4.971
     },
     "gold_chart_source": "GC=F"
@@ -60,11 +59,6 @@
     "Gold Futures - CME Group",
     "Gold forecast: XAU/USD undermined by US dollar strength - Forex.com",
     "XAU/USD Live Price & Chart, Trade Gold CFDs - ThinkMarkets",
-    "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
-    "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
-    "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
-    "Federal Reserve gets set for a bumpy 2027 - mpamag.com",
-    "Trump pressed Federal Reserve to cut interest rates in email to Board of Governors, sources say - ABC News - Breaking News, Latest News and Videos",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
