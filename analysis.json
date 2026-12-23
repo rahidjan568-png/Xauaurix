@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:25:06.959985+00:00",
+  "updated_at": "2026-12-23T21:59:26.629657+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -10,7 +10,7 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3599.699951171875
+      "price": 3613.0
     },
     {
       "name": "Resistance",
@@ -28,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3638.0,
-    "ema20": 3624.105308705396,
-    "ema50": 3617.3692036614207,
-    "rsi": 70.15880889453818,
-    "support": 3599.699951171875,
+    "price": 3638.89990234375,
+    "ema20": 3627.9789837131398,
+    "ema50": 3619.8218426203093,
+    "rsi": 86.508167180143,
+    "support": 3613.0,
     "resistance": 3640.800048828125,
-    "atr": 4.378592354910714
+    "atr": 3.8500279017857144
   },
   "news_bias": "BEARISH",
   "news_score": -2,
   "market": {
     "gold": {
-      "price": 3638.0,
+      "price": 3638.9,
       "previous": 3677.9
     },
     "dollar_index": {
-      "price": 106.337,
+      "price": 106.338,
       "previous": 106.29
     },
     "us_10y_yield": {
@@ -72,8 +72,8 @@
     "United States Dollar Index receives support from inflation fears, Fed hike bets - FXStreet",
     "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
     "Dollar and Treasury Yields Double Whammy: Gold Falls for Third Straight Session, Nearing $3,600 Level - BigGo Finance",
-    "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine",
-    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo"
+    "US dollar strength masks growing disconnect with Treasury yields - www.stonex.com",
+    "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
