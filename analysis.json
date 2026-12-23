@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:58:25.052719+00:00",
+  "updated_at": "2026-12-23T09:40:38.304815+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -10,11 +10,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3596.89990234375
+      "price": 3597.0
     },
     {
       "name": "Resistance",
-      "price": 3625.5
+      "price": 3628.60009765625
     }
   ],
   "scenarios": [
@@ -28,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3621.5,
-    "ema20": 3615.544046743205,
-    "ema50": 3613.81261932444,
-    "rsi": 71.5009877371501,
-    "support": 3596.89990234375,
-    "resistance": 3625.5,
-    "atr": 6.042864118303571
+    "price": 3618.89990234375,
+    "ema20": 3616.693031134123,
+    "ema50": 3614.524216691905,
+    "rsi": 69.23071572650761,
+    "support": 3597.0,
+    "resistance": 3628.60009765625,
+    "atr": 5.871442522321429
   },
   "news_bias": "BEARISH",
   "news_score": -2,
   "market": {
     "gold": {
-      "price": 3621.4,
+      "price": 3618.7,
       "previous": 3677.9
     },
     "dollar_index": {
-      "price": 106.299,
+      "price": 106.258,
       "previous": 106.29
     },
     "us_10y_yield": {
@@ -55,7 +55,7 @@
   },
   "news": [
     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
-    "Gold Futures - CME Group",
+    "XAU/USD Live Price & Chart, Trade Gold CFDs - ThinkMarkets",
     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - Forex.com",
     "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
     "Gold Price Forecast — XAU/USD ($3,640) $3,780 Upside Target on 5% Yields and $2.4B ETF Exit - TradingNEWS",
@@ -72,8 +72,8 @@
     "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
     "United States Dollar Index receives support from inflation fears, Fed hike bets - FXStreet",
     "Dollar and Treasury Yields Double Whammy: Gold Falls for Third Straight Session, Nearing $3,600 Level - BigGo Finance",
-    "US stocks jump with tech; US yields, dollar also rise - Reuters",
-    "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine"
+    "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine",
+    "Why Is the US Dollar Index Holding Near 100.4 Despite Rising Treasury Yields Ahead of Wednesday's Inflation Data? - kalkine.ca"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
