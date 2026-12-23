@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-23T01:13:52.485865+00:00",
-  "bias": "NEUTRAL",
+  "updated_at": "2026-12-23T02:09:46.149307+00:00",
+  "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
-    "Potential gold-negative news: What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance"
+    "Potential gold-negative news: What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
+    "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "levels": [
     {
@@ -27,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3623.10009765625,
-    "ema20": 3617.2572680761155,
-    "ema50": 3615.047485486524,
-    "rsi": 61.11134658585174,
+    "price": 3613.199951171875,
+    "ema20": 3614.601360137888,
+    "ema50": 3614.036639403147,
+    "rsi": 49.30747173077963,
     "support": 3605.0,
     "resistance": 3624.5,
-    "atr": 4.107160295758929
+    "atr": 5.442888532366071
   },
-  "news_bias": "NEUTRAL",
-  "news_score": -1,
+  "news_bias": "BEARISH",
+  "news_score": -2,
   "market": {
     "gold": {
-      "price": 3623.1,
+      "price": 3613.2,
       "previous": 3734.6
     },
     "dollar_index": {
-      "price": 106.14,
+      "price": 106.17,
       "previous": 106.05
     },
     "us_10y_yield": {
@@ -55,9 +56,9 @@
   "news": [
     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
     "Gold Futures - CME Group",
+    "XAU/USD Live Price & Chart, Trade Gold CFDs - ThinkMarkets",
     "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
-    "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
-    "Gold Analysis: Is XAU/USD Losing Momentum? - www.stonex.com",
+    "Gold 2027 outlook: can XAU/USD regain its shine? - Forex.com",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
     "Trump urges Federal Reserve to lower interest rates to boost economy - Fox Business",
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
@@ -72,7 +73,7 @@
     "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine",
     "Asia FX: Firm US Dollar limits regional currency gains - MUFG - FXStreet",
     "Why Is the US Dollar Index Holding Near 100.4 Despite Rising Treasury Yields Ahead of Wednesday's Inflation Data? - kalkine.ca",
-    "US dollar strength masks growing disconnect with Treasury yields - www.stonex.com"
+    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
