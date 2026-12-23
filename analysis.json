@@ -1,16 +1,17 @@
 {
-  "updated_at": "2026-12-23T11:11:57.714398+00:00",
+  "updated_at": "2026-12-23T11:48:32.448524+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
-    "Potential gold-negative news: What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
+    "Potential gold-negative news: Here's how the Federal Reserve's latest rate hike could affect you - PBS",
+    "Potential gold-negative news: Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
     "Potential gold-negative news: Dollar and Treasury Yields Double Whammy: Gold Falls for Third Straight Session, Nearing $3,600 Level - BigGo Finance"
   ],
   "levels": [
     {
       "name": "Support",
-      "price": 3602.39990234375
+      "price": 3607.0
     },
     {
       "name": "Resistance",
@@ -28,23 +29,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3622.199951171875,
-    "ema20": 3618.907832464253,
-    "ema50": 3616.022789491201,
-    "rsi": 46.48310051590649,
-    "support": 3602.39990234375,
+    "price": 3619.10009765625,
+    "ema20": 3618.780769309611,
+    "ema50": 3616.1858724210697,
+    "rsi": 48.484848484848484,
+    "support": 3607.0,
     "resistance": 3628.60009765625,
-    "atr": 5.1357421875
+    "atr": 4.94287109375
   },
   "news_bias": "BEARISH",
-  "news_score": -2,
+  "news_score": -3,
   "market": {
     "gold": {
-      "price": 3622.1,
+      "price": 3619.0,
       "previous": 3677.9
     },
     "dollar_index": {
-      "price": 106.259,
+      "price": 106.314,
       "previous": 106.29
     },
     "us_10y_yield": {
@@ -59,11 +60,11 @@
     "Gold Price Today Australia: XAU/USD Battles US$3,600 as Two Major Risks Threaten Further Losses - Mitrade",
     "Gold 2027 outlook: can XAU/USD regain its shine? - Forex.com",
     "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
+    "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
-    "Trump urges Federal Reserve to lower interest rates to boost economy - Fox Business",
-    "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
-    "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
-    "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
+    "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
+    "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
+    "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
