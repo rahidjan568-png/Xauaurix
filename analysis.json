@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:13:51.034534+00:00",
+  "updated_at": "2026-12-23T08:58:25.052719+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -28,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3620.89990234375,
-    "ema20": 3613.382629159016,
-    "ema50": 3612.812698773061,
-    "rsi": 73.61941136823185,
+    "price": 3621.5,
+    "ema20": 3615.544046743205,
+    "ema50": 3613.81261932444,
+    "rsi": 71.5009877371501,
     "support": 3596.89990234375,
     "resistance": 3625.5,
-    "atr": 6.585728236607143
+    "atr": 6.042864118303571
   },
   "news_bias": "BEARISH",
   "news_score": -2,
   "market": {
     "gold": {
-      "price": 3620.5,
+      "price": 3621.4,
       "previous": 3677.9
     },
     "dollar_index": {
-      "price": 106.324,
+      "price": 106.299,
       "previous": 106.29
     },
     "us_10y_yield": {
@@ -56,19 +56,19 @@
   "news": [
     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
     "Gold Futures - CME Group",
-    "XAU/USD Live Price & Chart, Trade Gold CFDs - ThinkMarkets",
-    "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
+    "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - Forex.com",
     "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
+    "Gold Price Forecast — XAU/USD ($3,640) $3,780 Upside Target on 5% Yields and $2.4B ETF Exit - TradingNEWS",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
     "Trump urges Federal Reserve to lower interest rates to boost economy - Fox Business",
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
     "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
     "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
-    "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
-    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - ig.com",
+    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
+    "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
     "United States Dollar Index receives support from inflation fears, Fed hike bets - FXStreet",
     "Dollar and Treasury Yields Double Whammy: Gold Falls for Third Straight Session, Nearing $3,600 Level - BigGo Finance",
