@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T00:13:49.026337+00:00",
+  "updated_at": "2026-12-23T01:13:52.485865+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -9,11 +9,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3604.699951171875
+      "price": 3605.0
     },
     {
       "name": "Resistance",
-      "price": 3622.60009765625
+      "price": 3624.5
     }
   ],
   "scenarios": [
@@ -27,23 +27,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3620.5,
-    "ema20": 3615.9078317290523,
-    "ema50": 3614.243940084837,
-    "rsi": 65.06385176374847,
-    "support": 3604.699951171875,
-    "resistance": 3622.60009765625,
-    "atr": 3.842860630580357
+    "price": 3623.10009765625,
+    "ema20": 3617.2572680761155,
+    "ema50": 3615.047485486524,
+    "rsi": 61.11134658585174,
+    "support": 3605.0,
+    "resistance": 3624.5,
+    "atr": 4.107160295758929
   },
   "news_bias": "NEUTRAL",
   "news_score": -1,
   "market": {
     "gold": {
-      "price": 3620.5,
+      "price": 3623.1,
       "previous": 3734.6
     },
     "dollar_index": {
-      "price": 106.16,
+      "price": 106.14,
       "previous": 106.05
     },
     "us_10y_yield": {
@@ -54,9 +54,9 @@
   },
   "news": [
     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
-    "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
     "Gold Futures - CME Group",
     "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
+    "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
     "Gold Analysis: Is XAU/USD Losing Momentum? - www.stonex.com",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
     "Trump urges Federal Reserve to lower interest rates to boost economy - Fox Business",
@@ -72,7 +72,7 @@
     "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine",
     "Asia FX: Firm US Dollar limits regional currency gains - MUFG - FXStreet",
     "Why Is the US Dollar Index Holding Near 100.4 Despite Rising Treasury Yields Ahead of Wednesday's Inflation Data? - kalkine.ca",
-    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo"
+    "US dollar strength masks growing disconnect with Treasury yields - www.stonex.com"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
