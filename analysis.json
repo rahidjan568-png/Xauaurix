@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T02:54:25.924192+00:00",
+  "updated_at": "2026-12-23T03:35:28.750013+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -28,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3623.0,
-    "ema20": 3617.2223021053123,
-    "ema50": 3615.2670579544174,
-    "rsi": 52.20599235248005,
+    "price": 3617.199951171875,
+    "ema20": 3617.148724762934,
+    "ema50": 3615.458747618939,
+    "rsi": 47.89458129344795,
     "support": 3607.89990234375,
     "resistance": 3626.800048828125,
-    "atr": 6.228620256696429
+    "atr": 6.364327566964286
   },
   "news_bias": "BEARISH",
   "news_score": -2,
   "market": {
     "gold": {
-      "price": 3622.8,
+      "price": 3617.1,
       "previous": 3734.6
     },
     "dollar_index": {
-      "price": 106.201,
+      "price": 106.223,
       "previous": 106.05
     },
     "us_10y_yield": {
@@ -56,8 +56,8 @@
   "news": [
     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
     "XAU/USD Live Price & Chart, Trade Gold CFDs - ThinkMarkets",
-    "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
     "Gold 2027 outlook: can XAU/USD regain its shine? - Forex.com",
+    "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
     "Gold Analysis: Is XAU/USD Losing Momentum? - www.stonex.com",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
     "Trump urges Federal Reserve to lower interest rates to boost economy - Fox Business",
