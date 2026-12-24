@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:55:27.803863+00:00",
+  "updated_at": "2026-12-24T00:26:12.229264+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -10,7 +10,7 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3616.800048828125
+      "price": 3619.39990234375
     },
     {
       "name": "Resistance",
@@ -28,19 +28,19 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3638.199951171875,
-    "ema20": 3631.9175151995287,
-    "ema50": 3622.8191478451195,
-    "rsi": 78.26075418623782,
-    "support": 3616.800048828125,
+    "price": 3632.5,
+    "ema20": 3631.2282466082543,
+    "ema50": 3623.1994663372134,
+    "rsi": 57.19315378289474,
+    "support": 3619.39990234375,
     "resistance": 3644.300048828125,
-    "atr": 4.5142822265625
+    "atr": 4.728567940848214
   },
   "news_bias": "BEARISH",
   "news_score": -2,
   "market": {
     "gold": {
-      "price": 3638.2,
+      "price": 3632.5,
       "previous": 3677.9
     },
     "dollar_index": {
