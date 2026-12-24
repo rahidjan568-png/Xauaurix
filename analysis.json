@@ -1,12 +1,10 @@
 {
-  "updated_at": "2026-12-24T10:58:54.986224+00:00",
+  "updated_at": "2026-12-24T11:38:09.699622+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
-    "Potential gold-negative news: Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-    "Potential gold-negative news: Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
-    "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+    "Potential gold-negative news: Here's how the Federal Reserve's latest rate hike could affect you - PBS",
     "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "levels": [
@@ -31,9 +29,9 @@
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
     "price": 3657.5,
-    "ema20": 3644.2672628897913,
-    "ema50": 3633.7567566180187,
-    "rsi": 81.37097154822128,
+    "ema20": 3644.2830293694815,
+    "ema50": 3633.7661331394265,
+    "rsi": 81.28372732653274,
     "support": 3621.39990234375,
     "resistance": 3658.10009765625,
     "atr": 6.692905970982143
@@ -42,11 +40,11 @@
   "news_score": -2,
   "market": {
     "gold": {
-      "price": 3664.2,
+      "price": 3661.3,
       "previous": 3677.9
     },
     "dollar_index": {
-      "price": 106.248,
+      "price": 106.277,
       "previous": 106.29
     },
     "us_10y_yield": {
@@ -61,11 +59,11 @@
     "XAU/USD Live Price & Chart, Trade Gold CFDs - ThinkMarkets",
     "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 23, 2026 - Mitrade",
     "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
-    "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-    "Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
+    "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
+    "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
     "Federal Reserve gets set for a bumpy 2027 - mpamag.com",
-    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+    "Trump pressed Federal Reserve to cut interest rates in email to Board of Governors, sources say - ABC News - Breaking News, Latest News and Videos",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
@@ -73,9 +71,9 @@
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
     "United States Dollar Index receives support from inflation fears, Fed hike bets - FXStreet",
-    "US dollar strength masks growing disconnect with Treasury yields - www.stonex.com",
     "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
+    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
+    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
