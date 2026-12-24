@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:51:57.226337+00:00",
+  "updated_at": "2026-12-24T19:32:08.522762+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -50,7 +50,7 @@
       "previous": 106.16
     },
     "us_10y_yield": {
-      "price": 5.028,
+      "price": 5.03,
       "previous": 4.979
     },
     "gold_chart_source": "GC=F"
