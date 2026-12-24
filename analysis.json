@@ -1,14 +1,11 @@
 {
-  "updated_at": "2026-12-24T07:37:59.991122+00:00",
+  "updated_at": "2026-12-24T08:34:39.856598+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
-    "Potential gold-negative news: Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-    "Potential gold-negative news: Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
-    "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
-    "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
-    "Potential gold-negative news: Dollar and Treasury Yields Double Whammy: Gold Falls for Third Straight Session, Nearing $3,600 Level - BigGo Finance"
+    "Potential gold-negative news: Here's how the Federal Reserve's latest rate hike could affect you - PBS",
+    "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "levels": [
     {
@@ -32,22 +29,22 @@
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
     "price": 3657.5,
-    "ema20": 3644.2672628897913,
-    "ema50": 3633.7567566180187,
-    "rsi": 81.37097154822128,
+    "ema20": 3644.2830293694815,
+    "ema50": 3633.7661331394265,
+    "rsi": 81.28372732653274,
     "support": 3621.39990234375,
     "resistance": 3658.10009765625,
     "atr": 6.692905970982143
   },
   "news_bias": "BEARISH",
-  "news_score": -3,
+  "news_score": -2,
   "market": {
     "gold": {
-      "price": 3667.5,
+      "price": 3668.4,
       "previous": 3677.9
     },
     "dollar_index": {
-      "price": 106.25,
+      "price": 106.294,
       "previous": 106.29
     },
     "us_10y_yield": {
@@ -58,15 +55,15 @@
   },
   "news": [
     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
+    "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - Forex.com",
     "XAU/USD Live Price & Chart, Trade Gold CFDs - ThinkMarkets",
     "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 23, 2026 - Mitrade",
-    "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - Forex.com",
-    "Gold 2027 outlook: can XAU/USD regain its shine? - stonex.com",
-    "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-    "Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
+    "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
+    "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
+    "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
     "Federal Reserve gets set for a bumpy 2027 - mpamag.com",
-    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+    "Trump pressed Federal Reserve to cut interest rates in email to Board of Governors, sources say - ABC News - Breaking News, Latest News and Videos",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
@@ -75,8 +72,8 @@
     "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
     "United States Dollar Index receives support from inflation fears, Fed hike bets - FXStreet",
     "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
-    "Dollar and Treasury Yields Double Whammy: Gold Falls for Third Straight Session, Nearing $3,600 Level - BigGo Finance"
+    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
+    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
