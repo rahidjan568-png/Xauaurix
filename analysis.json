@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-24T17:21:40.386803+00:00",
+  "updated_at": "2026-12-24T18:00:47.092198+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
     "Potential gold-negative news: Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
+    "Potential gold-negative news: PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
     "Potential gold-negative news: Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-    "Potential gold-negative news: Here's how the Federal Reserve's latest rate hike could affect you - PBS",
     "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "levels": [
     {
       "name": "Support",
-      "price": 3640.699951171875
+      "price": 3640.199951171875
     },
     {
       "name": "Resistance",
@@ -30,27 +30,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3647.0,
-    "ema20": 3647.9264932367373,
-    "ema50": 3639.9936944735805,
-    "rsi": 43.21192253746003,
-    "support": 3640.699951171875,
+    "price": 3644.800048828125,
+    "ema20": 3647.749038794763,
+    "ema50": 3640.541828687322,
+    "rsi": 39.53874679741138,
+    "support": 3640.199951171875,
     "resistance": 3663.39990234375,
-    "atr": 6.299996512276786
+    "atr": 6.864275251116071
   },
   "news_bias": "BEARISH",
   "news_score": -4,
   "market": {
     "gold": {
-      "price": 3647.0,
+      "price": 3643.2,
       "previous": 3635.9
     },
     "dollar_index": {
-      "price": 106.064,
+      "price": 106.061,
       "previous": 106.16
     },
     "us_10y_yield": {
-      "price": 5.032,
+      "price": 5.03,
       "previous": 4.979
     },
     "gold_chart_source": "GC=F"
@@ -62,10 +62,10 @@
     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - Forex.com",
     "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
     "Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
+    "PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
+    "Trump blasts Federal Reserve in bizarre late-night Truth Social rant - The Independent",
     "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
-    "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
-    "Trump pressed Federal Reserve to cut interest rates in email to Board of Governors, sources say - ABC News - Breaking News, Latest News and Videos",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
