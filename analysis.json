@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:27:25.710392+00:00",
+  "updated_at": "2026-12-24T10:14:21.501164+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -7,7 +7,7 @@
     "Potential gold-negative news: Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
     "Potential gold-negative news: Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
     "Potential gold-positive news: Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
-    "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
+    "Potential gold-negative news: Gold falls toward $3,600, silver loses nearly 2% as Treasury yields breach 5%, Wall Street extends rally – Kitco PM Report - Kitco",
     "Potential gold-negative news: Dollar and Treasury Yields Double Whammy: Gold Falls for Third Straight Session, Nearing $3,600 Level - BigGo Finance"
   ],
   "levels": [
@@ -43,11 +43,11 @@
   "news_score": -3,
   "market": {
     "gold": {
-      "price": 3675.6,
+      "price": 3670.7,
       "previous": 3677.9
     },
     "dollar_index": {
-      "price": 106.333,
+      "price": 106.288,
       "previous": 106.29
     },
     "us_10y_yield": {
@@ -72,10 +72,10 @@
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
+    "Gold falls toward $3,600, silver loses nearly 2% as Treasury yields breach 5%, Wall Street extends rally – Kitco PM Report - Kitco",
     "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
     "United States Dollar Index receives support from inflation fears, Fed hike bets - FXStreet",
-    "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
+    "U.S. Treasury Yields Steady - WSJ",
     "Dollar and Treasury Yields Double Whammy: Gold Falls for Third Straight Session, Nearing $3,600 Level - BigGo Finance"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
