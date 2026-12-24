@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-24T12:21:26.753624+00:00",
+  "updated_at": "2026-12-24T13:28:44.501825+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
+    "Potential gold-negative news: Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
     "Potential gold-negative news: Here's how the Federal Reserve's latest rate hike could affect you - PBS",
     "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
@@ -37,14 +38,14 @@
     "atr": 6.692905970982143
   },
   "news_bias": "BEARISH",
-  "news_score": -2,
+  "news_score": -3,
   "market": {
     "gold": {
-      "price": 3655.6,
+      "price": 3657.3,
       "previous": 3677.9
     },
     "dollar_index": {
-      "price": 106.248,
+      "price": 106.187,
       "previous": 106.29
     },
     "us_10y_yield": {
@@ -59,11 +60,11 @@
     "XAU/USD Live Price & Chart, Trade Gold CFDs - ThinkMarkets",
     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - Forex.com",
     "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
-    "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
+    "Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
     "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
-    "Federal Reserve gets set for a bumpy 2027 - mpamag.com",
-    "Trump pressed Federal Reserve to cut interest rates in email to Board of Governors, sources say - ABC News - Breaking News, Latest News and Videos",
+    "‘Bigger Problem Than China’: Trump Slams US Federal Reserve Over ‘Ridiculous’ Interest Rates - News18",
+    "Will the Fed 'Shock People' With a 50-Basis-Point Hike at Its December 2026 Meeting? | Chase - Chase Bank",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
@@ -71,9 +72,9 @@
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
     "United States Dollar Index receives support from inflation fears, Fed hike bets - FXStreet",
+    "US dollar strength masks growing disconnect with Treasury yields - www.stonex.com",
     "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
-    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo"
+    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
