@@ -1,14 +1,13 @@
 {
-  "updated_at": "2026-12-25T09:24:18.461125+00:00",
+  "updated_at": "2026-12-25T10:09:26.283085+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
-    "Potential gold-negative news: Why a Rare January Fed Rate Hike Seems Likely - Barron's",
+    "Potential gold-negative news: PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
     "Potential gold-negative news: Traders bet on further Fed rate hikes in 2027 - Yahoo Finance",
     "Potential gold-negative news: Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
     "Potential gold-negative news: Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market. - The Motley Fool",
-    "Potential gold-negative news: PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
     "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "levels": [
@@ -41,7 +40,7 @@
     "atr": 6.5428466796875
   },
   "news_bias": "BEARISH",
-  "news_score": -6,
+  "news_score": -5,
   "market": {
     "gold": {
       "price": 3646.7,
@@ -58,26 +57,26 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Why a Rare January Fed Rate Hike Seems Likely - Barron's",
+    "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
+    "Gold forecast: XAU/USD steadies as the dollar loses some momentum - Forex.com",
+    "XAU/USD Live Price & Chart, Trade Gold CFDs - ThinkMarkets",
+    "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 23, 2026 - Mitrade",
+    "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
+    "PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
     "Traders bet on further Fed rate hikes in 2027 - Yahoo Finance",
     "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
     "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market. - The Motley Fool",
-    "PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
+    "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
-    "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
+    "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
-    "US Dollar Gains Over 8% in 2026: Can the Rally Continue in 2027? - CryptoRank",
     "Brent crude drops 2.68% as copper jumps 1.89% in Thursday's cross-asset trading - CEO Economy",
     "US Dollar Gains Over 8% in 2026: Can the Rally Continue in 2027? - Coinpaper",
     "United States Dollar Index receives support from inflation fears, Fed hike bets - FXStreet",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
-    "As U.S.-Canada tensions escalate, Republicans could face political consequences - The Washington Post",
-    "Global Trade Faces New Tariff Pressures as Latin America Expands Export Opportunities - AgroLatam",
-    "How Trump's tariffs work to redistribute wealth up the food chain - CBC",
-    "U.S. companies have received $71 billion in tariff refunds but now must combat Iran war inflation - Fortune",
-    "Greenland, Tariffs, NATO and Now Soccer. Trump Creates a New Clash With Europe. - The New York Times"
+    "US dollar strength masks growing disconnect with Treasury yields - www.stonex.com",
+    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
