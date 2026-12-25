@@ -1,12 +1,11 @@
 {
-  "updated_at": "2026-12-25T20:23:29.236600+00:00",
+  "updated_at": "2026-12-25T20:59:27.540041+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
     "Potential gold-negative news: Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
-    "Potential gold-negative news: Here's how the Federal Reserve's latest rate hike could affect you - PBS",
-    "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
+    "Potential gold-negative news: Here's how the Federal Reserve's latest rate hike could affect you - PBS"
   ],
   "levels": [
     {
@@ -30,15 +29,15 @@
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
     "price": 3647.60009765625,
-    "ema20": 3647.7348539244285,
-    "ema50": 3640.818623548849,
-    "rsi": 51.93798082837325,
+    "ema20": 3647.743755889453,
+    "ema50": 3640.826997207657,
+    "rsi": 52.031034547892936,
     "support": 3640.199951171875,
     "resistance": 3663.39990234375,
     "atr": 6.5428466796875
   },
   "news_bias": "BEARISH",
-  "news_score": -3,
+  "news_score": -2,
   "market": {
     "gold": {
       "price": 3646.7,
@@ -62,19 +61,19 @@
     "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
     "Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
     "Federal Reserve Year-End Review: Major Changes in the \"Warsh Era\" Loom; Will 2027 Interest Rates Become Harder to Predict? - 富途牛牛",
-    "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
+    "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
     "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
-    "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
+    "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "US Dollar Gains Over 8% in 2026: Can the Rally Continue in 2027? - CryptoRank",
     "Brent crude drops 2.68% as copper jumps 1.89% in Thursday's cross-asset trading - CEO Economy",
     "United States Dollar Index receives support from inflation fears, Fed hike bets - FXStreet",
-    "US Dollar Gains Over 8% in 2026: Can the Rally Continue in 2027? - Coinpaper",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
+    "US dollar strength masks growing disconnect with Treasury yields - www.stonex.com",
+    "US Dollar Gains Over 8% in 2026: Can the Rally Continue in 2027? - Coinpaper"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
