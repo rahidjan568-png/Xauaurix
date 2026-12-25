@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:09:26.283085+00:00",
+  "updated_at": "2026-12-25T10:48:39.505339+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -32,9 +32,9 @@
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
     "price": 3647.60009765625,
-    "ema20": 3647.743755889453,
-    "ema50": 3640.826997207657,
-    "rsi": 52.031034547892936,
+    "ema20": 3647.7348539244285,
+    "ema50": 3640.818623548849,
+    "rsi": 51.93798082837325,
     "support": 3640.199951171875,
     "resistance": 3663.39990234375,
     "atr": 6.5428466796875
@@ -68,15 +68,15 @@
     "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market. - The Motley Fool",
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
-    "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex.com",
+    "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "Brent crude drops 2.68% as copper jumps 1.89% in Thursday's cross-asset trading - CEO Economy",
     "US Dollar Gains Over 8% in 2026: Can the Rally Continue in 2027? - Coinpaper",
     "United States Dollar Index receives support from inflation fears, Fed hike bets - FXStreet",
-    "US dollar strength masks growing disconnect with Treasury yields - www.stonex.com",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
+    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
+    "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
