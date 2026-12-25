@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24T23:42:26.343194+00:00",
+  "updated_at": "2026-12-25T00:13:55.030125+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
     "Potential gold-negative news: Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-    "Potential gold-negative news: Here's how the Federal Reserve's latest rate hike could affect you - PBS",
+    "Potential gold-negative news: What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
     "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "levels": [
@@ -30,9 +30,9 @@
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
     "price": 3647.60009765625,
-    "ema20": 3647.7348539244285,
-    "ema50": 3640.818623548849,
-    "rsi": 51.93798082837325,
+    "ema20": 3647.743755889453,
+    "ema50": 3640.826997207657,
+    "rsi": 52.031034547892936,
     "support": 3640.199951171875,
     "resistance": 3663.39990234375,
     "atr": 6.5428466796875
@@ -63,7 +63,7 @@
     "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
     "Trump blasts Federal Reserve in bizarre late-night Truth Social rant - The Independent",
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
-    "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
+    "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
     "Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
@@ -73,8 +73,8 @@
     "Brent crude drops 2.68% as copper jumps 1.89% in Thursday's cross-asset trading - CEO Economy",
     "US Dollar Gains Over 8% in 2026: Can the Rally Continue in 2027? - Coinpaper",
     "United States Dollar Index receives support from inflation fears, Fed hike bets - FXStreet",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
-    "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine"
+    "US dollar strength masks growing disconnect with Treasury yields - www.stonex.com",
+    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
