@@ -1,14 +1,13 @@
 {
-  "updated_at": "2026-12-25T16:29:14.111743+00:00",
+  "updated_at": "2026-12-25T17:07:13.553481+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
     "Potential gold-negative news: Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
     "Potential gold-negative news: PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
-    "Potential gold-negative news: Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market. - The Motley Fool",
     "Potential gold-negative news: Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-    "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
+    "Potential gold-negative news: Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market. - The Motley Fool"
   ],
   "levels": [
     {
@@ -32,15 +31,15 @@
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
     "price": 3647.60009765625,
-    "ema20": 3647.743755889453,
-    "ema50": 3640.826997207657,
-    "rsi": 52.031034547892936,
+    "ema20": 3647.7348539244285,
+    "ema50": 3640.818623548849,
+    "rsi": 51.93798082837325,
     "support": 3640.199951171875,
     "resistance": 3663.39990234375,
     "atr": 6.5428466796875
   },
   "news_bias": "BEARISH",
-  "news_score": -5,
+  "news_score": -4,
   "market": {
     "gold": {
       "price": 3646.7,
@@ -64,19 +63,19 @@
     "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 23, 2026 - Mitrade",
     "Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
     "PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
-    "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market. - The Motley Fool",
     "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
+    "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market. - The Motley Fool",
     "Trump pressed Federal Reserve to cut interest rates in email to Board of Governors, sources say - ABC News - Breaking News, Latest News and Videos",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
-    "US Dollar Price Forecast: Jobs Data Weaken DXY – Will CPI Lift EUR/USD and GBP/USD? - Yahoo Finance",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
+    "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
+    "US Dollar Gains Over 8% in 2026: Can the Rally Continue in 2027? - CryptoRank",
     "Brent crude drops 2.68% as copper jumps 1.89% in Thursday's cross-asset trading - CEO Economy",
     "US Dollar Gains Over 8% in 2026: Can the Rally Continue in 2027? - Coinpaper",
     "United States Dollar Index receives support from inflation fears, Fed hike bets - FXStreet",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
-    "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine"
+    "US dollar strength masks growing disconnect with Treasury yields - www.stonex.com"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
