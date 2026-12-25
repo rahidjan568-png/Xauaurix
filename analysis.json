@@ -1,11 +1,12 @@
 {
-  "updated_at": "2026-12-25T02:54:36.745916+00:00",
+  "updated_at": "2026-12-25T03:36:51.885351+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
+    "Potential gold-negative news: PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
+    "Potential gold-negative news: Traders bet on further Fed rate hikes in 2027 - Yahoo Finance",
     "Potential gold-negative news: Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-    "Potential gold-negative news: Here's how the Federal Reserve's latest rate hike could affect you - PBS",
     "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "levels": [
@@ -38,7 +39,7 @@
     "atr": 6.5428466796875
   },
   "news_bias": "BEARISH",
-  "news_score": -3,
+  "news_score": -4,
   "market": {
     "gold": {
       "price": 3646.7,
@@ -60,11 +61,11 @@
     "XAU/USD Live Price & Chart, Trade Gold CFDs - ThinkMarkets",
     "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 23, 2026 - Mitrade",
     "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
-    "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
+    "PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
+    "Traders bet on further Fed rate hikes in 2027 - Yahoo Finance",
     "Trump blasts Federal Reserve in bizarre late-night Truth Social rant - The Independent",
+    "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
-    "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
-    "Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
@@ -73,8 +74,8 @@
     "Brent crude drops 2.68% as copper jumps 1.89% in Thursday's cross-asset trading - CEO Economy",
     "US Dollar Gains Over 8% in 2026: Can the Rally Continue in 2027? - Coinpaper",
     "United States Dollar Index receives support from inflation fears, Fed hike bets - FXStreet",
-    "US dollar strength masks growing disconnect with Treasury yields - www.stonex.com",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
+    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
+    "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
