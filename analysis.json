@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:13:55.030125+00:00",
+  "updated_at": "2026-12-25T01:13:38.595471+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -30,9 +30,9 @@
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
     "price": 3647.60009765625,
-    "ema20": 3647.743755889453,
-    "ema50": 3640.826997207657,
-    "rsi": 52.031034547892936,
+    "ema20": 3647.7348539244285,
+    "ema50": 3640.818623548849,
+    "rsi": 51.93798082837325,
     "support": 3640.199951171875,
     "resistance": 3663.39990234375,
     "atr": 6.5428466796875
@@ -56,10 +56,10 @@
   },
   "news": [
     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
-    "Gold Futures - CME Group",
     "Gold forecast: XAU/USD steadies as the dollar loses some momentum - Forex.com",
     "XAU/USD Live Price & Chart, Trade Gold CFDs - ThinkMarkets",
     "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 23, 2026 - Mitrade",
+    "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
     "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
     "Trump blasts Federal Reserve in bizarre late-night Truth Social rant - The Independent",
     "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests - CNBC",
