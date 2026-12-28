@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:18:29.880833+00:00",
+  "updated_at": "2026-12-28T20:03:38.804509+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -9,7 +9,7 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3595.300048828125
+      "price": 3596.0
     },
     {
       "name": "Resistance",
@@ -27,27 +27,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3602.699951171875,
-    "ema20": 3603.1572713474957,
-    "ema50": 3607.8936134620853,
-    "rsi": 36.92954464873626,
-    "support": 3595.300048828125,
+    "price": 3603.60009765625,
+    "ema20": 3602.9630612699157,
+    "ema50": 3607.264754512414,
+    "rsi": 59.13471131612616,
+    "support": 3596.0,
     "resistance": 3611.5,
-    "atr": 4.678519112723214
+    "atr": 4.228533063616071
   },
   "news_bias": "NEUTRAL",
   "news_score": -1,
   "market": {
     "gold": {
-      "price": 3602.7,
+      "price": 3603.6,
       "previous": 3607.3
     },
     "dollar_index": {
-      "price": 106.431,
+      "price": 106.406,
       "previous": 106.11
     },
     "us_10y_yield": {
-      "price": 5.034,
+      "price": 5.032,
       "previous": 5.01
     },
     "gold_chart_source": "GC=F"
@@ -59,20 +59,20 @@
     "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
     "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart - Kitco",
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
+    "Trump says Fed a bigger enemy to US than China, Russia - The Hill",
     "Trump Calls Federal Reserve America’s ‘Most Dangerous Enemy’ - Newsweek",
     "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia - Al Jazeera",
     "Trump and Federal Reserve set for confrontation in 2027 - The Hill",
-    "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
-    "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "NFP, FOMC minutes, and CPI span the next two weeks - Kraken Blog",
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
-    "Rupee falls 9 paise to 93.10 against US dollar in early trade - The Economic Times",
+    "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex Factory",
+    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
     "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
-    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
-    "Markets Reverse as Gold and Silver Recover All Losses, U.S. 2-Year Treasury Yields and Dollar Erase Gains - TradingView",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
+    "Rupee falls 9 paise to 93.10 against US dollar in early trade - The Economic Times",
+    "US dollar strength masks growing disconnect with Treasury yields - Forex.com",
+    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
