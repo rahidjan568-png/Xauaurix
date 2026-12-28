@@ -1,15 +1,13 @@
 {
-  "updated_at": "2026-12-28T12:27:20.487348+00:00",
+  "updated_at": "2026-12-28T13:36:46.906213+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
-  "drivers": [
-    "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
-  ],
+  "drivers": [],
   "levels": [
     {
       "name": "Support",
-      "price": 3600.0
+      "price": 3598.0
     },
     {
       "name": "Resistance",
@@ -27,42 +25,42 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3605.199951171875,
-    "ema20": 3611.465370013791,
-    "ema50": 3617.4534115427577,
-    "rsi": 32.530663869089054,
-    "support": 3600.0,
+    "price": 3601.699951171875,
+    "ema20": 3608.6942783992035,
+    "ema50": 3615.3514230281353,
+    "rsi": 31.409925348607914,
+    "support": 3598.0,
     "resistance": 3618.300048828125,
-    "atr": 4.3857421875
+    "atr": 5.621442522321429
   },
   "news_bias": "NEUTRAL",
-  "news_score": -1,
+  "news_score": 0,
   "market": {
     "gold": {
-      "price": 3605.2,
+      "price": 3601.5,
       "previous": 3607.3
     },
     "dollar_index": {
-      "price": 106.456,
+      "price": 106.338,
       "previous": 106.11
     },
     "us_10y_yield": {
       "price": 5.028,
-      "previous": 4.979
+      "previous": 5.01
     },
     "gold_chart_source": "GC=F"
   },
   "news": [
     "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
+    "Gold Futures - CME Group",
     "Gold Price Forecast: XAU/USD begins year-end trading on a bearish note - FXStreet",
     "Gold (XAUUSD) & Silver Price Forecast: Fed Minutes Loom, Can Gold Hold $3,595? - FXEmpire",
-    "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart - Kitco",
-    "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
-    "Trump Calls Federal Reserve America’s ‘Most Dangerous Enemy’ - Newsweek",
+    "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
     "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia - Al Jazeera",
-    "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
-    "Trump: Fed is the 'biggest' enemy of the US, ahead of China and Russia - Euronews.com",
+    "Trump and Federal Reserve set for confrontation in 2027 - The Hill",
+    "Trump Calls Federal Reserve America’s ‘Most Dangerous Enemy’ - Newsweek",
+    "Trump calls the Federal Reserve America's 'most dangerous enemy' as he demands lower rates - Quartz",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
@@ -70,9 +68,9 @@
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "Rupee falls 9 paise to 93.10 against US dollar in early trade - The Economic Times",
     "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
-    "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
-    "US dollar strength masks growing disconnect with Treasury yields - Forex.com",
-    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com"
+    "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo",
+    "Markets Reverse as Gold and Silver Recover All Losses, U.S. 2-Year Treasury Yields and Dollar Erase Gains - TradingView",
+    "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures? - Kalkine"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
