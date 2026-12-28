@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:12:40.378047+00:00",
+  "updated_at": "2026-12-28T16:58:34.481527+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3614.10009765625
+      "price": 3613.800048828125
     }
   ],
   "scenarios": [
@@ -27,47 +27,47 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3609.5,
-    "ema20": 3607.0777439970802,
-    "ema50": 3612.0001388566834,
-    "rsi": 49.83770287141074,
+    "price": 3602.699951171875,
+    "ema20": 3605.078991920598,
+    "ema50": 3610.519379435489,
+    "rsi": 49.0909171616019,
     "support": 3594.10009765625,
-    "resistance": 3614.10009765625,
-    "atr": 7.599993024553571
+    "resistance": 3613.800048828125,
+    "atr": 6.999965122767857
   },
   "news_bias": "NEUTRAL",
   "news_score": -1,
   "market": {
     "gold": {
-      "price": 3609.5,
+      "price": 3603.0,
       "previous": 3607.3
     },
     "dollar_index": {
-      "price": 106.388,
+      "price": 106.42,
       "previous": 106.11
     },
     "us_10y_yield": {
-      "price": 5.019,
+      "price": 5.03,
       "previous": 5.01
     },
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
+    "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
     "Gold Futures - CME Group",
     "Gold Price Forecast: XAU/USD begins year-end trading on a bearish note - FXStreet",
+    "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
     "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
-    "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart - Kitco",
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
     "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia - Al Jazeera",
-    "Trump and Federal Reserve set for confrontation in 2027 - The Hill",
     "Trump Calls Federal Reserve America’s ‘Most Dangerous Enemy’ - Newsweek",
-    "Trump calls the Federal Reserve America's 'most dangerous enemy' as he demands lower rates - Quartz",
+    "Trump and Federal Reserve set for confrontation in 2027 - The Hill",
+    "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
-    "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "NFP, FOMC minutes, and CPI span the next two weeks - Kraken Blog",
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
+    "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex Factory",
     "Rupee falls 9 paise to 93.10 against US dollar in early trade - The Economic Times",
     "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
     "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
