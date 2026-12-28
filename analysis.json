@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:38:08.421045+00:00",
+  "updated_at": "2026-12-28T12:27:20.487348+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3622.300048828125
+      "price": 3618.300048828125
     }
   ],
   "scenarios": [
@@ -27,23 +27,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3612.300048828125,
-    "ema20": 3614.1155099542675,
-    "ema50": 3619.436424716391,
-    "rsi": 51.25438619518897,
+    "price": 3605.199951171875,
+    "ema20": 3611.465370013791,
+    "ema50": 3617.4534115427577,
+    "rsi": 32.530663869089054,
     "support": 3600.0,
-    "resistance": 3622.300048828125,
-    "atr": 4.6785888671875
+    "resistance": 3618.300048828125,
+    "atr": 4.3857421875
   },
   "news_bias": "NEUTRAL",
   "news_score": -1,
   "market": {
     "gold": {
-      "price": 3611.8,
+      "price": 3605.2,
       "previous": 3607.3
     },
     "dollar_index": {
-      "price": 106.404,
+      "price": 106.456,
       "previous": 106.11
     },
     "us_10y_yield": {
@@ -56,13 +56,13 @@
     "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
     "Gold Price Forecast: XAU/USD begins year-end trading on a bearish note - FXStreet",
     "Gold (XAUUSD) & Silver Price Forecast: Fed Minutes Loom, Can Gold Hold $3,595? - FXEmpire",
-    "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
     "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart - Kitco",
+    "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
+    "Trump Calls Federal Reserve America’s ‘Most Dangerous Enemy’ - Newsweek",
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
     "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia - Al Jazeera",
-    "Trump and Federal Reserve set for confrontation in 2027 - The Hill",
-    "Trump Calls Federal Reserve America’s ‘Most Dangerous Enemy’ - Newsweek",
-    "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
+    "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
+    "Trump: Fed is the 'biggest' enemy of the US, ahead of China and Russia - Euronews.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
