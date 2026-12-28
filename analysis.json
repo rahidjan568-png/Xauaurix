@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T03:17:39.353762+00:00",
+  "updated_at": "2026-12-28T04:28:46.683521+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -9,11 +9,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3605.39990234375
+      "price": 3597.5
     },
     {
       "name": "Resistance",
-      "price": 3659.89990234375
+      "price": 3657.199951171875
     }
   ],
   "scenarios": [
@@ -27,23 +27,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3608.0,
-    "ema20": 3628.692652281657,
-    "ema50": 3634.556799548316,
-    "rsi": 32.675669654952344,
-    "support": 3605.39990234375,
-    "resistance": 3659.89990234375,
-    "atr": 9.700003487723214
+    "price": 3603.199951171875,
+    "ema20": 3618.351192314274,
+    "ema50": 3628.6963338840583,
+    "rsi": 9.968400883848133,
+    "support": 3597.5,
+    "resistance": 3657.199951171875,
+    "atr": 7.928553989955357
   },
   "news_bias": "NEUTRAL",
   "news_score": -1,
   "market": {
     "gold": {
-      "price": 3608.5,
+      "price": 3603.2,
       "previous": 3635.9
     },
     "dollar_index": {
-      "price": 106.271,
+      "price": 106.355,
       "previous": 106.16
     },
     "us_10y_yield": {
@@ -53,26 +53,26 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
+    "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
     "Gold Futures - CME Group",
+    "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
     "Gold forecast: XAU/USD steadies as the dollar loses some momentum - Forex.com",
     "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 23, 2026 - Mitrade",
-    "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
     "Trump calls Federal Reserve the US’ ‘biggest and most dangerous enemy’ - US Muslims",
-    "Trump calls Federal Reserve the US’ ‘biggest and most dangerous enemy’ - Anadolu Ajansı",
-    "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-    "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
+    "Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
+    "Will the Fed ‘shock people’ at its December 2026 meeting? Fed’s Waller thinks a half-point hike may be needed - Chase Bank",
+    "Trump pressed Federal Reserve to cut interest rates in email to Board of Governors, sources say - ABC News - Breaking News, Latest News and Videos",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "NFP, FOMC minutes, and CPI span the next two weeks - Kraken Blog",
-    "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
+    "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
+    "US dollar strength masks growing disconnect with Treasury yields - www.stonex.com",
     "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
     "US Dollar Gains Over 8% in 2026: Can the Rally Continue in 2027? - CryptoRank",
     "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
-    "US dollar strength masks growing disconnect with Treasury yields - Forex.com",
-    "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com"
+    "US Dollar Technical Outlook: DXY, Treasury Yields Retreat Despite Hot CPI - Forex.com"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
