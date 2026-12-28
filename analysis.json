@@ -1,19 +1,20 @@
 {
-  "updated_at": "2026-12-28T04:28:46.683521+00:00",
-  "bias": "NEUTRAL",
-  "headline": "XAURIX Gold Analysis: WAIT",
+  "updated_at": "2026-12-28T05:33:38.246666+00:00",
+  "bias": "BEARISH",
+  "headline": "XAURIX Gold Analysis: SELL",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
+    "Potential gold-negative news: What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
     "Potential gold-negative news: Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ"
   ],
   "levels": [
     {
       "name": "Support",
-      "price": 3597.5
+      "price": 3613.300048828125
     },
     {
       "name": "Resistance",
-      "price": 3657.199951171875
+      "price": 3659.89990234375
     }
   ],
   "scenarios": [
@@ -21,30 +22,30 @@
     "Bearish: wait for price confirmation and check MT5."
   ],
   "signal": {
-    "signal": "WAIT",
-    "entry": null,
-    "stop_loss": null,
-    "take_profit_1": null,
-    "take_profit_2": null,
-    "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3603.199951171875,
-    "ema20": 3618.351192314274,
-    "ema50": 3628.6963338840583,
-    "rsi": 9.968400883848133,
-    "support": 3597.5,
-    "resistance": 3657.199951171875,
-    "atr": 7.928553989955357
+    "signal": "SELL",
+    "entry": 3621.60009765625,
+    "stop_loss": 3635.732256208147,
+    "take_profit_1": 3607.467939104353,
+    "take_profit_2": 3598.0465000697545,
+    "reason": "EMA trend, RSI and news sentiment agree bearish.",
+    "price": 3621.60009765625,
+    "ema20": 3632.531507405173,
+    "ema50": 3636.243281821706,
+    "rsi": 40.57221954131003,
+    "support": 3613.300048828125,
+    "resistance": 3659.89990234375,
+    "atr": 9.421439034598214
   },
-  "news_bias": "NEUTRAL",
-  "news_score": -1,
+  "news_bias": "BEARISH",
+  "news_score": -2,
   "market": {
     "gold": {
-      "price": 3603.2,
-      "previous": 3635.9
+      "price": 3621.6,
+      "previous": 3607.3
     },
     "dollar_index": {
-      "price": 106.355,
-      "previous": 106.16
+      "price": 106.298,
+      "previous": 106.11
     },
     "us_10y_yield": {
       "price": 5.028,
@@ -58,21 +59,21 @@
     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
     "Gold forecast: XAU/USD steadies as the dollar loses some momentum - Forex.com",
     "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 23, 2026 - Mitrade",
+    "Trump Calls Federal Reserve America’s ‘Most Dangerous Enemy’ - Newsweek",
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
-    "Trump calls Federal Reserve the US’ ‘biggest and most dangerous enemy’ - US Muslims",
-    "Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
+    "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments - Yahoo Finance",
+    "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
     "Will the Fed ‘shock people’ at its December 2026 meeting? Fed’s Waller thinks a half-point hike may be needed - Chase Bank",
-    "Trump pressed Federal Reserve to cut interest rates in email to Board of Governors, sources say - ABC News - Breaking News, Latest News and Videos",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "NFP, FOMC minutes, and CPI span the next two weeks - Kraken Blog",
     "CPI Gives No Surprise, 10Y Yield Nears 5%. What's Next? - Moomoo",
-    "US dollar strength masks growing disconnect with Treasury yields - www.stonex.com",
+    "Rupee falls 9 paise to 93.10 against US dollar in early trade - The Economic Times",
     "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
     "US Dollar Gains Over 8% in 2026: Can the Rally Continue in 2027? - CryptoRank",
     "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
-    "US Dollar Technical Outlook: DXY, Treasury Yields Retreat Despite Hot CPI - Forex.com"
+    "US dollar strength masks growing disconnect with Treasury yields - Forex.com"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
