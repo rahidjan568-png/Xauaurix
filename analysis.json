@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:45:49.251930+00:00",
+  "updated_at": "2026-12-28T21:27:01.536872+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3611.5
+      "price": 3610.10009765625
     }
   ],
   "scenarios": [
@@ -27,23 +27,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3604.699951171875,
-    "ema20": 3603.4817580698395,
-    "ema50": 3607.004337752056,
-    "rsi": 54.639266073518485,
+    "price": 3608.60009765625,
+    "ema20": 3605.027708700223,
+    "ema50": 3607.304971359522,
+    "rsi": 65.67149676306616,
     "support": 3596.0,
-    "resistance": 3611.5,
-    "atr": 3.942836216517857
+    "resistance": 3610.10009765625,
+    "atr": 3.5642613002232144
   },
   "news_bias": "NEUTRAL",
   "news_score": -1,
   "market": {
     "gold": {
-      "price": 3604.7,
+      "price": 3608.6,
       "previous": 3607.3
     },
     "dollar_index": {
-      "price": 106.426,
+      "price": 106.428,
       "previous": 106.11
     },
     "us_10y_yield": {
@@ -59,19 +59,19 @@
     "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
     "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart - Kitco",
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
+    "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy' - Yahoo Finance",
     "Trump says Fed a bigger enemy to US than China, Russia - The Hill",
-    "Trump Calls Federal Reserve America’s ‘Most Dangerous Enemy’ - Newsweek",
     "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia - Al Jazeera",
-    "Trump: Fed is the 'biggest' enemy of the US, ahead of China and Russia - Euronews.com",
+    "Trump Calls Federal Reserve America’s ‘Most Dangerous Enemy’ - Newsweek",
+    "How to Read US Payrolls, CPI and GDP - Longbridge",
+    "Payrolls vs CPI and How Two Data Releases Steer the U.S. Dollar - StoneX",
+    "Dollar bounces on job gains, then pares ahead of CPI - Reuters",
+    "Australian Dollar Outlook: RBA, Fed and US CPI Raise the Stakes for AUD/USD - Forex.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
-    "US jobs suffer sharp setback, but it is all about inflation – Forex Friday - Forex.com",
-    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
-    "NFP, FOMC minutes, and CPI span the next two weeks - Kraken Blog",
-    "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "Dollar Strengthens on Hot Inflation Data, Higher Treasury Yields - WSJ",
     "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
-    "Rupee falls 9 paise to 93.10 against US dollar in early trade - The Economic Times",
     "US dollar strength masks growing disconnect with Treasury yields - Forex.com",
+    "Rupee falls 9 paise to 93.10 against US dollar in early trade - The Economic Times",
     "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
