@@ -1,9 +1,11 @@
 {
-  "updated_at": "2026-12-29T20:09:34.913563+00:00",
+  "updated_at": "2026-12-29T20:49:16.705226+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
-  "drivers": [],
+  "drivers": [
+    "Potential gold-negative news: Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's"
+  ],
   "levels": [
     {
       "name": "Support",
@@ -11,7 +13,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3589.5
+      "price": 3580.199951171875
     }
   ],
   "scenarios": [
@@ -25,23 +27,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3554.699951171875,
-    "ema20": 3566.4510623763445,
-    "ema50": 3584.359763776781,
-    "rsi": 26.779935944650887,
+    "price": 3555.800048828125,
+    "ema20": 3563.7544448324534,
+    "ema50": 3581.157343309094,
+    "rsi": 20.09555404994977,
     "support": 3550.199951171875,
-    "resistance": 3589.5,
-    "atr": 4.271414620535714
+    "resistance": 3580.199951171875,
+    "atr": 3.6928536551339284
   },
   "news_bias": "NEUTRAL",
-  "news_score": 0,
+  "news_score": -1,
   "market": {
     "gold": {
-      "price": 3554.5,
+      "price": 3555.8,
       "previous": 3618.6
     },
     "dollar_index": {
-      "price": 106.805,
+      "price": 106.806,
       "previous": 106.37
     },
     "us_10y_yield": {
@@ -51,26 +53,26 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold Futures - CME Group",
     "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
     "Gold Price Forecast: XAU/USD attracts bids below $3,600, bears still in control - FXStreet",
     "Gold Approaches a Make-Or-Break Point as Downside Risks Intensify - Howl.Link",
     "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
+    "Gold forecast: XAU/USD steadies as the dollar loses some momentum - Forex.com",
     "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
     "Trump says Fed a bigger enemy to US than China, Russia - The Hill",
-    "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy' - Yahoo Finance",
-    "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go. - Barron's",
+    "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
+    "Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
+    "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "NFP, FOMC minutes, and CPI span the next two weeks - Kraken Blog",
-    "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "Gold (XAU/USD) & Silver Price Forecast: Strong NFP Pressures Gold Ahead of CPI - FXEmpire",
+    "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire",
     "Gold price sinks below $3,600 as US Dollar hits fresh 2026 high - FXStreet",
     "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5% - FinanceFeeds",
-    "Gold slides to one-month low as hawkish Fed outlook weighs - FXStreet",
-    "U.S. Treasury Yields Steady - WSJ",
-    "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy"
+    "Gold Price Sinks Below $3,600 As US Dollar Hits Fresh 2026 High - TalkMarkets - Howl.Link",
+    "Gold slides to one-month low as hawkish Fed outlook weighs - FXStreet"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
