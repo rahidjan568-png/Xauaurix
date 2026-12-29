@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T06:30:42.420442+00:00",
+  "updated_at": "2026-12-29T07:54:41.770642+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -11,7 +11,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3632.300048828125
+      "price": 3634.89990234375
     }
   ],
   "scenarios": [
@@ -25,23 +25,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3630.60009765625,
-    "ema20": 3622.143883819304,
-    "ema50": 3616.694091001902,
-    "rsi": 69.37279844325727,
+    "price": 3629.89990234375,
+    "ema20": 3625.4130705095426,
+    "ema50": 3619.179201015524,
+    "rsi": 62.25585730627463,
     "support": 3607.39990234375,
-    "resistance": 3632.300048828125,
-    "atr": 6.385707310267857
+    "resistance": 3634.89990234375,
+    "atr": 5.914306640625
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3630.4,
+      "price": 3629.9,
       "previous": 3618.6
     },
     "dollar_index": {
-      "price": 106.461,
+      "price": 106.427,
       "previous": 106.37
     },
     "us_10y_yield": {
@@ -51,11 +51,11 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - stonex.com",
+    "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart - Kitco",
     "Gold Price Forecast: XAU/USD attracts bids below $3,600, bears still in control - FXStreet",
     "Gold Futures - CME Group",
-    "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart - Kitco",
-    "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
+    "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
+    "Gold Approaches a Make-Or-Break Point as Downside Risks Intensify - Howl.Link",
     "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
     "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy' - Yahoo Finance",
@@ -67,8 +67,8 @@
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "US CPI Preview: Sticky Inflation to Keep the Fed on Hold Until the Summer? - Forex.com",
     "U.S. Treasury Yields Steady - WSJ",
-    "US dollar strength masks growing disconnect with Treasury yields - Forex.com",
     "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com",
+    "US dollar strength masks growing disconnect with Treasury yields - Forex.com",
     "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
     "Dollar recedes from 18-month high as bond rally tempers impact of hot inflation data - Reuters"
   ],
