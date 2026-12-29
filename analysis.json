@@ -1,11 +1,9 @@
 {
-  "updated_at": "2026-12-29T22:01:43.183659+00:00",
+  "updated_at": "2026-12-29T22:41:10.554886+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
-  "drivers": [
-    "Potential gold-negative news: Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's"
-  ],
+  "drivers": [],
   "levels": [
     {
       "name": "Support",
@@ -27,23 +25,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3554.699951171875,
-    "ema20": 3560.3635996137978,
-    "ema50": 3576.4445664105465,
-    "rsi": 37.680749180289205,
+    "price": 3556.199951171875,
+    "ema20": 3560.592624557108,
+    "ema50": 3576.5410677561827,
+    "rsi": 40.624602629638105,
     "support": 3550.199951171875,
     "resistance": 3572.800048828125,
     "atr": 3.2714320591517856
   },
   "news_bias": "NEUTRAL",
-  "news_score": -1,
+  "news_score": 0,
   "market": {
     "gold": {
-      "price": 3554.7,
+      "price": 3556.2,
       "previous": 3618.6
     },
     "dollar_index": {
-      "price": 106.796,
+      "price": 106.774,
       "previous": 106.37
     },
     "us_10y_yield": {
@@ -55,14 +53,14 @@
   "news": [
     "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
     "Gold Price Forecast: XAU/USD attracts bids below $3,600, bears still in control - FXStreet",
+    "XAUUSD THE BIGGER PICTURE for IC:XAUUSD by Elohim_is_all - TradingView",
     "Gold Approaches a Make-Or-Break Point as Downside Risks Intensify - Howl.Link",
     "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
-    "Gold forecast: XAU/USD steadies as the dollar loses some momentum - Forex.com",
     "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
     "Trump says Fed a bigger enemy to US than China, Russia - The Hill",
-    "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
-    "Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
+    "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy' - Yahoo Finance",
+    "Trump: Fed is the 'biggest' enemy of the US, ahead of China and Russia - Euronews.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "NFP, FOMC minutes, and CPI span the next two weeks - Kraken Blog",
