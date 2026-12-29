@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:12:38.985259+00:00",
+  "updated_at": "2026-12-29T23:43:22.012707+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -11,7 +11,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3568.800048828125
+      "price": 3565.699951171875
     }
   ],
   "scenarios": [
@@ -25,23 +25,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3558.800048828125,
-    "ema20": 3560.6631771077914,
-    "ema50": 3575.9508412488753,
-    "rsi": 49.532816903015295,
+    "price": 3553.800048828125,
+    "ema20": 3558.995549382804,
+    "ema50": 3574.046057411716,
+    "rsi": 50.0,
     "support": 3550.199951171875,
-    "resistance": 3568.800048828125,
-    "atr": 3.2928466796875
+    "resistance": 3565.699951171875,
+    "atr": 3.4428536551339284
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3558.8,
+      "price": 3554.3,
       "previous": 3618.6
     },
     "dollar_index": {
-      "price": 106.778,
+      "price": 106.772,
       "previous": 106.37
     },
     "us_10y_yield": {
@@ -63,14 +63,14 @@
     "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go. - Barron's",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
-    "NFP, FOMC minutes, and CPI span the next two weeks - Kraken Blog",
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "Gold (XAU/USD) & Silver Price Forecast: Strong NFP Pressures Gold Ahead of CPI - FXEmpire",
+    "EUR/USD stalls at a key trendline ahead of the US NFP and CPI reports. What's next? - investingLive",
     "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire",
     "Gold price sinks below $3,600 as US Dollar hits fresh 2026 high - FXStreet",
     "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5% - FinanceFeeds",
-    "Gold Price Sinks Below $3,600 As US Dollar Hits Fresh 2026 High - TalkMarkets - Howl.Link",
-    "Gold slides to one-month low as hawkish Fed outlook weighs - FXStreet"
+    "US Dollar Index (DX-Y.NYB) charts, data and news - Yahoo Finance Singapore",
+    "Gold Price Sinks Below $3,600 As US Dollar Hits Fresh 2026 High - TalkMarkets - Howl.Link"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
