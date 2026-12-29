@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:49:16.705226+00:00",
+  "updated_at": "2026-12-29T21:27:08.710362+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3580.199951171875
+      "price": 3572.800048828125
     }
   ],
   "scenarios": [
@@ -27,23 +27,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3555.800048828125,
-    "ema20": 3563.7544448324534,
-    "ema50": 3581.157343309094,
-    "rsi": 20.09555404994977,
+    "price": 3553.10009765625,
+    "ema20": 3561.035826672544,
+    "ema50": 3578.017665756516,
+    "rsi": 25.455534101249526,
     "support": 3550.199951171875,
-    "resistance": 3580.199951171875,
-    "atr": 3.6928536551339284
+    "resistance": 3572.800048828125,
+    "atr": 3.399989536830357
   },
   "news_bias": "NEUTRAL",
   "news_score": -1,
   "market": {
     "gold": {
-      "price": 3555.8,
+      "price": 3553.1,
       "previous": 3618.6
     },
     "dollar_index": {
-      "price": 106.806,
+      "price": 106.779,
       "previous": 106.37
     },
     "us_10y_yield": {
@@ -64,9 +64,9 @@
     "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
     "Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
-    "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "NFP, FOMC minutes, and CPI span the next two weeks - Kraken Blog",
+    "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "Gold (XAU/USD) & Silver Price Forecast: Strong NFP Pressures Gold Ahead of CPI - FXEmpire",
     "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire",
     "Gold price sinks below $3,600 as US Dollar hits fresh 2026 high - FXStreet",
