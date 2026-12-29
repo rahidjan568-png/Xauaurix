@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:23:17.956628+00:00",
+  "updated_at": "2026-12-29T20:09:34.913563+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -7,11 +7,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3555.5
+      "price": 3550.199951171875
     },
     {
       "name": "Resistance",
-      "price": 3604.5
+      "price": 3589.5
     }
   ],
   "scenarios": [
@@ -25,27 +25,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3557.39990234375,
-    "ema20": 3570.998576847648,
-    "ema50": 3588.3189099013,
-    "rsi": 21.21254716283198,
-    "support": 3555.5,
-    "resistance": 3604.5,
-    "atr": 4.714250837053571
+    "price": 3554.699951171875,
+    "ema20": 3566.4510623763445,
+    "ema50": 3584.359763776781,
+    "rsi": 26.779935944650887,
+    "support": 3550.199951171875,
+    "resistance": 3589.5,
+    "atr": 4.271414620535714
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3557.4,
+      "price": 3554.5,
       "previous": 3618.6
     },
     "dollar_index": {
-      "price": 106.748,
+      "price": 106.805,
       "previous": 106.37
     },
     "us_10y_yield": {
-      "price": 5.062,
+      "price": 5.064,
       "previous": 5.011
     },
     "gold_chart_source": "GC=F"
@@ -66,9 +66,9 @@
     "NFP, FOMC minutes, and CPI span the next two weeks - Kraken Blog",
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "Gold (XAU/USD) & Silver Price Forecast: Strong NFP Pressures Gold Ahead of CPI - FXEmpire",
-    "Gold slides to one-month low as hawkish Fed outlook weighs - FXStreet",
-    "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5% - FinanceFeeds",
     "Gold price sinks below $3,600 as US Dollar hits fresh 2026 high - FXStreet",
+    "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5% - FinanceFeeds",
+    "Gold slides to one-month low as hawkish Fed outlook weighs - FXStreet",
     "U.S. Treasury Yields Steady - WSJ",
     "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb - CEO Economy"
   ],
