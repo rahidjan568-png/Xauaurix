@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T05:02:53.330795+00:00",
+  "updated_at": "2026-12-29T06:30:42.420442+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -7,11 +7,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3599.800048828125
+      "price": 3607.39990234375
     },
     {
       "name": "Resistance",
-      "price": 3626.89990234375
+      "price": 3632.300048828125
     }
   ],
   "scenarios": [
@@ -25,23 +25,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3617.199951171875,
-    "ema20": 3612.333595023697,
-    "ema50": 3610.178484864181,
-    "rsi": 61.826675128790086,
-    "support": 3599.800048828125,
-    "resistance": 3626.89990234375,
-    "atr": 4.978620256696429
+    "price": 3630.60009765625,
+    "ema20": 3622.143883819304,
+    "ema50": 3616.694091001902,
+    "rsi": 69.37279844325727,
+    "support": 3607.39990234375,
+    "resistance": 3632.300048828125,
+    "atr": 6.385707310267857
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3617.2,
+      "price": 3630.4,
       "previous": 3618.6
     },
     "dollar_index": {
-      "price": 106.427,
+      "price": 106.461,
       "previous": 106.37
     },
     "us_10y_yield": {
@@ -51,25 +51,25 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
+    "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - stonex.com",
+    "Gold Price Forecast: XAU/USD attracts bids below $3,600, bears still in control - FXStreet",
     "Gold Futures - CME Group",
     "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart - Kitco",
-    "Gold Price Forecast: XAU/USD begins year-end trading on a bearish note - FXStreet",
     "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
     "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
     "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy' - Yahoo Finance",
     "Trump says Fed a bigger enemy to US than China, Russia - The Hill",
-    "Trump: Fed is the 'biggest' enemy of the US, ahead of China and Russia - Euronews.com",
+    "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia - Al Jazeera",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "NFP, FOMC minutes, and CPI span the next two weeks - Kraken Blog",
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
-    "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex Factory",
+    "US CPI Preview: Sticky Inflation to Keep the Fed on Hold Until the Summer? - Forex.com",
     "U.S. Treasury Yields Steady - WSJ",
     "US dollar strength masks growing disconnect with Treasury yields - Forex.com",
-    "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
     "EUR/USD Short Squeeze Underway as Yields Drag US Dollar Lower - www.stonex.com",
+    "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
     "Dollar recedes from 18-month high as bond rally tempers impact of hot inflation data - Reuters"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
