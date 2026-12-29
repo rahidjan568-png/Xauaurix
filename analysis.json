@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:34:48.999178+00:00",
+  "updated_at": "2026-12-29T15:28:11.345890+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -7,11 +7,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3594.699951171875
+      "price": 3584.39990234375
     },
     {
       "name": "Resistance",
-      "price": 3624.699951171875
+      "price": 3612.0
     }
   ],
   "scenarios": [
@@ -25,27 +25,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3600.10009765625,
-    "ema20": 3606.732030006009,
-    "ema50": 3612.498696004705,
-    "rsi": 35.84905660377359,
-    "support": 3594.699951171875,
-    "resistance": 3624.699951171875,
-    "atr": 5.742850167410714
+    "price": 3587.0,
+    "ema20": 3600.1746627725247,
+    "ema50": 3608.6911029039043,
+    "rsi": 26.047483991696154,
+    "support": 3584.39990234375,
+    "resistance": 3612.0,
+    "atr": 6.542881556919643
   },
   "news_bias": "NEUTRAL",
   "news_score": 0,
   "market": {
     "gold": {
-      "price": 3600.2,
+      "price": 3586.5,
       "previous": 3618.6
     },
     "dollar_index": {
-      "price": 106.384,
+      "price": 106.436,
       "previous": 106.37
     },
     "us_10y_yield": {
-      "price": 5.06,
+      "price": 5.054,
       "previous": 5.011
     },
     "gold_chart_source": "GC=F"
@@ -60,16 +60,16 @@
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
     "Trump says Fed a bigger enemy to US than China, Russia - The Hill",
     "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy' - Yahoo Finance",
-    "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia - Al Jazeera",
+    "Trump: Fed is the 'biggest' enemy of the US, ahead of China and Russia - Euronews.com",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "NFP, FOMC minutes, and CPI span the next two weeks - Kraken Blog",
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "US CPI Preview: Sticky Inflation to Keep the Fed on Hold Until the Summer? - Forex.com",
-    "Gold struggles near $3,600 amid strong US Dollar, rising yields - FXStreet",
+    "Gold struggles near $3,600 amid hawkish Fed outlook - FXStreet",
     "U.S. Treasury Yields Steady - WSJ",
-    "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
     "Rupee falls 9 paise to 93.10 against US dollar in early trade - The New Indian Express",
+    "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady - CEO Economy",
     "The U.S. Dollar Index is rising as U.S. Treasury yields climb. - Moomoo"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
