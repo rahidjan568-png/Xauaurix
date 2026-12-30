@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:28:42.727623+00:00",
+  "updated_at": "2026-12-30T12:03:47.598536+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -10,11 +10,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3553.199951171875
+      "price": 3547.0
     },
     {
       "name": "Resistance",
-      "price": 3578.800048828125
+      "price": 3578.39990234375
     }
   ],
   "scenarios": [
@@ -28,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3555.199951171875,
-    "ema20": 3561.708623555124,
-    "ema50": 3565.276835778301,
-    "rsi": 23.7411082813735,
-    "support": 3553.199951171875,
-    "resistance": 3578.800048828125,
-    "atr": 3.685703822544643
+    "price": 3548.699951171875,
+    "ema20": 3558.6752280423866,
+    "ema50": 3563.678069868496,
+    "rsi": 17.164355858399986,
+    "support": 3547.0,
+    "resistance": 3578.39990234375,
+    "atr": 3.9500034877232144
   },
   "news_bias": "BEARISH",
   "news_score": -2,
   "market": {
     "gold": {
-      "price": 3555.3,
+      "price": 3548.7,
       "previous": 3618.6
     },
     "dollar_index": {
-      "price": 106.899,
+      "price": 106.922,
       "previous": 106.37
     },
     "us_10y_yield": {
@@ -70,10 +70,10 @@
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "Gold (XAU/USD) & Silver Price Forecast: Strong NFP Pressures Gold Ahead of CPI - FXEmpire",
     "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco",
+    "US Dollar Index (DXY) sits near 21-month peak, around 106.80 ahead of FOMC Minutes - FXStreet",
     "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire",
     "Dollar, Treasury Yields and U.S. Stocks Rise in Lockstep as BTIG Warns Cross-Asset Resonance Is About to Turn - BigGo Finance",
-    "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5% - FinanceFeeds",
-    "Gold slides to one-month low as hawkish Fed outlook weighs - FXStreet"
+    "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5% - FinanceFeeds"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
