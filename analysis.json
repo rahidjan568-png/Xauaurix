@@ -1,9 +1,11 @@
 {
-  "updated_at": "2026-12-29T23:43:22.012707+00:00",
+  "updated_at": "2026-12-30T00:14:24.143173+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
-  "drivers": [],
+  "drivers": [
+    "Potential gold-negative news: Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's"
+  ],
   "levels": [
     {
       "name": "Support",
@@ -11,7 +13,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3565.699951171875
+      "price": 3564.39990234375
     }
   ],
   "scenarios": [
@@ -25,19 +27,19 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3553.800048828125,
-    "ema20": 3558.995549382804,
-    "ema50": 3574.046057411716,
-    "rsi": 50.0,
+    "price": 3554.199951171875,
+    "ema20": 3557.840818709509,
+    "ema50": 3572.3868752359467,
+    "rsi": 48.29046898638427,
     "support": 3550.199951171875,
-    "resistance": 3565.699951171875,
-    "atr": 3.4428536551339284
+    "resistance": 3564.39990234375,
+    "atr": 3.7357352120535716
   },
   "news_bias": "NEUTRAL",
-  "news_score": 0,
+  "news_score": -1,
   "market": {
     "gold": {
-      "price": 3554.3,
+      "price": 3554.2,
       "previous": 3618.6
     },
     "dollar_index": {
@@ -59,8 +61,8 @@
     "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
     "Trump says Fed a bigger enemy to US than China, Russia - The Hill",
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
-    "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy' - Yahoo Finance",
-    "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go. - Barron's",
+    "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
+    "Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
@@ -68,9 +70,9 @@
     "EUR/USD stalls at a key trendline ahead of the US NFP and CPI reports. What's next? - investingLive",
     "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire",
     "Gold price sinks below $3,600 as US Dollar hits fresh 2026 high - FXStreet",
+    "Gold Plunges More Than 1% Under Twin Pressure From Dollar and Treasuries; Annual Decline Could Be Worst Since 2013 - BigGo Finance",
     "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5% - FinanceFeeds",
-    "US Dollar Index (DX-Y.NYB) charts, data and news - Yahoo Finance Singapore",
-    "Gold Price Sinks Below $3,600 As US Dollar Hits Fresh 2026 High - TalkMarkets - Howl.Link"
+    "US Dollar Index (DX-Y.NYB) charts, data and news - Yahoo Finance Singapore"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
