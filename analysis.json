@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:26:33.567518+00:00",
+  "updated_at": "2026-12-30T10:11:49.224276+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -9,7 +9,7 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3559.699951171875
+      "price": 3557.800048828125
     },
     {
       "name": "Resistance",
@@ -27,19 +27,19 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3563.800048828125,
-    "ema20": 3567.8216341696325,
-    "ema50": 3568.4475221936673,
-    "rsi": 24.84041271100122,
-    "support": 3559.699951171875,
+    "price": 3559.199951171875,
+    "ema20": 3565.1838871849227,
+    "ema50": 3567.2016327889046,
+    "rsi": 21.47423608122382,
+    "support": 3557.800048828125,
     "resistance": 3583.0,
-    "atr": 4.3714599609375
+    "atr": 4.257149832589286
   },
   "news_bias": "NEUTRAL",
   "news_score": -1,
   "market": {
     "gold": {
-      "price": 3563.8,
+      "price": 3558.8,
       "previous": 3618.6
     },
     "dollar_index": {
@@ -53,11 +53,11 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - www.stonex.com",
-    "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
-    "Gold Price Forecast: XAU/USD begins year-end trading on a bearish note - FXStreet",
-    "XAUUSD THE BIGGER PICTURE for IC:XAUUSD by Elohim_is_all - TradingView",
     "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
+    "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
+    "XAUUSD THE BIGGER PICTURE for IC:XAUUSD by Elohim_is_all - TradingView",
+    "Gold Price Forecast: XAU/USD begins year-end trading on a bearish note - FXStreet",
+    "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
     "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
     "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
@@ -72,7 +72,7 @@
     "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire",
     "Dollar, Treasury Yields and U.S. Stocks Rise in Lockstep as BTIG Warns Cross-Asset Resonance Is About to Turn - BigGo Finance",
     "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5% - FinanceFeeds",
-    "Gold price sinks below $3,600 as US Dollar hits fresh 2026 high - FXStreet"
+    "Gold slides to one-month low as hawkish Fed outlook weighs - FXStreet"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
