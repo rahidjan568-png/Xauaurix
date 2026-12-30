@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:58:07.518663+00:00",
+  "updated_at": "2026-12-30T13:49:37.199195+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -9,11 +9,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3537.10009765625
+      "price": null
     },
     {
       "name": "Resistance",
-      "price": 3571.39990234375
+      "price": null
     }
   ],
   "scenarios": [
@@ -22,40 +22,29 @@
   ],
   "signal": {
     "signal": "WAIT",
-    "entry": null,
-    "stop_loss": null,
-    "take_profit_1": null,
-    "take_profit_2": null,
-    "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3540.0,
-    "ema20": 3552.0030699440613,
-    "ema50": 3559.9034484154104,
-    "rsi": 22.727332071284025,
-    "support": 3537.10009765625,
-    "resistance": 3571.39990234375,
-    "atr": 4.757114955357143
+    "reason": "Gold price candles could not be fetched."
   },
   "news_bias": "NEUTRAL",
   "news_score": -1,
   "market": {
     "gold": {
-      "price": 3540.0,
+      "price": 3537.4,
       "previous": 3618.6
     },
     "dollar_index": {
-      "price": 106.927,
+      "price": 106.902,
       "previous": 106.37
     },
     "us_10y_yield": {
-      "price": 5.064,
-      "previous": 5.011
+      "price": 5.091,
+      "previous": 5.028
     },
-    "gold_chart_source": "GC=F"
+    "gold_chart_source": null
   },
   "news": [
     "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
-    "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
     "Gold Price Forecast: XAU/USD begins year-end trading on a bearish note - FXStreet",
+    "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
     "XAUUSD THE BIGGER PICTURE for IC:XAUUSD by Elohim_is_all - TradingView",
     "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
     "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
@@ -70,8 +59,8 @@
     "Gold (XAU/USD) & Silver Price Forecast: Strong NFP Pressures Gold Ahead of CPI - FXEmpire",
     "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco",
     "US Dollar Index (DXY) sits near 21-month peak, around 106.80 ahead of FOMC Minutes - FXStreet",
-    "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire",
     "Dollar, Treasury Yields and U.S. Stocks Rise in Lockstep as BTIG Warns Cross-Asset Resonance Is About to Turn - BigGo Finance",
+    "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire",
     "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5% - FinanceFeeds"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
