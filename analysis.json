@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:33:09.298445+00:00",
+  "updated_at": "2026-12-30T05:31:07.840857+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3567.300048828125
+      "price": 3575.89990234375
     }
   ],
   "scenarios": [
@@ -27,23 +27,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3558.699951171875,
-    "ema20": 3559.0170252951425,
-    "ema50": 3565.7855779743845,
-    "rsi": 65.80640588453028,
+    "price": 3575.0,
+    "ema20": 3563.599256098309,
+    "ema50": 3566.821260276603,
+    "rsi": 72.97301260291648,
     "support": 3541.300048828125,
-    "resistance": 3567.300048828125,
-    "atr": 5.978567940848214
+    "resistance": 3575.89990234375,
+    "atr": 4.857125418526786
   },
   "news_bias": "NEUTRAL",
   "news_score": -1,
   "market": {
     "gold": {
-      "price": 3558.7,
+      "price": 3575.3,
       "previous": 3618.6
     },
     "dollar_index": {
-      "price": 106.801,
+      "price": 106.767,
       "previous": 106.37
     },
     "us_10y_yield": {
@@ -53,11 +53,11 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
+    "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - www.stonex.com",
     "Gold Price Forecast: XAU/USD begins year-end trading on a bearish note - FXStreet",
     "XAUUSD THE BIGGER PICTURE for IC:XAUUSD by Elohim_is_all - TradingView",
     "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
-    "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
+    "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
     "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
     "Trump says Fed a bigger enemy to US than China, Russia - The Hill",
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
