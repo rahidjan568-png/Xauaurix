@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:39:02.148357+00:00",
+  "updated_at": "2026-12-30T15:26:19.780955+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3562.0
+      "price": 3570.0
     }
   ],
   "scenarios": [
@@ -27,27 +27,27 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3556.10009765625,
-    "ema20": 3550.73818960861,
-    "ema50": 3557.402829245704,
-    "rsi": 52.062000545336325,
+    "price": 3559.89990234375,
+    "ema20": 3554.384254854846,
+    "ema50": 3558.081031878665,
+    "rsi": 59.3886152512136,
     "support": 3531.699951171875,
-    "resistance": 3562.0,
-    "atr": 6.842843191964286
+    "resistance": 3570.0,
+    "atr": 7.571428571428571
   },
   "news_bias": "NEUTRAL",
   "news_score": -1,
   "market": {
     "gold": {
-      "price": 3555.3,
+      "price": 3560.0,
       "previous": 3618.6
     },
     "dollar_index": {
-      "price": 106.882,
+      "price": 106.864,
       "previous": 106.37
     },
     "us_10y_yield": {
-      "price": 5.08,
+      "price": 5.068,
       "previous": 5.028
     },
     "gold_chart_source": "GC=F"
@@ -63,16 +63,16 @@
     "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy' - Yahoo Finance",
     "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go. - Barron's",
     "Trump says Fed a bigger enemy to US than China, Russia - The Hill",
-    "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
-    "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
-    "NFP, FOMC minutes, and CPI span the next two weeks - Kraken Blog",
-    "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
-    "Gold (XAU/USD) & Silver Price Forecast: Strong NFP Pressures Gold Ahead of CPI - FXEmpire",
     "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco",
     "US Dollar Index (DXY) sits near 21-month peak, around 106.80 ahead of FOMC Minutes - FXStreet",
     "Dollar, Treasury Yields and U.S. Stocks Rise in Lockstep as BTIG Warns Cross-Asset Resonance Is About to Turn - BigGo Finance",
     "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire",
-    "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5% - FinanceFeeds"
+    "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5% - FinanceFeeds",
+    "AI Drives Global Goods Trade Facing Trump Tariffs, War Headwinds - Bloomberg.com",
+    "As U.S.-Canada tensions escalate, Republicans could face political consequences - The Washington Post",
+    "Global Trade Faces New Tariff Pressures as Latin America Expands Export Opportunities - AgroLatam",
+    "How Trump's tariffs work to redistribute wealth up the food chain - CBC",
+    "U.S. companies have received $71 billion in tariff refunds but now must combat Iran war inflation - Fortune"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
