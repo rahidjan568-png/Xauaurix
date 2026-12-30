@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-30T00:14:24.143173+00:00",
-  "bias": "NEUTRAL",
+  "updated_at": "2026-12-30T01:10:55.072721+00:00",
+  "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
-    "Potential gold-negative news: Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's"
+    "Potential gold-negative news: Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
+    "Potential gold-negative news: Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco"
   ],
   "levels": [
     {
@@ -13,7 +14,7 @@
     },
     {
       "name": "Resistance",
-      "price": 3564.39990234375
+      "price": 3562.39990234375
     }
   ],
   "scenarios": [
@@ -27,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3554.199951171875,
-    "ema20": 3557.840818709509,
-    "ema50": 3572.3868752359467,
-    "rsi": 48.29046898638427,
+    "price": 3557.39990234375,
+    "ema20": 3557.735891116916,
+    "ema50": 3570.185079352069,
+    "rsi": 55.14684762315095,
     "support": 3550.199951171875,
-    "resistance": 3564.39990234375,
-    "atr": 3.7357352120535716
+    "resistance": 3562.39990234375,
+    "atr": 4.064278738839286
   },
-  "news_bias": "NEUTRAL",
-  "news_score": -1,
+  "news_bias": "BEARISH",
+  "news_score": -2,
   "market": {
     "gold": {
-      "price": 3554.2,
+      "price": 3557.4,
       "previous": 3618.6
     },
     "dollar_index": {
-      "price": 106.772,
+      "price": 106.74,
       "previous": 106.37
     },
     "us_10y_yield": {
@@ -54,7 +55,7 @@
   },
   "news": [
     "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
-    "Gold Price Forecast: XAU/USD attracts bids below $3,600, bears still in control - FXStreet",
+    "Gold Price Forecast: XAU/USD begins year-end trading on a bearish note - FXStreet",
     "XAUUSD THE BIGGER PICTURE for IC:XAUUSD by Elohim_is_all - TradingView",
     "Gold Approaches a Make-Or-Break Point as Downside Risks Intensify - Howl.Link",
     "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
@@ -65,14 +66,14 @@
     "Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
+    "NFP, FOMC minutes, and CPI span the next two weeks - Kraken Blog",
     "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "Gold (XAU/USD) & Silver Price Forecast: Strong NFP Pressures Gold Ahead of CPI - FXEmpire",
-    "EUR/USD stalls at a key trendline ahead of the US NFP and CPI reports. What's next? - investingLive",
+    "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco",
     "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire",
-    "Gold price sinks below $3,600 as US Dollar hits fresh 2026 high - FXStreet",
     "Gold Plunges More Than 1% Under Twin Pressure From Dollar and Treasuries; Annual Decline Could Be Worst Since 2013 - BigGo Finance",
-    "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5% - FinanceFeeds",
-    "US Dollar Index (DX-Y.NYB) charts, data and news - Yahoo Finance Singapore"
+    "Gold price sinks below $3,600 as US Dollar hits fresh 2026 high - FXStreet",
+    "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5% - FinanceFeeds"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
