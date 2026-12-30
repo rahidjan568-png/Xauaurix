@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T01:10:55.072721+00:00",
+  "updated_at": "2026-12-30T02:03:45.847608+00:00",
   "bias": "BEARISH",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -10,11 +10,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": 3550.199951171875
+      "price": 3541.300048828125
     },
     {
       "name": "Resistance",
-      "price": 3562.39990234375
+      "price": 3566.300048828125
     }
   ],
   "scenarios": [
@@ -28,23 +28,23 @@
     "take_profit_1": null,
     "take_profit_2": null,
     "reason": "No confirmed setup. Wait for clearer conditions.",
-    "price": 3557.39990234375,
-    "ema20": 3557.735891116916,
-    "ema50": 3570.185079352069,
-    "rsi": 55.14684762315095,
-    "support": 3550.199951171875,
-    "resistance": 3562.39990234375,
-    "atr": 4.064278738839286
+    "price": 3566.0,
+    "ema20": 3558.284522198345,
+    "ema50": 3568.926266609825,
+    "rsi": 59.579148634340406,
+    "support": 3541.300048828125,
+    "resistance": 3566.300048828125,
+    "atr": 6.714303152901786
   },
   "news_bias": "BEARISH",
   "news_score": -2,
   "market": {
     "gold": {
-      "price": 3557.4,
+      "price": 3565.8,
       "previous": 3618.6
     },
     "dollar_index": {
-      "price": 106.74,
+      "price": 106.788,
       "previous": 106.37
     },
     "us_10y_yield": {
@@ -54,7 +54,7 @@
     "gold_chart_source": "GC=F"
   },
   "news": [
-    "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
+    "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - www.stonex.com",
     "Gold Price Forecast: XAU/USD begins year-end trading on a bearish note - FXStreet",
     "XAUUSD THE BIGGER PICTURE for IC:XAUUSD by Elohim_is_all - TradingView",
     "Gold Approaches a Make-Or-Break Point as Downside Risks Intensify - Howl.Link",
