@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:49:37.199195+00:00",
+  "updated_at": "2026-12-30T14:39:02.148357+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -9,11 +9,11 @@
   "levels": [
     {
       "name": "Support",
-      "price": null
+      "price": 3531.699951171875
     },
     {
       "name": "Resistance",
-      "price": null
+      "price": 3562.0
     }
   ],
   "scenarios": [
@@ -22,36 +22,47 @@
   ],
   "signal": {
     "signal": "WAIT",
-    "reason": "Gold price candles could not be fetched."
+    "entry": null,
+    "stop_loss": null,
+    "take_profit_1": null,
+    "take_profit_2": null,
+    "reason": "No confirmed setup. Wait for clearer conditions.",
+    "price": 3556.10009765625,
+    "ema20": 3550.73818960861,
+    "ema50": 3557.402829245704,
+    "rsi": 52.062000545336325,
+    "support": 3531.699951171875,
+    "resistance": 3562.0,
+    "atr": 6.842843191964286
   },
   "news_bias": "NEUTRAL",
   "news_score": -1,
   "market": {
     "gold": {
-      "price": 3537.4,
+      "price": 3555.3,
       "previous": 3618.6
     },
     "dollar_index": {
-      "price": 106.902,
+      "price": 106.882,
       "previous": 106.37
     },
     "us_10y_yield": {
-      "price": 5.091,
+      "price": 5.08,
       "previous": 5.028
     },
-    "gold_chart_source": null
+    "gold_chart_source": "GC=F"
   },
   "news": [
     "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
-    "Gold Price Forecast: XAU/USD begins year-end trading on a bearish note - FXStreet",
     "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
+    "Gold Price Forecast: XAU/USD begins year-end trading on a bearish note - FXStreet",
     "XAUUSD THE BIGGER PICTURE for IC:XAUUSD by Elohim_is_all - TradingView",
     "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
-    "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
     "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
     "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy' - Yahoo Finance",
-    "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
+    "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go. - Barron's",
+    "Trump says Fed a bigger enemy to US than China, Russia - The Hill",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "NFP, FOMC minutes, and CPI span the next two weeks - Kraken Blog",
