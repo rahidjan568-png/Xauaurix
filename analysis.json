@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-31T02:27:31.921623+00:00",
+  "updated_at": "2026-12-31T03:17:43.841313+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
-    "Potential gold-negative news: Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
     "Potential gold-negative news: Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027 - Yahoo Finance",
+    "Potential gold-negative news: Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
     "Potential gold-negative news: Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco"
   ],
   "levels": [
@@ -30,11 +30,11 @@
   "news_score": -3,
   "market": {
     "gold": {
-      "price": 3541.7,
+      "price": 3580.3,
       "previous": 3618.6
     },
     "dollar_index": {
-      "price": 107.069,
+      "price": 106.975,
       "previous": 106.37
     },
     "us_10y_yield": {
@@ -49,9 +49,9 @@
     "Gold Price Forecast: XAU/USD sees a profit-taking pullback ahead of FOMC Minutes - FXStreet",
     "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
     "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
-    "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
     "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027 - Yahoo Finance",
     "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
+    "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
     "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
     "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy' - Yahoo Finance",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
@@ -60,8 +60,8 @@
     "US CPI Preview: Sticky Inflation to Keep the Fed on Hold Until the Summer? - Forex.com",
     "Gold (XAU/USD) & Silver Price Forecast: Strong NFP Pressures Gold Ahead of CPI - FXEmpire",
     "Brent crude tumbles 4.78% to $85.10 as Treasury yields slip across the curve - CEO Economy",
-    "US Dollar Index (DX-Y.NYB) charts, data and news - Yahoo Finance Singapore",
     "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco",
+    "US Dollar Index (DX-Y.NYB) charts, data and news - Yahoo Finance Singapore",
     "US Dollar Index (DXY) sits near 21-month peak, around 106.80 ahead of FOMC Minutes - FXStreet",
     "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire"
   ],
