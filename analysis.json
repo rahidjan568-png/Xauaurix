@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T09:53:43.527307+00:00",
+  "updated_at": "2026-12-31T10:36:58.269906+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -30,11 +30,11 @@
   "news_score": -3,
   "market": {
     "gold": {
-      "price": 3575.3,
+      "price": 3574.9,
       "previous": 3603.1
     },
     "dollar_index": {
-      "price": 106.967,
+      "price": 106.995,
       "previous": 106.4
     },
     "us_10y_yield": {
@@ -55,10 +55,10 @@
     "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
     "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy' - Yahoo Finance",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
-    "NFP, FOMC minutes, and CPI span the next two weeks - Kraken Blog",
+    "US Dollar: NFP and inflation mix complicate Fed path – BNY - FXStreet",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
-    "Gold recovers from post-NFP low as US Dollar trims gains - FXStreet",
     "US CPI Preview: Sticky Inflation to Keep the Fed on Hold Until the Summer? - Forex.com",
+    "Gold (XAU/USD) & Silver Price Forecast: Strong NFP Pressures Gold Ahead of CPI - FXEmpire",
     "Dollar holds gains after Fed meeting minutes - Reuters",
     "Brent crude tumbles 4.78% to $85.10 as Treasury yields slip across the curve - CEO Economy",
     "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco",
