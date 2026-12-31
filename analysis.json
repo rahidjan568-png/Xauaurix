@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:25:01.269416+00:00",
+  "updated_at": "2026-12-31T12:00:32.367317+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -36,7 +36,7 @@
       "previous": 3603.1
     },
     "dollar_index": {
-      "price": 107.041,
+      "price": 107.06,
       "previous": 106.4
     },
     "us_10y_yield": {
@@ -47,10 +47,10 @@
   },
   "news": [
     "Gold forecast: XAU/USD undermined by US dollar strength - www.stonex.com",
-    "Gold Futures - CME Group",
     "Gold Is Bouncing, Not Turning: Reading XAUUSD Into the Year-End for OANDA:XAUUSD by armandogoldmanlaszlo - TradingView",
     "Gold Price Forecast: XAU/USD sees a profit-taking pullback ahead of FOMC Minutes - FXStreet",
     "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
+    "Gold Price Forecast: XAU/USD Risks $3,535 Retest as MA200 Rejects Another Rebound - Brave New Coin",
     "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
     "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
     "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027 - Yahoo Finance",
