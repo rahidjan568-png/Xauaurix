@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T00:30:20.555061+00:00",
+  "updated_at": "2026-12-31T01:41:30.374753+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
@@ -30,11 +30,11 @@
   "news_score": -3,
   "market": {
     "gold": {
-      "price": 3530.1,
+      "price": 3521.6,
       "previous": 3618.6
     },
     "dollar_index": {
-      "price": 106.981,
+      "price": 106.985,
       "previous": 106.37
     },
     "us_10y_yield": {
@@ -59,9 +59,9 @@
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "US CPI Preview: Sticky Inflation to Keep the Fed on Hold Until the Summer? - Forex.com",
     "Gold (XAU/USD) & Silver Price Forecast: Strong NFP Pressures Gold Ahead of CPI - FXEmpire",
-    "META_TITLE_QUOTE - Yahoo Finance",
     "Brent crude tumbles 4.78% to $85.10 as Treasury yields slip across the curve - CEO Economy",
     "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco",
+    "US Dollar Index (DX-Y.NYB) charts, data and news - Yahoo Finance Singapore",
     "US Dollar Index (DXY) sits near 21-month peak, around 106.80 ahead of FOMC Minutes - FXStreet",
     "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire"
   ],
