@@ -1,11 +1,10 @@
 {
-  "updated_at": "2027-01-01T17:27:33.650140+00:00",
+  "updated_at": "2027-01-01T17:56:27.146989+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
     "Potential gold-negative news: Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg.com",
-    "Potential gold-negative news: Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
     "Potential gold-negative news: Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco"
   ],
   "levels": [
@@ -27,7 +26,7 @@
     "reason": "Gold price candles could not be fetched."
   },
   "news_bias": "NEUTRAL",
-  "news_score": -3,
+  "news_score": -2,
   "market": {
     "gold": {
       "price": 3588.9,
@@ -44,16 +43,16 @@
     "gold_chart_source": null
   },
   "news": [
+    "Gold Futures - CME Group",
     "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
     "Gold Price Forecast: XAU/USD sees a profit-taking pullback ahead of FOMC Minutes - FXStreet",
     "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
     "Gold Price Forecast: XAU/USD Risks $3,535 Retest as MA200 Rejects Another Rebound - Brave New Coin",
-    "Gold Is Bouncing, Not Turning: Reading XAUUSD Into the Year-End for OANDA:XAUUSD by armandogoldmanlaszlo - TradingView",
     "Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg.com",
     "2026 was eventful year for Federal Reserve; 2027 could be much of the same - Baltimore Sun",
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
-    "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
-    "Prediction: The Fed Will Raise Interest Rates Again in 2027. Here's What History Says Investors Should Do Right Now. - Nasdaq",
+    "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
+    "Prediction market traders are split on rate outlook for 2027 - CNBC",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar: NFP and inflation mix complicate Fed path – BNY - FXStreet",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
