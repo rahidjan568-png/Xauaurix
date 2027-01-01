@@ -1,11 +1,10 @@
 {
-  "updated_at": "2027-01-01T16:07:17.841837+00:00",
+  "updated_at": "2027-01-01T16:49:55.538987+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
-    "Potential gold-negative news: Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg",
-    "Potential gold-negative news: Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
+    "Potential gold-negative news: Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg.com",
     "Potential gold-negative news: Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco"
   ],
   "levels": [
@@ -27,7 +26,7 @@
     "reason": "Gold price candles could not be fetched."
   },
   "news_bias": "NEUTRAL",
-  "news_score": -3,
+  "news_score": -2,
   "market": {
     "gold": {
       "price": 3588.9,
@@ -49,21 +48,21 @@
     "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
     "Gold Price Forecast: XAU/USD Risks $3,535 Retest as MA200 Rejects Another Rebound - Brave New Coin",
     "Gold Is Bouncing, Not Turning: Reading XAUUSD Into the Year-End for OANDA:XAUUSD by armandogoldmanlaszlo - TradingView",
-    "Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg",
+    "Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg.com",
     "2026 was eventful year for Federal Reserve; 2027 could be much of the same - Baltimore Sun",
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
     "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
-    "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
+    "Federal Reserve raises interest rates by quarter point to combat inflation - The Hill",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar: NFP and inflation mix complicate Fed path – BNY - FXStreet",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex Factory",
     "US CPI Preview: Sticky Inflation to Keep the Fed on Hold Until the Summer? - Forex.com",
-    "META_TITLE_QUOTE - Yahoo Finance",
+    "Interest Rate Forecast 2027: Two Fed Hikes Could Lift the US Dollar - FXEmpire",
     "Copper jumps 10.84% as Treasury yields rise and dollar gains on Dec. 31 - CEO Economy",
     "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco",
-    "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire",
-    "US Dollar Index (DXY) sits near 21-month peak, around 106.80 ahead of FOMC Minutes - FXStreet"
+    "US Dollar Index (DXY) sits near 21-month peak, around 106.80 ahead of FOMC Minutes - FXStreet",
+    "US Weekly Treasury Wrap: Iran Strike Jitters Lift Yields to Six-Week High With Dollar At Multi-Year Peak - TradingView"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
