@@ -1,12 +1,11 @@
 {
-  "updated_at": "2027-01-01T23:26:59.119449+00:00",
+  "updated_at": "2027-01-01T23:56:47.839871+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
     "Potential gold-negative news: Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
     "Potential gold-negative news: Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
-    "Potential gold-negative news: Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027 - Yahoo Finance",
     "Potential gold-negative news: Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco"
   ],
   "levels": [
@@ -28,7 +27,7 @@
     "reason": "Gold price candles could not be fetched."
   },
   "news_bias": "NEUTRAL",
-  "news_score": -4,
+  "news_score": -3,
   "market": {
     "gold": {
       "price": 3588.9,
@@ -52,9 +51,9 @@
     "Gold Is Bouncing, Not Turning: Reading XAUUSD Into the Year-End for OANDA:XAUUSD by armandogoldmanlaszlo - TradingView",
     "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
     "Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
-    "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
-    "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027 - Yahoo Finance",
-    "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
+    "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
+    "Trump says Fed a bigger enemy to US than China, Russia - The Hill",
+    "Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
     "US Jobs: July NFP downside does not change our narrative of a tight labor market - RBC",
     "US Dollar: NFP and inflation mix complicate Fed path – BNY - FXStreet",
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
