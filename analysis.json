@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01T21:00:02.360653+00:00",
+  "updated_at": "2027-01-01T21:28:32.911105+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
-    "Potential gold-negative news: Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg",
+    "Potential gold-negative news: Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg.com",
     "Potential gold-negative news: Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027 - Yahoo Finance",
     "Potential gold-negative news: Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco"
   ],
@@ -44,12 +44,12 @@
     "gold_chart_source": null
   },
   "news": [
-    "Gold Futures - CME Group",
     "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
     "Gold Price Forecast: XAU/USD sees a profit-taking pullback ahead of FOMC Minutes - FXStreet",
     "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
+    "Gold Price Forecast: XAU/USD Risks $3,535 Retest as MA200 Rejects Another Rebound - Brave New Coin",
     "Gold Is Bouncing, Not Turning: Reading XAUUSD Into the Year-End for OANDA:XAUUSD by armandogoldmanlaszlo - TradingView",
-    "Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg",
+    "Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg.com",
     "2026 was eventful year for Federal Reserve; 2027 could be much of the same - Baltimore Sun",
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
     "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027 - Yahoo Finance",
