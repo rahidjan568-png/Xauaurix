@@ -1,9 +1,11 @@
 {
-  "updated_at": "2027-01-01T11:46:33.440787+00:00",
+  "updated_at": "2027-01-01T12:31:34.245580+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
+    "Potential gold-negative news: Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg",
+    "Potential gold-negative news: Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
     "Potential gold-negative news: Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027 - Yahoo Finance",
     "Potential gold-negative news: Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco"
   ],
@@ -26,7 +28,7 @@
     "reason": "Gold price candles could not be fetched."
   },
   "news_bias": "NEUTRAL",
-  "news_score": -2,
+  "news_score": -4,
   "market": {
     "gold": {
       "price": 3588.9,
@@ -48,8 +50,8 @@
     "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
     "Gold Price Forecast: XAU/USD Risks $3,535 Retest as MA200 Rejects Another Rebound - Brave New Coin",
     "Gold Is Bouncing, Not Turning: Reading XAUUSD Into the Year-End for OANDA:XAUUSD by armandogoldmanlaszlo - TradingView",
-    "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
-    "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
+    "Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg",
+    "Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
     "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027 - Yahoo Finance",
     "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
