@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01T03:58:14.428818+00:00",
+  "updated_at": "2027-01-01T04:50:08.543052+00:00",
   "bias": "NEUTRAL",
   "headline": "XAURIX Gold Analysis: WAIT",
   "summary": "Rule-based analysis only. News sentiment is not AI. Verify all prices with your MT5 broker before trading.",
   "drivers": [
-    "Potential gold-negative news: Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
+    "Potential gold-negative news: Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CNBC",
     "Potential gold-negative news: Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
     "Potential gold-negative news: Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco"
   ],
@@ -44,13 +44,13 @@
     "gold_chart_source": null
   },
   "news": [
-    "Gold forecast: XAU/USD undermined by US dollar strength - stonex.com",
+    "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com",
     "Gold Price Forecast: XAU/USD sees a profit-taking pullback ahead of FOMC Minutes - FXStreet",
-    "Gold Is Bouncing, Not Turning: Reading XAUUSD Into the Year-End for OANDA:XAUUSD by armandogoldmanlaszlo - TradingView",
     "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
+    "Gold Is Bouncing, Not Turning: Reading XAUUSD Into the Year-End for OANDA:XAUUSD by armandogoldmanlaszlo - TradingView",
     "Gold Price Forecast: XAU/USD Risks $3,535 Retest as MA200 Rejects Another Rebound - Brave New Coin",
     "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
-    "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
+    "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CNBC",
     "Trump says Fed a bigger enemy to US than China, Russia - The Hill",
     "Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
     "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go. - Barron's",
@@ -59,11 +59,11 @@
     "US jobs growth collapsed to 57,000 in June 2026 — what it means for UK investors - IG",
     "Gold Forecast: XAU/USD Holds Firm Ahead of U.S. CPI Data - Forex Factory",
     "US CPI Preview: Sticky Inflation to Keep the Fed on Hold Until the Summer? - Forex.com",
-    "META_TITLE_QUOTE - Yahoo Finance",
     "Copper jumps 10.84% as Treasury yields rise and dollar gains on Dec. 31 - CEO Economy",
     "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report - Kitco",
     "US Weekly Treasury Wrap: Iran Strike Jitters Lift Yields to Six-Week High With Dollar At Multi-Year Peak - TradingView",
-    "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise - FXEmpire"
+    "US Dollar Index (DXY) sits near 21-month peak, around 106.80 ahead of FOMC Minutes - FXStreet",
+    "Iran Strike Fears Send 10-Year Treasury Yield to Six-Week High of 5.18% as Dollar Hits Multi-Year Peak - BigGo Finance"
   ],
   "risk_note": "Demo testing only. Signals are experimental, not financial advice. Yahoo data may be delayed and may differ from your broker."
 }
